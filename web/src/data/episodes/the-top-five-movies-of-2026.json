@@ -1,0 +1,881 @@
+{
+  "slug": "the-top-five-movies-of-2026",
+  "title": "The Top Five Movies of 2026",
+  "show": "The Big Picture",
+  "network": "The Ringer",
+  "hosts": [
+    "Sean Fennessey",
+    "Amanda Dobbins",
+    "Chris Ryan",
+    "Adam Nayman"
+  ],
+  "published": "2026-12-09",
+  "runtimeMin": 140,
+  "format": "The annual four-way top five: Sean, Amanda, Chris, and critic Adam Nayman each count down their five best films of 2026, worst-to-best on air. Bookended by a news roundup, a state-of-the-movies discussion, and honorable mentions.",
+  "segments": [
+    {
+      "kind": "discussion",
+      "heading": "The News",
+      "films": [
+        {
+          "title": "Godzilla x Kong: Supernova",
+          "year": 2026,
+          "note": "New monster-verse entry after Adam Wingard; SpaceGodzilla-inspired, Dan Stevens, Jack O'Connell, a late Sam Neill performance, Kaitlyn Dever as Godzilla's daughter. Knowingly dumb fun."
+        },
+        {
+          "title": "Spider-Man: Beyond the Spider-Verse",
+          "note": "A muted three-minute teaser; two Mileses facing off across universes."
+        },
+        {
+          "title": "Godzilla vs. SpaceGodzilla",
+          "year": 1994,
+          "note": "'90s rewatch; the crystal creature the new film adapts."
+        },
+        {
+          "title": "Jurassic World Rebirth",
+          "year": 2025,
+          "note": "Shot on film with a brontosaurus in Cobble Hill; Jonathan Bailey charming, script horrible."
+        },
+        {
+          "title": "Daddy Issues",
+          "note": "DeLuca/Abdi's first Netflix project, adapting Sophia Franklin's book. 'Call Her Daddy's Social Network.'"
+        },
+        {
+          "title": "Miami Vice 85",
+          "note": "Kosinski; Austin Butler on the beach. Sean's gardening-a-take pick for best of the three."
+        },
+        {
+          "title": "Heat 2",
+          "note": "DiCaprio in an offensive-tackle arm brace."
+        },
+        {
+          "title": "Sicario 3",
+          "note": "A coin flip."
+        },
+        {
+          "title": "The Social Network",
+          "year": 2010,
+          "note": "The recurring comp, invoked again for Daddy Issues and Artificial."
+        }
+      ]
+    },
+    {
+      "kind": "discussion",
+      "heading": "The State of Movies in 2026",
+      "note": "monoculture, money, and the shrinking middle",
+      "films": [
+        {
+          "title": "Obsession",
+          "year": 2026,
+          "note": "A ~$750k horror phenomenon out of March; the year's great box-office story. The new Blair Witch case study."
+        },
+        {
+          "title": "Backrooms",
+          "year": 2026,
+          "note": "YouTube-to-feature horror, released within weeks of Obsession."
+        },
+        {
+          "title": "Digger",
+          "year": 2026,
+          "note": "The ~$200M divisive art-object that bombed two days before the Warner/Skydance merger; failed because they never told anyone what it was about."
+        },
+        {
+          "title": "Project Hail Mary",
+          "year": 2026,
+          "note": "Digger's not-as-evil twin; an apocalypse with a solution, Sandra Hüller sings. Marketed to feel good."
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "year": 2026,
+          "note": "The sure-thing tentpole with corny, sad vibes; exists to make money, Downey's return."
+        }
+      ]
+    },
+    {
+      "kind": "topfive",
+      "heading": "Adam Nayman's Top Five",
+      "subject": "Movies of 2026",
+      "ranked": true,
+      "films": [
+        {
+          "title": "Every Time",
+          "year": 2026,
+          "note": "No. 1. Sandra Wollner. A mother, her dead daughter's boyfriend, and a reality-reconfiguring resort trip. Two moments stopped his heart; evoked Chris Marker and Don't Look Now."
+        },
+        {
+          "title": "The Samurai and the Prisoner",
+          "year": 2026,
+          "note": "Kiyoshi Kurosawa in patient, magisterial mode. 'Samurai Columbo,' Sherlock Holmes as feudal lord; incapable of a boring shot."
+        },
+        {
+          "title": "All of a Sudden",
+          "year": 2026,
+          "note": "Ryusuke Hamaguchi; a long, intelligent conversation between two who've just met. Uneven but deeply humane, treats viewers as grown-ups."
+        },
+        {
+          "title": "Paper Tiger",
+          "year": 2026,
+          "note": "James Gray reworking We Own the Night; Adam Driver's near-best-of-year lead, the terror of the home-invasion sequence."
+        },
+        {
+          "title": "Maddie's Secret",
+          "year": 2026,
+          "note": "John Early directs and stars; formal rigor plus total looseness. Kate Berlant and Ray Hill in support; Todd Haynes-by-way-of-David Wain."
+        }
+      ]
+    },
+    {
+      "kind": "topfive",
+      "heading": "Chris Ryan's Top Five",
+      "subject": "Movies of 2026",
+      "ranked": true,
+      "films": [
+        {
+          "title": "28 Years Later: The Bone Temple",
+          "year": 2026,
+          "note": "No. 1. Nia DaCosta takes over from Boyle; Ralph Fiennes as Dr. Kelson, the Iron Maiden sequence. His franchise of the century."
+        },
+        {
+          "title": "Chronovisor",
+          "year": 2026,
+          "note": "Cosmic Sailor's barely-released film about research and obsession; 'Cronenberg directs Raiders, and 80% of it is reading.'"
+        },
+        {
+          "title": "The Odyssey",
+          "year": 2026,
+          "note": "Nolan. Held up on a third rewatch; the propulsive cutting is the point, a 2026 movie in classical dress."
+        },
+        {
+          "title": "Resident Evil",
+          "year": 2026,
+          "note": "A one-night survival movie, Austin Abrams alone against the padlock; the dread of impending parenthood under the carnage."
+        },
+        {
+          "title": "The Christophers",
+          "year": 2026,
+          "note": "Soderbergh two-hander; Ian McKellen and Michaela Coel on art, value, and surrogate fatherhood in a craggy London townhouse."
+        }
+      ]
+    },
+    {
+      "kind": "topfive",
+      "heading": "Amanda Dobbins's Top Five",
+      "subject": "Movies of 2026",
+      "ranked": true,
+      "films": [
+        {
+          "title": "You Can See Everything",
+          "year": 2026,
+          "note": "No. 1, shared with Sean. Nathan Fielder and Lance Oppenheim's surprise Elizabeth Holmes doc; a living document no one will stop arguing about."
+        },
+        {
+          "title": "Club Kid",
+          "year": 2026,
+          "note": "Warm, funny, and about love; a scene she doesn't belong to but felt included in. Made her cry."
+        },
+        {
+          "title": "Artificial",
+          "year": 2026,
+          "note": "Guadagnino's OpenAI/Sam Altman film; an indictment more than a satire. Andrew Garfield's cargo shorts, Damon Albarn score, Social Network lineage."
+        },
+        {
+          "title": "The Odyssey",
+          "year": 2026,
+          "note": "Nolan to Greece and Iceland with puppets; a big swing that lands. The siren sequence, 'we are the people from the sea.'"
+        },
+        {
+          "title": "Wild Horse 9",
+          "year": 2026,
+          "note": "Martin McDonagh on Easter Island; Malkovich and Rockwell as washed-up CIA men chasing the JFK answer. An end-of-empire movie."
+        }
+      ]
+    },
+    {
+      "kind": "topfive",
+      "heading": "Sean Fennessey's Top Five",
+      "subject": "Movies of 2026",
+      "ranked": true,
+      "films": [
+        {
+          "title": "You Can See Everything",
+          "year": 2026,
+          "note": "No. 1, shared with Amanda. Reads it as a film about Fielder, not Holmes; the second half is the real accomplishment, craft well past the phenomenon."
+        },
+        {
+          "title": "Nirvanna, the Band, the Show, the Movie",
+          "year": 2026,
+          "note": "Matt Johnson; seen three times. Satire of celebrity and ambition, and about making things with your friends. How did they pull it off?"
+        },
+        {
+          "title": "Blue Heron",
+          "year": 2026,
+          "note": "A debut drawn from the director's own family, a child's-eye view of an older brother's struggles. Honored a banner year for Canadian cinema."
+        },
+        {
+          "title": "Behemoth",
+          "year": 2026,
+          "note": "Tony Gilroy; idiosyncratic and human, a Jenga tower that stays standing. Pedro Pascal plus a bench of pro supporting actors."
+        },
+        {
+          "title": "Remake",
+          "year": 2026,
+          "note": "Ross McElwee's self-reflexive documentary on his son's death, 40 years after Sherman's March. The figure looming over the year."
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "heading": "Honorable mentions",
+      "note": "beyond the top fives",
+      "picks": [
+        {
+          "title": "Cliff Booth",
+          "year": 2026,
+          "by": "Chris Ryan",
+          "note": "A discourse topic apart from its makers' intentions."
+        },
+        {
+          "title": "The Drama",
+          "year": 2026,
+          "by": "Chris Ryan",
+          "note": "Also high on Sean's list."
+        },
+        {
+          "title": "The Cycle",
+          "year": 2026,
+          "by": "Chris Ryan",
+          "note": "Late-breaking horror worth checking out."
+        },
+        {
+          "title": "Monsters",
+          "year": 2026,
+          "by": "Adam Nayman",
+          "note": "Larry Fessenden's monster-mash uniting three of his earlier protagonists."
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "year": 2026,
+          "by": "Adam Nayman",
+          "note": "In conversation with the Fessenden film."
+        },
+        {
+          "title": "Lovell and Ira",
+          "year": 2026,
+          "by": "Sean Fennessey",
+          "note": "Hits every time."
+        },
+        {
+          "title": "Possible Love",
+          "year": 2026,
+          "by": "Sean Fennessey",
+          "note": "Documentary; disclosure, Sean rides for it."
+        },
+        {
+          "title": "The Invite",
+          "year": 2026,
+          "by": "Sean Fennessey"
+        },
+        {
+          "title": "Tender Loving Care",
+          "year": 2026,
+          "by": "Sean Fennessey"
+        },
+        {
+          "title": "Send Help",
+          "year": 2026,
+          "by": "Sean Fennessey",
+          "note": "Sam Raimi; pointing-at-the-screen fun."
+        },
+        {
+          "title": "Disclosure Day",
+          "year": 2026,
+          "by": "Sean Fennessey",
+          "note": "Opens inside a pro-wrestling match; spectacle Sean loved."
+        }
+      ]
+    }
+  ],
+  "referenced": [
+    {
+      "group": "Frank Miller (died at 69)",
+      "films": [
+        "Sin City",
+        "300",
+        "RoboCop 2",
+        "RoboCop 3",
+        "The Spirit",
+        "Sin City: A Dame to Kill For"
+      ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Spider-Man: Across the Spider-Verse",
+        "Godzilla Minus One",
+        "The Lord of the Rings",
+        "The Hobbit",
+        "Jaws",
+        "Raiders of the Lost Ark",
+        "Lady Bird",
+        "Kramer vs. Kramer",
+        "Baby Boom",
+        "We Own the Night",
+        "No Sudden Move",
+        "Oppenheimer",
+        "Tenet",
+        "The Dark Knight Rises",
+        "Dune: Part Three",
+        "Showgirls",
+        "Benedetta",
+        "Sherman's March",
+        "Drive My Car",
+        "Evil Does Not Exist",
+        "A Bigger Splash",
+        "28 Days Later",
+        "28 Weeks Later",
+        "Whale Fall",
+        "The Blair Witch Project",
+        "Lost Highway",
+        "BlackBerry",
+        "The Dirties",
+        "Operation Avalanche",
+        "Coyote vs. Acme",
+        "Evil Dead 2",
+        "Heat",
+        "Avatar",
+        "The Hurt Locker",
+        "The Super Mario Bros. Galaxy",
+        "The Other Mommy",
+        "Rap World",
+        "Shang-Chi 2",
+        "Days of Thunder 2"
+      ]
+    }
+  ],
+  "excluded": {
+    "TV": [
+      "Andor",
+      "Monarch",
+      "Nirvana the Band the Show",
+      "The West Wing"
+    ],
+    "Podcasts": [
+      "Call Her Daddy",
+      "Popcast",
+      "Good Hang",
+      "Name and Lenses",
+      "The Rewatchables"
+    ],
+    "Comedy specials": [
+      "Parmesan"
+    ],
+    "Video games": [
+      "Resident Evil",
+      "Magic: The Gathering",
+      "Wordle",
+      "Spelling Bee"
+    ],
+    "Ads": [
+      "Amazon Prime"
+    ]
+  },
+  "tmdb": {
+    "Godzilla x Kong: Supernova": {
+      "id": 1288438,
+      "poster": "/7joh6rMXkO3R1JylkOKBw263d5y.jpg",
+      "title": "Godzilla x Kong: Supernova",
+      "year": 2027
+    },
+    "Spider-Man: Beyond the Spider-Verse": {
+      "id": 911916,
+      "poster": "/p5vmsLS98qZXWzsHt18O1nDFWxQ.jpg",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "year": 2027
+    },
+    "Godzilla vs. SpaceGodzilla": {
+      "id": 39466,
+      "poster": "/6YFkSqMkKzA7RHNJxAhsKhWdEVs.jpg",
+      "title": "Godzilla vs. SpaceGodzilla",
+      "year": 1994
+    },
+    "Jurassic World Rebirth": {
+      "id": 1234821,
+      "poster": "/1RICxzeoNCAO5NpcRMIgg1XT6fm.jpg",
+      "title": "Jurassic World Rebirth",
+      "year": 2025
+    },
+    "Daddy Issues": {
+      "id": 1865863,
+      "poster": null,
+      "title": "Daddy Issues",
+      "year": null
+    },
+    "Miami Vice 85": {
+      "id": 1467853,
+      "poster": "/iMj4HaysrLx4VZr7oQLfIAHUxHo.jpg",
+      "title": "Miami Vice '85",
+      "year": 2028
+    },
+    "Heat 2": {
+      "id": 1047807,
+      "poster": "/dsxz7u689tdJy9IUbd3SVCEoziz.jpg",
+      "title": "Heat 2",
+      "year": null
+    },
+    "Sicario 3": {
+      "id": 1786818,
+      "poster": null,
+      "title": "Sicario 3",
+      "year": null
+    },
+    "The Social Network": {
+      "id": 37799,
+      "poster": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+      "title": "The Social Network",
+      "year": 2010
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
+    "Digger": {
+      "id": 1248832,
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "title": "Digger",
+      "year": 2026
+    },
+    "Project Hail Mary": {
+      "id": 687163,
+      "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+      "title": "Project Hail Mary",
+      "year": 2026
+    },
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "title": "Avengers: Doomsday",
+      "year": 2026
+    },
+    "Every Time": {
+      "id": 638899,
+      "poster": null,
+      "title": "Every Time",
+      "year": null
+    },
+    "The Samurai and the Prisoner": {
+      "id": 1620313,
+      "poster": "/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg",
+      "title": "The Samurai and the Prisoner",
+      "year": 2026
+    },
+    "All of a Sudden": {
+      "id": 1476614,
+      "poster": "/lJfuJhVi1V0roJvIcg4LuHoLvXj.jpg",
+      "title": "All of a Sudden",
+      "year": 2026
+    },
+    "Paper Tiger": {
+      "id": 1381273,
+      "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "title": "Paper Tiger",
+      "year": 2026
+    },
+    "Maddie's Secret": {
+      "id": 1517868,
+      "poster": "/vADal7sH7E9xFr4w2k4V3EPSzF6.jpg",
+      "title": "Maddie's Secret",
+      "year": 2026
+    },
+    "28 Years Later: The Bone Temple": {
+      "id": 1272837,
+      "poster": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
+      "title": "28 Years Later: The Bone Temple",
+      "year": 2026
+    },
+    "Chronovisor": {
+      "id": 1599181,
+      "poster": "/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",
+      "title": "Chronovisor",
+      "year": 2026
+    },
+    "The Odyssey": {
+      "id": 1368337,
+      "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "title": "The Odyssey",
+      "year": 2026
+    },
+    "Resident Evil": {
+      "id": 1423191,
+      "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "title": "Resident Evil",
+      "year": 2026
+    },
+    "The Christophers": {
+      "id": 1400357,
+      "poster": "/s6oUrGMNl8hVh7fn0O8oF2rHwrM.jpg",
+      "title": "The Christophers",
+      "year": 2026
+    },
+    "You Can See Everything": {
+      "id": 1765072,
+      "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "title": "You Can See Everything",
+      "year": 2026
+    },
+    "Club Kid": {
+      "id": 1585239,
+      "poster": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "title": "Club Kid",
+      "year": 2026
+    },
+    "Artificial": {
+      "id": 1492198,
+      "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "title": "Artificial",
+      "year": 2026
+    },
+    "Wild Horse 9": null,
+    "Nirvanna, the Band, the Show, the Movie": {
+      "id": 1154538,
+      "poster": "/sm5TGX8WbnCd9Uo26cLyTxVwA1n.jpg",
+      "title": "Nirvanna the Band the Show the Movie",
+      "year": 2026
+    },
+    "Blue Heron": {
+      "id": 1184941,
+      "poster": "/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
+      "title": "Blue Heron",
+      "year": 2026
+    },
+    "Behemoth": {
+      "id": 1452168,
+      "poster": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "title": "Behemoth!",
+      "year": 2026
+    },
+    "Remake": {
+      "id": 1329909,
+      "poster": "/zcN0Sv43IKkp5jrr0kNgqSkkpOk.jpg",
+      "title": "Remake",
+      "year": 2026
+    },
+    "Cliff Booth": null,
+    "The Drama": {
+      "id": 1325734,
+      "poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+      "title": "The Drama",
+      "year": 2026
+    },
+    "The Cycle": {
+      "id": 1290418,
+      "poster": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
+      "title": "The Cycle",
+      "year": 2026
+    },
+    "Monsters": {
+      "id": 1566170,
+      "poster": "/thebZURuxbS6VdrV7A52OKaLfyO.jpg",
+      "title": "Monsters",
+      "year": 2025
+    },
+    "Teenage Sex and Death at Camp Miasma": {
+      "id": 1240889,
+      "poster": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
+      "title": "Teenage Sex and Death at Camp Miasma",
+      "year": 2026
+    },
+    "Lovell and Ira": null,
+    "Possible Love": {
+      "id": 1483525,
+      "poster": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "title": "Possible Love",
+      "year": 2026
+    },
+    "The Invite": {
+      "id": 950028,
+      "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "title": "The Invite",
+      "year": 2026
+    },
+    "Tender Loving Care": {
+      "id": 1370191,
+      "poster": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+      "title": "Tender Loving Care",
+      "year": 2026
+    },
+    "Send Help": {
+      "id": 1198994,
+      "poster": "/zbJWVHOtj3ljBzWgL1P8pxP03Up.jpg",
+      "title": "Send Help",
+      "year": 2026
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
+    },
+    "Sin City": {
+      "id": 187,
+      "poster": "/cByFo9vMktkRsZ6ji6FvOZggBWv.jpg",
+      "title": "Sin City",
+      "year": 2005
+    },
+    "300": {
+      "id": 1271,
+      "poster": "/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg",
+      "title": "300",
+      "year": 2007
+    },
+    "RoboCop 2": {
+      "id": 5549,
+      "poster": "/nhqBxhOJXUJeFsyLxTFkctH9H5F.jpg",
+      "title": "RoboCop 2",
+      "year": 1990
+    },
+    "RoboCop 3": {
+      "id": 5550,
+      "poster": "/ppLSSwCuC5ERRWbu9H3R8SPL9AM.jpg",
+      "title": "RoboCop 3",
+      "year": 1993
+    },
+    "The Spirit": {
+      "id": 8285,
+      "poster": "/rZovzd9Oz3fQChXdKo3aT7EUVkj.jpg",
+      "title": "The Spirit",
+      "year": 2008
+    },
+    "Sin City: A Dame to Kill For": {
+      "id": 189,
+      "poster": "/50kALxDX4mmzIRljbNbPY0u4cie.jpg",
+      "title": "Sin City: A Dame to Kill For",
+      "year": 2014
+    },
+    "Spider-Man: Across the Spider-Verse": {
+      "id": 569094,
+      "poster": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023
+    },
+    "Godzilla Minus One": {
+      "id": 940721,
+      "poster": "/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
+      "title": "Godzilla Minus One",
+      "year": 2023
+    },
+    "The Lord of the Rings": {
+      "id": 123,
+      "poster": "/9DWamUNW6OV5U4iGvbXmAD1SHCS.jpg",
+      "title": "The Lord of the Rings",
+      "year": 1978
+    },
+    "The Hobbit": {
+      "id": 1362,
+      "poster": "/2ohvyMPhvjftLrM6S6Ljr6QrL0u.jpg",
+      "title": "The Hobbit",
+      "year": 1977
+    },
+    "Jaws": {
+      "id": 578,
+      "poster": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+      "title": "Jaws",
+      "year": 1975
+    },
+    "Raiders of the Lost Ark": {
+      "id": 85,
+      "poster": "/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
+      "title": "Raiders of the Lost Ark",
+      "year": 1981
+    },
+    "Lady Bird": {
+      "id": 391713,
+      "poster": "/gl66K7zRdtNYGrxyS2YDUP5ASZd.jpg",
+      "title": "Lady Bird",
+      "year": 2017
+    },
+    "Kramer vs. Kramer": {
+      "id": 12102,
+      "poster": "/3CUP5V5SWfHSK4qvkZF7lMNyugY.jpg",
+      "title": "Kramer vs. Kramer",
+      "year": 1979
+    },
+    "Baby Boom": {
+      "id": 11215,
+      "poster": "/4Jy5U4HITJWUDYJc1NGgJLIjbWz.jpg",
+      "title": "Baby Boom",
+      "year": 1987
+    },
+    "We Own the Night": {
+      "id": 2001,
+      "poster": "/rsKhSr3UNjG2DhVj2KPj0ARujez.jpg",
+      "title": "We Own the Night",
+      "year": 2007
+    },
+    "No Sudden Move": {
+      "id": 649409,
+      "poster": "/kARdPEc4b32GQlHmJXMhGOCplEA.jpg",
+      "title": "No Sudden Move",
+      "year": 2021
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
+    },
+    "Tenet": {
+      "id": 577922,
+      "poster": "/rrKH3VhHssGTCfPuaEQkxvEoElv.jpg",
+      "title": "Tenet",
+      "year": 2020
+    },
+    "The Dark Knight Rises": {
+      "id": 49026,
+      "poster": "/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+      "title": "The Dark Knight Rises",
+      "year": 2012
+    },
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
+    },
+    "Showgirls": {
+      "id": 10802,
+      "poster": "/mPHcQLyR2WXl30X4rOGHyuuWPEr.jpg",
+      "title": "Showgirls",
+      "year": 1995
+    },
+    "Benedetta": {
+      "id": 454527,
+      "poster": "/yofVXmLYQbr8pdOeyDRrf9N8rF4.jpg",
+      "title": "Benedetta",
+      "year": 2021
+    },
+    "Sherman's March": {
+      "id": 41480,
+      "poster": "/55YscDYNXdffYwDGMrpveqnsa9d.jpg",
+      "title": "Sherman's March",
+      "year": 1986
+    },
+    "Drive My Car": {
+      "id": 758866,
+      "poster": "/znXps7wPyYq8UDCfeyO2vfEIeRS.jpg",
+      "title": "Drive My Car",
+      "year": 2021
+    },
+    "Evil Does Not Exist": {
+      "id": 1156125,
+      "poster": "/lvJflmoOKkb8NLJz7VwFEzmd4d7.jpg",
+      "title": "Evil Does Not Exist",
+      "year": 2023
+    },
+    "A Bigger Splash": {
+      "id": 324807,
+      "poster": "/hQ8vLJyws0tAYbBmzpTKbjdNHKI.jpg",
+      "title": "A Bigger Splash",
+      "year": 2015
+    },
+    "28 Days Later": {
+      "id": 170,
+      "poster": "/sQckQRt17VaWbo39GIu0TMOiszq.jpg",
+      "title": "28 Days Later",
+      "year": 2002
+    },
+    "28 Weeks Later": {
+      "id": 1562,
+      "poster": "/oix0aNv1lvW3nUGspUyvSIBlpbs.jpg",
+      "title": "28 Weeks Later",
+      "year": 2007
+    },
+    "Whale Fall": {
+      "id": 1369003,
+      "poster": null,
+      "title": "Whale Fall",
+      "year": 2023
+    },
+    "The Blair Witch Project": {
+      "id": 2667,
+      "poster": "/9050VGrYjYrEjpOvDZVAngLbg1f.jpg",
+      "title": "The Blair Witch Project",
+      "year": 1999
+    },
+    "Lost Highway": {
+      "id": 638,
+      "poster": "/5POhfNeFPIi4VUNwCTaK85sh98r.jpg",
+      "title": "Lost Highway",
+      "year": 1997
+    },
+    "BlackBerry": {
+      "id": 1016084,
+      "poster": "/nQSvHZDuMlrZdm7ooMo8gb4CXhW.jpg",
+      "title": "BlackBerry",
+      "year": 2023
+    },
+    "The Dirties": {
+      "id": 159770,
+      "poster": "/1oPjkd0200Nt7sdLRqp5Ot1oPxK.jpg",
+      "title": "The Dirties",
+      "year": 2013
+    },
+    "Operation Avalanche": {
+      "id": 376453,
+      "poster": "/3ngw7s1fa0eJL19fJ6Jw0bTQg3n.jpg",
+      "title": "Operation Avalanche",
+      "year": 2016
+    },
+    "Coyote vs. Acme": {
+      "id": 1204680,
+      "poster": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+      "title": "Coyote vs. Acme",
+      "year": 2026
+    },
+    "Evil Dead 2": null,
+    "Heat": {
+      "id": 949,
+      "poster": "/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+      "title": "Heat",
+      "year": 1995
+    },
+    "Avatar": {
+      "id": 19995,
+      "poster": "/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg",
+      "title": "Avatar",
+      "year": 2009
+    },
+    "The Hurt Locker": {
+      "id": 12162,
+      "poster": "/io2dfBJhasvGbgkCX9cCGVOiA99.jpg",
+      "title": "The Hurt Locker",
+      "year": 2008
+    },
+    "The Super Mario Bros. Galaxy": null,
+    "The Other Mommy": null,
+    "Rap World": {
+      "id": 1255834,
+      "poster": "/iKYBuxO6MSaxu0UrVHwUv3CkkMP.jpg",
+      "title": "Rap World",
+      "year": 2024
+    },
+    "Shang-Chi 2": null,
+    "Days of Thunder 2": {
+      "id": 1736095,
+      "poster": "/xVT7gq3tIhZXu4hAmTXLVRU4B01.jpg",
+      "title": "Days of Thunder 2",
+      "year": 2028
+    }
+  },
+  "tmdbOverrides": {
+    "Daddy Issues": 1865863
+  },
+  "spotifyEpisodeId": "0YJnSpbdDqrq7lAYoG5aRC"
+}

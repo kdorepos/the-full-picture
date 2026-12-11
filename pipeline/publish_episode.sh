@@ -95,16 +95,9 @@ PY
 # --- Deterministic metadata (trusted: feed + transcript timestamps, never guessed by the LLM) ---
 read -r DATE TITLE < <(python3 - "$slug" <<'PY'
 import sys; sys.path.insert(0, "pipeline")
-from watch import feed_items, FEED, slug
-# Match on the STABLE bare title-slug (and its year-suffixed form), not feed_items' unique_slug:
-# once a stuck episode's bare JSON is on disk, unique_slug re-derives base-<year>, so an i["slug"]
-# match fails on a re-run. slug(title) is invariant; accept bare OR base-<year> to cover a genuine
-# recurring-title collision that was published year-suffixed.
-target = sys.argv[1]
-def matches(it):
-    base = slug(it["title"])
-    return base == target or f"{base}-{it['date'][:4]}" == target
-it = next((i for i in feed_items(FEED) if matches(i)), None)
+from watch import feed_items, FEED
+# feed_items' slug is stable (an episode's own JSON is not a collision), so match it exactly.
+it = next((i for i in feed_items(FEED) if i["slug"] == sys.argv[1]), None)
 print(f"{it['date']} {it['title']}" if it else " ")
 PY
 )

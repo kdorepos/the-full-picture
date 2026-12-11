@@ -1,4 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "ignoreCommand": "bash -c '[ \"$VERCEL_ENV\" != \"production\" ]'"
+  "ignoreCommand": "bash -c '[ \"$VERCEL_ENV\" != \"production\" ]'",
+  "redirects": [
+    { "source": "/ep/the-top-five-movies-of-2026-2026", "destination": "/ep/the-top-five-movies-of-2026", "permanent": true },
+    { "source": "/ep/the-baseball-movie-draft-2026", "destination": "/ep/the-baseball-movie-draft", "permanent": true },
+    { "source": "/ep/the-gene-hackman-hall-of-fame-2026", "destination": "/ep/the-gene-hackman-hall-of-fame", "permanent": true },
+    { "source": "/ep/the-halloween-movie-draft-2026", "destination": "/ep/the-halloween-movie-draft", "permanent": true },
+    { "source": "/ep/the-future-of-hollywood-movie-draft-2026", "destination": "/ep/the-future-of-hollywood-movie-draft", "permanent": true },
+    { "source": "/ep/you-must-see-you-can-see-everything-plus-judd-apatow-2026", "destination": "/ep/you-must-see-you-can-see-everything-plus-judd-apatow", "permanent": true }
+  ]
 }

@@ -8,7 +8,8 @@ no rate limits.
 
 Usage: ./venv/bin/python the_full_picture.py <rss-or-episode-url> [--model medium.en] [--item N]
 """
-import os, re, sys, time, json, html, subprocess, urllib.request, argparse, unicodedata
+import os, re, sys, time, json, html, subprocess, urllib.request, argparse
+from watch import unique_slug, existing_slugs
 
 UA = "Mozilla/5.0"
 
@@ -71,22 +72,6 @@ def resolve_audio(url, item_index=0):
         sys.exit("Could not find an <enclosure> (RSS) or <source> (page) audio URL.")
     t = re.search(r"<title>([^<]+)</title>", body, re.I)
     return m.group(1), (html.unescape(t.group(1).strip()) if t else "episode"), ""
-
-
-def slug(s):
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
-    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60] or "episode"
-
-
-def unique_slug(title, date, existing):
-    """slug(title), year-suffixed when the base already exists — so a recurring title
-    ("The Summer Movie Mailbag", "The Epic Movie Draft") never overwrites last year's
-    same-titled episode. Mirrors watch.py.unique_slug (kept self-contained, like slug())."""
-    base = slug(title)
-    if base not in existing:
-        return base
-    year = (date or "")[:4]
-    return f"{base}-{year}" if year else base
 
 
 def download(audio_url, mp3, tries=4):
@@ -157,12 +142,8 @@ def main():
 
     audio_url, title, date = resolve_audio(a.url, a.item)
     print(f"Episode: {title}")
-    try:  # year-suffix a recurring title so it never overwrites last year's same-titled episode
-        existing = {f[:-5] for f in os.listdir(os.path.join(ROOT, "web", "src", "data", "episodes"))
-                    if f.endswith(".json")}
-    except OSError:
-        existing = set()
-    name = unique_slug(title, date, existing)
+    # Same slug rule as the feed drivers (one implementation, or they drift and double-ingest).
+    name = unique_slug(title, date, existing_slugs(os.path.join(ROOT, "web", "src", "data", "episodes")))
     d = os.path.join(a.outdir, name)
     os.makedirs(d, exist_ok=True)
     mp3, txt = os.path.join(d, f"{name}.mp3"), os.path.join(d, "transcript.txt")

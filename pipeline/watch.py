@@ -22,28 +22,43 @@ def slug(s):
 
 
 def unique_slug(title, date, existing):
-    """slug(title), disambiguated with the publish YEAR when the base already exists — the
-    show reuses annual titles with no year in them ("The Summer Movie Mailbag", "The Epic
-    Movie Draft", Hall of Fame inductions), which would otherwise collide onto one file/URL
-    and silently overwrite last year's episode. Stable: an already-published year-suffixed
-    episode keeps returning its own slug (base is taken, so it re-derives -<year>).
+    """slug(title), disambiguated with the publish YEAR when the base is taken by a DIFFERENT
+    episode. The show reuses annual titles with no year in them ("The Summer Movie Mailbag",
+    "The Epic Movie Draft", Hall of Fame inductions), which would otherwise collide onto one
+    file/URL and silently overwrite last year's episode. `existing` maps on-disk slug ->
+    published date, so an episode's OWN file never counts as a collision. Keying on bare
+    filenames re-derived base-<year> for every new drop once it was published, and the
+    drivers transcribed + published each one a second time.
     # ponytail: assumes at most one same-title episode per year (true for an annual show);
     # a same-year repeat would still collide — revisit only if the cadence changes."""
     base = slug(title)
-    if base not in existing:
+    if existing.get(base, date) == date:  # free, or this episode's own file
         return base
     year = (date or "")[:4]
     return f"{base}-{year}" if year else base
+
+
+def existing_slugs(episodes_dir):
+    """{slug: published date} for every episode JSON on disk (unreadable -> None)."""
+    out = {}
+    try:
+        names = [f for f in os.listdir(episodes_dir) if f.endswith(".json")]
+    except OSError:
+        return out
+    for f in names:
+        try:
+            with open(os.path.join(episodes_dir, f)) as fh:
+                out[f[:-5]] = json.load(fh).get("published")
+        except Exception:
+            out[f[:-5]] = None
+    return out
 
 
 def feed_items(url, episodes_dir="web/src/data/episodes"):
     body = urllib.request.urlopen(
         urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30
     ).read().decode("utf-8", "replace")
-    try:  # existing slugs so recurring-title episodes get a year suffix, not a collision
-        existing = {f[:-5] for f in os.listdir(episodes_dir) if f.endswith(".json")}
-    except OSError:
-        existing = set()
+    existing = existing_slugs(episodes_dir)
     out = []
     for i, chunk in enumerate(body.split("<item>")[1:]):
         b = chunk.split("</item>")[0]
@@ -74,10 +89,8 @@ def main():
 
     items = feed_items(a.feed, a.episodes_dir)
     # Identify already-published episodes by (published-date, base title-slug) read from the JSONs —
-    # NOT the on-disk filename. unique_slug's year suffix isn't stable for a bare-published episode:
-    # its own file makes the base look "taken", so on re-check unique_slug re-derives base-<year>,
-    # which no filename matches, and the episode looks falsely "new". (date, slug(title)) uniquely
-    # identifies an episode and survives that re-derivation; two same-title episodes differ by date.
+    # NOT the on-disk filename: ~22 legacy files predate the current slug rule (old slugifier output),
+    # so their filenames never match slug(title). Two same-title episodes differ by date.
     have = set()
     for f in os.listdir(a.episodes_dir):
         if not f.endswith(".json"):

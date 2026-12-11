@@ -65,3 +65,16 @@ test('tap targets: episode links are large enough to tap', async ({ page }) => {
   const box = await page.locator('#catalog > .sale-card').first().boundingBox();
   expect(box!.height).toBeGreaterThanOrEqual(44); // iOS min tap target
 });
+
+test('most-mentioned page ranks films by episode count, ties sharing a rank', async ({ page }) => {
+  await page.goto('/movies');
+  await page.getByRole('link', { name: 'most mentioned' }).click();
+  await expect(page).toHaveURL(/\/movies\/most-mentioned/);
+  const counts = (await page.locator('.movie__count').allTextContents()).map((t) => parseInt(t, 10));
+  const ranks = (await page.locator('.movie__rank').allTextContents()).map(Number);
+  expect(counts.length).toBeGreaterThan(100);
+  expect(counts).toEqual([...counts].sort((a, b) => b - a));
+  ranks.forEach((r, i) => expect(r).toBe(i && counts[i] === counts[i - 1] ? ranks[i - 1] : i + 1));
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(overflow).toBeLessThanOrEqual(1);
+});

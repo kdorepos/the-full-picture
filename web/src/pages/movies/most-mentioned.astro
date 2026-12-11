@@ -1,0 +1,42 @@
+---
+import Base from '../../layouts/Base.astro';
+import { mentionIndex } from '../../lib/mentionIndex.js';
+
+const { films } = mentionIndex();
+const TOP = 250; // ponytail: the long tail (thousands of 1-episode films) lives on the A–Z page
+
+// films arrive A–Z, and sort() is stable, so ties stay alphabetical.
+const byCount = [...films].sort((a, b) => b.mentions.length - a.mentions.length);
+const floor = byCount[Math.min(TOP, byCount.length) - 1]?.mentions.length ?? 0;
+// Ties share a rank (1, 2, 2, 4), and the cutoff never splits a tie.
+let rank = 0;
+const ranked = byCount.filter((f) => f.mentions.length >= floor).map((f, i, a) => {
+  if (i === 0 || f.mentions.length !== a[i - 1].mentions.length) rank = i + 1;
+  return { ...f, rank };
+});
+---
+<Base title="Most-mentioned movies · The Full Picture" description="The films The Big Picture keeps coming back to, ranked by how many episodes mention them.">
+  <section class="cover">
+    <div class="wrap">
+      <p class="eyebrow">The Big Picture · Film index</p>
+      <h1>The ones they keep coming back to.</h1>
+      <p class="lede">The top {ranked.length} of {films.length.toLocaleString()} films, ranked by how many episodes mention them. Ties share a rank. Or browse the <a href="/movies">full index, A to Z</a>.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="movie-letter">
+      <ol class="movie-list">
+        {ranked.map((f) => (
+          <li class="movie">
+            <a class="movie__link" href={`/movie/${f.slug}`}>
+              <span class="movie__rank">{f.rank}</span>
+              {f.title}{f.year && <span class="yr">{f.year}</span>}
+              <span class="movie__count">{f.mentions.length} ep{f.mentions.length === 1 ? '' : 's'}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+  </div>
+</Base>

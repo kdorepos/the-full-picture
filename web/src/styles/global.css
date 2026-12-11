@@ -376,7 +376,7 @@ footer p:last-child { margin-bottom: 0; }
 .movie__link .yr { font-family: var(--mono); font-size: 0.72rem; color: var(--faint); }
 .movie__link:hover { color: var(--brass-lit); }
 .movie__rank { font-family: var(--mono); font-size: 0.72rem; color: var(--faint); min-width: 3ch; text-align: right; flex: none; }
-.cover .lede a { color: var(--brass-lit); border-bottom: 1px solid var(--line-lit); }
+.cover .lede a { color: var(--brass-lit); border-bottom: 1px solid var(--line-lit); white-space: nowrap; }
 .movie__count { margin-left: auto; font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--faint); flex: none; }
 
 /* ---------- /movie/[id] ---------- */

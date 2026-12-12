@@ -35,7 +35,8 @@ def unique_slug(title, date, existing):
     if existing.get(base, date) == date:  # free, or this episode's own file
         return base
     year = (date or "")[:4]
-    return f"{base}-{year}" if year else base
+    # base-<year> must stay <=60 chars or transcribe_serverless.py rejects it forever (#619).
+    return f"{base[:59 - len(year)].rstrip('-')}-{year}" if year else base
 
 
 def existing_slugs(episodes_dir):

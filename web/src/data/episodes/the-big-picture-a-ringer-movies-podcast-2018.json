@@ -1,0 +1,58 @@
+{
+  "slug": "the-big-picture-a-ringer-movies-podcast-2018",
+  "title": "The Big Picture: A Ringer Movies Podcast",
+  "show": "The Big Picture",
+  "network": "The Ringer",
+  "hosts": [
+    "Sean Fennessey"
+  ],
+  "published": "2018-10-18",
+  "runtimeMin": 1,
+  "format": "Feed-launch trailer: Sean previews the move out of Channel 33 with clips from upcoming interviews and reviews.",
+  "segments": [
+    {
+      "kind": "discussion",
+      "heading": "Coming up on the new feed",
+      "note": "trailer preview",
+      "films": [
+        {
+          "title": "First Reformed",
+          "year": 2017,
+          "note": "From the Ethan Hawke interview clip. Hawke on wanting the work to deserve the Oscar talk around it."
+        },
+        {
+          "title": "A Star Is Born",
+          "year": 2018,
+          "note": "Bradley Cooper's bid to be taken seriously as a director. Sean was skeptical but calls the movie effective and expects it to clean up at the Oscars."
+        },
+        {
+          "title": "Eighth Grade",
+          "year": 2018,
+          "note": "Bo Burnham, cited as a movie Sean just loved. Burnham on the gap between stand-up crowds and box office."
+        }
+      ]
+    }
+  ],
+  "excluded": {},
+  "tmdb": {
+    "First Reformed": {
+      "id": 458737,
+      "poster": "/8HKA3Hwf8jQWy8TCYWr7C8Wft23.jpg",
+      "title": "First Reformed",
+      "year": 2018
+    },
+    "A Star Is Born": {
+      "id": 332562,
+      "poster": "/wrFpXMNBRj2PBiN4Z5kix51XaIZ.jpg",
+      "title": "A Star Is Born",
+      "year": 2018
+    },
+    "Eighth Grade": {
+      "id": 489925,
+      "poster": "/xTa9cLhGHfQ7084UvoPQ2bBXKqd.jpg",
+      "title": "Eighth Grade",
+      "year": 2018
+    }
+  },
+  "spotifyEpisodeId": "6FVbbreHH6NwyRP4xc1JM8"
+}

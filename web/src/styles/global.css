@@ -385,6 +385,7 @@ footer p:last-child { margin-bottom: 0; }
 .movie-hero__poster.noposter { border: 1px solid var(--line); }
 .movie-hero__yr { font-family: var(--mono); font-weight: 400; font-size: 0.5em; color: var(--faint); margin-left: 0.5rem; letter-spacing: 0; }
 .credits .sep { color: var(--brass); }
+.credits .host { white-space: nowrap; } /* long guest lists wrap between names, not inside one */
 .mention-list { list-style: none; margin: 0; padding: 0; }
 .mention {
   display: grid; grid-template-columns: 6.5rem 1fr auto; align-items: baseline; gap: 0.4rem 1rem;

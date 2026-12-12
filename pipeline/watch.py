@@ -39,6 +39,27 @@ def unique_slug(title, date, existing):
     return f"{base[:59 - len(year)].rstrip('-')}-{year}" if year else base
 
 
+def credits(desc):
+    """On-air people from the feed description's 'Hosts:' / 'Guests:' credit lines, hosts first.
+    [] unless there is a Host line (every 2019+ episode has one; most 2017-18 have none), so a
+    guests-only parse never drops Sean and Amanda."""
+    text = html.unescape(re.sub(r"<[^>]+>", "\n", html.unescape(desc)))
+    out = []
+    for label in ("Host", "Guest"):
+        # Unanchored + [:;]: older descriptions have "Hosts; ..." or the label glued mid-line.
+        for v in re.findall(rf"\b{label}s?[:;]\s*(.+?)\s*$", text, re.M):
+            v = re.sub(r"\s*\([^)]*\)", "", v)  # "Amanda Dobbins (and Amanda's dad)"
+            # ponytail: siblings, "Josh and Benny Safdie" -> "Josh Safdie and Benny Safdie";
+            # assumes a bare first name before "and First Last" shares that surname.
+            v = re.sub(r"(^|,\s*)([A-Z][a-z]+) and ([A-Z][a-z]+) ([A-Z][a-z]+)\b", r"\1\2 \4 and \3 \4", v)
+            for n in re.split(r"\s*(?:[,;&]|\band\b)\s*", v):
+                if n and n not in out:
+                    out.append(n)
+        if not out:
+            return []
+    return out
+
+
 def existing_slugs(episodes_dir):
     """{slug: published date} for every episode JSON on disk (unreadable -> None)."""
     out = {}
@@ -66,6 +87,7 @@ def feed_items(url, episodes_dir="web/src/data/episodes"):
         t = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", b, re.S)
         au = re.search(r'<enclosure[^>]+url="([^"]+)"', b, re.I)
         pub = re.search(r"<pubDate>([^<]+)</pubDate>", b)
+        desc = re.search(r"<description>(.*?)</description>", b, re.S)
         if not (t and au and pub):
             continue
         try:
@@ -77,7 +99,8 @@ def feed_items(url, episodes_dir="web/src/data/episodes"):
         # (the query param changes over time and breaks exact-URL matching).
         url = au.group(1).split("?")[0]
         out.append({"index": i, "title": title, "date": date, "url": url,
-                    "slug": unique_slug(title, date, existing)})
+                    "slug": unique_slug(title, date, existing),
+                    "hosts": credits(desc.group(1)) if desc else []})
     return out
 
 

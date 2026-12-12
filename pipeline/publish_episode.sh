@@ -93,12 +93,12 @@ PY
 }
 
 # --- Deterministic metadata (trusted: feed + transcript timestamps, never guessed by the LLM) ---
-read -r DATE TITLE < <(python3 - "$slug" <<'PY'
-import sys; sys.path.insert(0, "pipeline")
+IFS=$'\t' read -r DATE HOSTS TITLE < <(python3 - "$slug" <<'PY'
+import sys, json; sys.path.insert(0, "pipeline")
 from watch import feed_items, FEED
 # feed_items' slug is stable (an episode's own JSON is not a collision), so match it exactly.
 it = next((i for i in feed_items(FEED) if i["slug"] == sys.argv[1]), None)
-print(f"{it['date']} {it['title']}" if it else " ")
+print(f"{it['date']}\t{json.dumps(it['hosts'], ensure_ascii=False)}\t{it['title']}" if it else " ")
 PY
 )
 RUNTIME=$(python3 - "$slug" <<'PY'
@@ -124,7 +124,7 @@ trap 'rm -f "$raw" "$cand" "$apf" "$aout"' EXIT
 # --- Phase 1: EXTRACT (sandboxed, ZERO tools, transcript inline) ---
 extract_prompt="Extract the film list for one episode of The Big Picture for The Full Picture, as a single JSON object matching the schema below. The show is SEGMENTED (a review, then a 'Plus:' game, then a mailbag, etc.) — model it as an ordered \`segments\` list, one per on-air section. Include EVERY film mentioned, with its year; put TV / web-series / video games / ad reads under episode-level \`excluded\`. Write a short, dry \`format\` blurb and per-film notes where they add something.
 
-FACTS (use verbatim — do NOT re-derive): slug=$slug; published=$DATE; title=$TITLE; runtimeMin=$RUNTIME; show=The Big Picture. Infer \`hosts\` from the transcript intro (\"I'm X ... Y joins me\"); an interview guest is a host only if they co-host a segment.
+FACTS (use verbatim — do NOT re-derive): slug=$slug; published=$DATE; title=$TITLE; runtimeMin=$RUNTIME; show=The Big Picture; hosts=$HOSTS. That \`hosts\` list is the feed's credit lines (every host and guest, interview guests included): copy it verbatim, then append only someone clearly on mic whom it omits (e.g. producer Bobby Wagner reading mailbag questions). If it is empty, list everyone on mic from the transcript.
 
 SCHEMA (segment kinds + per-kind JSON):
 $TEMPLATES
@@ -184,6 +184,14 @@ python3 pipeline/enrich_tmdb.py "$json" || fail enrich "re-enrich failed"
 post_films=$(film_count "$json")
 [ "$post_films" -ge "$pre_films" ] || fail review "film count dropped $pre_films->$post_films (review mangled the JSON)"
 echo "review OK ($post_films films)"
+# The feed's credits lead `hosts` whatever the agents wrote; they may only add people it omits.
+python3 - "$json" "$HOSTS" <<'PY' || fail review "hosts pin failed"
+import sys, json
+d = json.load(open(sys.argv[1])); feed = json.loads(sys.argv[2])
+agent = d.get("hosts") if isinstance(d.get("hosts"), list) else []  # agent output is untrusted
+d["hosts"] = feed + [h for h in agent if isinstance(h, str) and 0 < len(h) <= 60 and h not in feed]
+json.dump(d, open(sys.argv[1], "w"), indent=2, ensure_ascii=False)
+PY
 
 # Defense in depth: reject any executable markup an injection tried to smuggle into a string field.
 # Astro auto-escapes all interpolation (no set:html anywhere), so this is belt-and-suspenders — but

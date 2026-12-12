@@ -1,6 +1,7 @@
 // Build-time index of every host/guest across all episodes, for the /hosts + /host/<slug> pages
 // and the clickable host names in episode credits. Mirrors mentionIndex.js. Source = each episode's
-// hosts[] (already includes guests who co-host a segment).
+// hosts[]: the feed's Hosts/Guests credit lines (interview guests included), plus anyone on mic the
+// credits omit (e.g. producer Bobby Wagner on mailbags). Pre-2019 episodes mostly lack credit lines.
 const modules = import.meta.glob('../data/episodes/*.json', { eager: true });
 const episodesRaw = Object.values(modules).map((m) => m.default);
 
@@ -20,6 +21,7 @@ const ALIASES = {
   'Tim Simons': 'Timothy Simons',
   'Juliette Littman': 'Juliet Litman',
   'Juliette Lim': 'Juliet Litman',
+  'Matthew Belloni': 'Matt Belloni', // the feed credits him both ways
 };
 const canonical = (name) => ALIASES[name] ?? name;
 

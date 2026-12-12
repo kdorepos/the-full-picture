@@ -10,4 +10,8 @@ assert unique_slug("The Summer Movie Mailbag", "2026-07-02", ex) == "the-summer-
 ex["the-summer-movie-mailbag-2026"] = "2026-07-02"
 assert unique_slug("The Summer Movie Mailbag", "2026-07-02", ex) == "the-summer-movie-mailbag-2026"
 assert unique_slug("Brand New", "2026-12-11", ex) == "brand-new"
+# A suffixed slug stays within the 60-char limit transcribe_serverless.py enforces.
+t = "10 Way-Too-Early Oscar Predictions and the Best Movies at Telluride and Venice"
+s = unique_slug(t, "2022-09-06", {unique_slug(t, "2023-09-01", {}): "2023-09-01"})
+assert len(s) <= 60 and s.endswith("-2022") and "--" not in s, s
 print("ok")

@@ -107,3 +107,29 @@ visual identity in `web/DESIGN.md`.
 
 <sub>This product uses the TMDB API but is not endorsed or certified by TMDB. Podcast metadata and
 playback via Spotify. A fan-made record, independent and unaffiliated with The Ringer.</sub>
+
+### Editorial backend
+
+The publisher and post-deploy editorial QA share one backend. The deployment
+defaults to Claude until the operator sets `TFP_EDITORIAL_BACKEND=astra` in
+the deployment's untracked `.env`. This uses GPT-6.3 Astra through Codex and
+the publishing user's existing ChatGPT sign-in, not an API key. Bannister uses
+Node 20 and a publisher-specific installation of `@openai/codex@0.177.4` in
+`~/.local/opt/tfp-codex-0.177.4`; do not change the global CLI for this job.
+There is no silent fallback if the configured backend fails.
+
+Before switching, test extraction and review on an already-published episode
+in an isolated checkout with access to its transcript and the normal metadata
+credentials. This can write the candidate JSON only in the isolated checkout;
+it stops before build, git writes, and any publishing:
+
+```sh
+TFP_DRY_RUN_ROOT=/path/to/isolated-checkout TFP_EDITORIAL_BACKEND=astra \
+  bash pipeline/publish_episode.sh <existing-episode-slug> --dry-run
+```
+
+Compare the candidate with the published record and source transcript; a model
+smoke test alone does not establish extraction quality. To roll back the
+provider switch, remove the backend line or set it to `claude` while a valid
+Claude credential is still available. The same watcher and publication checks
+stay in place for both providers.

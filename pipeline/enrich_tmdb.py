@@ -80,6 +80,18 @@ def clean(t):
     return re.sub(r"\s*\([^)]*\)\s*$", "", t).strip()  # drop trailing "(director)" notes
 
 
+# Verified film identity: Netflix title 82054606 / TMDb movie 1457866.
+# Do not include "Cliff Booth": it can refer to the character in the 2019 film.
+CLIFF_BOOTH_TITLE = "The Further Mis-Adventures of Cliff Booth"
+CLIFF_BOOTH_ID = 1457866
+CLIFF_BOOTH_YEAR = 2026
+CLIFF_BOOTH_ALIASES = {norm(CLIFF_BOOTH_TITLE), norm("The Adventures of Cliff Booth")}
+
+
+def cliff_booth_film(title, year):
+    return year in (None, CLIFF_BOOTH_YEAR) and norm(title) in CLIFF_BOOTH_ALIASES
+
+
 def main():
     args = sys.argv[1:]
     cand_path = None
@@ -90,7 +102,8 @@ def main():
         cand_path = args[i + 1]
         args = args[:i] + args[i + 2:]
     path = args[0]
-    ep = json.load(open(path))
+    with open(path, encoding="utf-8") as f:
+        ep = json.load(f)
 
     # (title, year) for everything linkable, walking each segment by kind. Excluded skipped.
     # `picks` = films a host actually chose (high value); an unmatched pick is a red flag worth review.
@@ -98,38 +111,66 @@ def main():
     # Prior first-half slate + undrafted current-year films share the episode's year,
     # not a fixed 2026 (older back-catalog episodes are 2024/2025).
     ep_year = int((ep.get("published") or "0")[:4]) or None
-    def pick(title, year):
+    overrides = ep.get("tmdbOverrides", {})
+    # An explicit conflicting ID is safer to leave for review than silently replace.
+    cliff_conflict = any(cliff_booth_film(k, None) and v not in (None, CLIFF_BOOTH_ID)
+                         for k, v in overrides.items())
+    cliff_aliases = set()
+    def film_title(title, year):
+        if not cliff_conflict and cliff_booth_film(title, year):
+            cliff_aliases.add(title)
+            return CLIFF_BOOTH_TITLE
+        return title
+
+    def pick(film, year):
+        title = film["title"] = film_title(film["title"], year)
         items[title] = year
         picks.add(title)
+
+    def include(titles, year):
+        for i, title in enumerate(titles):
+            titles[i] = title = film_title(title, year)
+            items.setdefault(title, year)
+
     for seg in ep.get("segments", []):
         for f in seg.get("films", []):        # review / ranking / topfive / halloffame / discussion / interview
-            pick(f["title"], f.get("year"))
+            pick(f, f.get("year"))
         for p in seg.get("picks", []):        # list / roundtable
-            pick(p["title"], p.get("year"))
-        for t in seg.get("teams", []):        # draft — film picks carry a year; year-less
-            for p in t["picks"]:              # picks are non-films (a character/ship/wild card), skip them
+            pick(p, p.get("year"))
+        for t in seg.get("teams", []):        # year-less draft picks aren't necessarily films
+            for p in t["picks"]:
                 if p.get("year"):
-                    pick(p["title"], p["year"])
+                    pick(p, p["year"])
         for s in seg.get("slates", []):       # auction
             for p in s["picks"]:
-                pick(p["title"], p.get("year"))
-        if seg.get("kind") == "awards":       # awards — nominees (draft's `categories` are label strings)
+                pick(p, p.get("year"))
+        if seg.get("kind") == "awards":       # awards — nominees (draft's categories are strings)
             for c in seg["categories"]:
                 for n in c["nominees"]:
-                    pick(n["title"], n.get("year"))
-        for s in seg.get("januarySlate", []):  # auction's prior first-half slate — same year as the episode
+                    pick(n, n.get("year"))
+        for s in seg.get("januarySlate", []):  # auction's prior first-half slate
             for p in s["picks"]:
-                pick(p["title"], ep_year)
-        # undrafted = current-year films in an auction (disambiguate by year), historical classics in a draft.
-        undrafted_year = None if seg.get("kind") == "draft" else ep_year
-        for t in seg.get("undrafted", []):
-            items.setdefault(t, undrafted_year)
-    for g in ep.get("referenced", []):        # mix of 2026 + older; no reliable year -> exact-title only
-        for t in g["films"]:
-            items.setdefault(t, None)
+                pick(p, ep_year)
+        include(seg.get("undrafted", []), None if seg.get("kind") == "draft" else ep_year)
+    for g in ep.get("referenced", []):        # no reliable year
+        include(g["films"], None)
+
+    cliff_guard = bool(cliff_aliases) and items.get(CLIFF_BOOTH_TITLE) in (None, CLIFF_BOOTH_YEAR)
+    if cliff_guard:
+        # The model can put a stale null under a different spelling than the film row.
+        for key in list(overrides):
+            if cliff_booth_film(key, None) and (key not in items or key == CLIFF_BOOTH_TITLE):
+                del overrides[key]
 
     tmdb, ambiguous = {}, {}
     for title, year in items.items():
+        if cliff_guard and title == CLIFF_BOOTH_TITLE:
+            match = by_id(CLIFF_BOOTH_ID)
+            if not (match and match["id"] == CLIFF_BOOTH_ID
+                    and cliff_booth_film(match["title"], match["year"])):
+                match, _ = search(title, CLIFF_BOOTH_YEAR)
+            tmdb[title] = match if match and match["id"] == CLIFF_BOOTH_ID else None
+            continue
         tmdb[title], cands = search(clean(title), year)
         if cands:
             ambiguous[title] = cands
@@ -148,7 +189,8 @@ def main():
 
     hits = sum(1 for v in tmdb.values() if v)
     ep["tmdb"] = tmdb
-    json.dump(ep, open(path, "w"), ensure_ascii=False, indent=2)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(ep, f, ensure_ascii=False, indent=2)
     print(f"{hits}/{len(items)} titles matched -> {path}")
 
     # Ambiguous = >1 same-title film; the provisional pick guessed. Drop any the reviewer already

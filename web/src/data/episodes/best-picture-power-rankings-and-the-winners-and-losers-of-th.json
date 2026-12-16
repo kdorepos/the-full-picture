@@ -76,7 +76,7 @@
           "note": "It made the shortlists for cinematography, score, sound, makeup and visual effects. Amanda thinks the industry appreciates how difficult it was to pull off."
         },
         {
-          "title": "The Further Misadventures of Cliff Booth",
+          "title": "The Further Mis-Adventures of Cliff Booth",
           "year": 2026,
           "note": "David Fincher's regular collaborators are still in the running for cinematography, makeup and hairstyling, and sound."
         },
@@ -196,7 +196,7 @@
           "note": "Amanda thinks an original screenplay nomination for Jordan Firstman could help it sneak into tenth place. Sean wonders whether it could pick up a casting nomination."
         },
         {
-          "title": "The Further Misadventures of Cliff Booth",
+          "title": "The Further Mis-Adventures of Cliff Booth",
           "year": 2026,
           "note": "Industry voters Sean knows have liked it. He's less sure how many will put it first on their ballots."
         },
@@ -552,7 +552,12 @@
       "title": "Digger",
       "year": 2026
     },
-    "The Further Misadventures of Cliff Booth": null,
+    "The Further Mis-Adventures of Cliff Booth": {
+      "id": 1457866,
+      "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026
+    },
     "Godzilla Minus Zero": {
       "id": 1381071,
       "poster": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
@@ -1144,7 +1149,7 @@
     }
   },
   "tmdbOverrides": {
-    "The Further Misadventures of Cliff Booth": null,
+    "The Further Mis-Adventures of Cliff Booth": 1457866,
     "My Undesirable Friends: Part II - Exile": 1594307,
     "Naza": 1755291,
     "Barbie (2023)": 346698,

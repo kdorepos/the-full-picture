@@ -347,7 +347,7 @@
     {
       "group": "Coming up on Blank Check",
       "films": [
-        "The Adventures of Cliff Booth (2026)",
+        "The Further Mis-Adventures of Cliff Booth",
         "Ink (2026)",
         "Ray Gunn (2026)",
         "Children of Blood and Bone (2027)"
@@ -824,9 +824,9 @@
       "year": 2026
     },
     "The Drama (2026)": {
-      "id": 1265609,
-      "poster": "/rFhKkXhk7ClU03jQ5rHIApJDwev.jpg",
-      "title": "War Machine",
+      "id": 1325734,
+      "poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+      "title": "The Drama",
       "year": 2026
     },
     "Saving Private Ryan (1998)": {
@@ -896,7 +896,12 @@
       "title": "F1",
       "year": 2025
     },
-    "The Adventures of Cliff Booth (2026)": null,
+    "The Further Mis-Adventures of Cliff Booth": {
+      "id": 1457866,
+      "poster": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026
+    },
     "Ink (2026)": {
       "id": 1532610,
       "poster": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
@@ -937,12 +942,11 @@
     "Star Wars: Episode I - The Phantom Menace (1999)": 1893,
     "Never Let Me Go (2010)": 42188,
     "The Odyssey (2026)": 1368337,
-    "The Drama (2026)": 1265609,
+    "The Drama (2026)": 1325734,
     "Debut (2026)": null,
     "All of a Sudden (2026)": 1476614,
     "Artificial (2026)": 1492198,
     "Fjord (2026)": 1401459,
-    "The Adventures of Cliff Booth (2026)": null,
     "Ink (2026)": 1532610
   },
   "spotifyEpisodeId": "4xRzd1Hx6wgnVQaXTN99Y7"

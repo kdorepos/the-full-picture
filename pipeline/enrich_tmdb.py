@@ -89,6 +89,12 @@ CLIFF_BOOTH_ALIASES = {norm(CLIFF_BOOTH_TITLE), norm("The Adventures of Cliff Bo
 
 
 def cliff_booth_film(title, year):
+    # Referenced-film strings can carry a year even though they have no year field.
+    suffix = re.search(r"\s*\(([0-9]{4})\)\s*$", title)
+    if suffix:
+        if int(suffix.group(1)) != CLIFF_BOOTH_YEAR:
+            return False
+        title = title[:suffix.start()]
     return year in (None, CLIFF_BOOTH_YEAR) and norm(title) in CLIFF_BOOTH_ALIASES
 
 

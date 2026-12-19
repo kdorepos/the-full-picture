@@ -50,6 +50,26 @@ test('roundtable episode renders its segments (picks, interview, top five)', asy
   expect(overflow).toBeLessThanOrEqual(1);
 });
 
+test('episode credits preserve guest appearances without labeling them as hosts (#627)', async ({ page }) => {
+  const episode = '/ep/best-picture-power-rankings-and-the-winners-and-losers-of-th';
+  await page.goto(episode);
+  const credits = page.locator('.cover .credits');
+  await expect(credits.locator('a')).toHaveText([
+    'Sean Fennessey', 'Amanda Dobbins', 'Mike Leigh', 'Yasi Salek', 'Jack Sanders',
+  ]);
+  await expect(page.getByText('In conversation with Mike Leigh', { exact: true })).toBeVisible();
+  await expect(page.getByText('Picked by Yasi Salek', { exact: true })).toHaveCount(5);
+
+  for (const name of ['Mike Leigh', 'Yasi Salek']) {
+    await page.goto(episode);
+    await credits.getByRole('link', { name, exact: true }).click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(name);
+    await expect(page.locator('.cover .eyebrow')).toHaveText(/^Participant · \d+ episodes?$/);
+    await expect(page.locator(`a[href="${episode}"]`)).toBeVisible();
+    await expect(page.getByRole('link', { name: 'All hosts & guests' })).toBeVisible();
+  }
+});
+
 test('no horizontal overflow (responsive fits the viewport)', async ({ page }) => {
   await page.goto('/ep/the-2026-movie-auction-returns');
   const overflow = await page.evaluate(

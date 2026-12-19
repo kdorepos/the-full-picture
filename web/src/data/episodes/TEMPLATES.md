@@ -33,6 +33,12 @@ segments is matched once.
 }
 ```
 
+The episode-level `hosts` array is the combined list of on-air participants,
+not a host-only roster. Include credited hosts, interview guests, guest
+contributors, and any other people clearly on mic. Preserve their appearances
+in the participant index; describe roles in `format` and segment metadata
+(e.g. an interview's `guest` field or a list pick's `by` field).
+
 ## Segments
 
 Every segment has `kind`, `heading`, optional `note` (the gray sub-label), plus

@@ -1,0 +1,369 @@
+{
+  "slug": "the-dune-part-three-deep-dive",
+  "title": "The ‘Dune: Part Three’ Deep Dive",
+  "show": "The Big Picture",
+  "network": "The Ringer",
+  "hosts": [
+    "Sean Fennessey",
+    "Amanda Dobbins",
+    "Mallory Rubin",
+    "Jack Sanders"
+  ],
+  "published": "2026-12-21",
+  "runtimeMin": 88,
+  "format": "Sean, Amanda and Mallory compare notes on opening weekend, get into spoilers for Dune: Part Three and share two rankings of Denis Villeneuve’s trilogy.",
+  "segments": [
+    {
+      "kind": "discussion",
+      "heading": "The opening-weekend double bill",
+      "films": [
+        {
+          "title": "Avengers: Doomsday",
+          "year": 2026,
+          "note": "Mallory likes it a little more the second time around. All three have reservations about the ending, the appeal to nostalgia and the attempt to manufacture another Barbenheimer."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "heading": "The Dune: Part Three deep dive",
+      "note": "Spoilers for the film and Frank Herbert’s Dune Messiah",
+      "films": [
+        {
+          "title": "Dune: Part Three",
+          "year": 2026,
+          "note": "Sean and Amanda find the film more moving the second time around. Mallory likes the bigger role for Chani but finds Paul’s motives harder to follow once Villeneuve changes when the couple have children. All three are in awe of the opening battle and the sandworm heist."
+        }
+      ]
+    },
+    {
+      "kind": "discussion",
+      "heading": "How the first two films set up Paul’s fall",
+      "films": [
+        {
+          "title": "Dune: Part One",
+          "year": 2021,
+          "note": "The finale brings back Paul’s visions of Chani and the war, along with a glimpse of the conversation on Caladan when Leto tells Paul that being his son is enough."
+        },
+        {
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "note": "Mallory singles out Paul’s decision to go south and his Duke of Arrakis speech. Amanda still wonders why everyone goes to war so quickly. They all miss how funny Javier Bardem was as Stilgar."
+        },
+        {
+          "title": "Star Wars",
+          "year": 1977,
+          "note": "Alia’s attack on the shield reminds Sean of the assault on the Death Star and leaves him wondering who he’s rooting for. The third Dune also brings home how much George Lucas borrowed from Frank Herbert."
+        }
+      ]
+    },
+    {
+      "kind": "ranking",
+      "heading": "Sean’s Dune trilogy ranking",
+      "subject": "Denis Villeneuve’s Dune trilogy",
+      "ranked": true,
+      "films": [
+        {
+          "title": "Dune: Part Two",
+          "year": 2024
+        },
+        {
+          "title": "Dune: Part Three",
+          "year": 2026,
+          "note": "Sean suspects recency bias may have put it this high."
+        },
+        {
+          "title": "Dune: Part One",
+          "year": 2021,
+          "note": "Sean knows the modest ending was a deliberate choice, but it’s always left him feeling the movie was unfinished."
+        }
+      ]
+    },
+    {
+      "kind": "ranking",
+      "heading": "Mallory’s Dune trilogy ranking",
+      "subject": "Denis Villeneuve’s Dune trilogy",
+      "ranked": true,
+      "films": [
+        {
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "note": "There’s a case for it as the best science fiction sequel since The Empire Strikes Back."
+        },
+        {
+          "title": "Dune: Part One",
+          "year": 2021
+        },
+        {
+          "title": "Dune: Part Three",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "kind": "discussion",
+      "heading": "Villeneuve’s career and the trilogy’s staying power",
+      "films": [
+        {
+          "title": "Blade Runner 2049",
+          "year": 2017,
+          "note": "Mallory thinks it took years for audiences to appreciate just how good Villeneuve’s sequel was. She can see the same thing happening with the third Dune."
+        },
+        {
+          "title": "Dune",
+          "year": 1984,
+          "note": "Mallory recommends revisiting David Lynch’s adaptation for the sheer pleasure of seeing how weird it gets. They leave it out of the trilogy rankings."
+        }
+      ]
+    }
+  ],
+  "referenced": [
+    {
+      "group": "The double bill and its predecessors",
+      "films": [
+        "Avengers: Endgame (2019)",
+        "Barbie (2023)",
+        "Oppenheimer (2023)"
+      ]
+    },
+    {
+      "group": "Trilogy endings and family troubles",
+      "films": [
+        "The Lord of the Rings: The Return of the King (2003)",
+        "The Godfather Part III (1990)",
+        "Before Midnight (2013)",
+        "Mrs. Doubtfire (1993)"
+      ]
+    },
+    {
+      "group": "Science fiction influences and sequels",
+      "films": [
+        "The Hidden Fortress (1958)",
+        "Flash Gordon (1936)",
+        "The Empire Strikes Back (1980)",
+        "Aliens (1986)",
+        "Terminator 2: Judgment Day (1991)",
+        "Blade Runner (1982)"
+      ]
+    },
+    {
+      "group": "Other Villeneuve films",
+      "films": [
+        "Arrival (2016)",
+        "Prisoners (2013)",
+        "Enemy (2013)",
+        "Sicario (2015)"
+      ]
+    },
+    {
+      "group": "Performances and upcoming coverage",
+      "films": [
+        "A Complete Unknown (2024)",
+        "Avengers: Secret Wars (2027)",
+        "Gatto (2027)",
+        "The Lord of the Rings: The Fellowship of the Ring (2001)",
+        "The Lord of the Rings: The Two Towers (2002)"
+      ]
+    }
+  ],
+  "excluded": {
+    "TV": [
+      "Dune: Prophecy",
+      "Frank Herbert’s Children of Dune",
+      "Sesame Street",
+      "Game of Thrones"
+    ],
+    "Podcasts": [
+      "House of R",
+      "Blank Check",
+      "The Rewatchables",
+      "Fellowship of the Pod"
+    ],
+    "Ads": [
+      "Amazon Prime"
+    ]
+  },
+  "tmdbOverrides": {
+    "Dune: Part One": 438631,
+    "Dune": 841,
+    "Flash Gordon (1936)": 3632,
+    "Enemy (2013)": 181886
+  },
+  "tmdb": {
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "title": "Avengers: Doomsday",
+      "year": 2026
+    },
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
+    },
+    "Dune: Part One": {
+      "id": 438631,
+      "poster": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "title": "Dune",
+      "year": 2021
+    },
+    "Dune: Part Two": {
+      "id": 693134,
+      "poster": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "title": "Dune: Part Two",
+      "year": 2024
+    },
+    "Star Wars": {
+      "id": 11,
+      "poster": "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+      "title": "Star Wars",
+      "year": 1977
+    },
+    "Blade Runner 2049": {
+      "id": 335984,
+      "poster": "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+      "title": "Blade Runner 2049",
+      "year": 2017
+    },
+    "Dune": {
+      "id": 841,
+      "poster": "/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
+      "title": "Dune",
+      "year": 1984
+    },
+    "Avengers: Endgame (2019)": {
+      "id": 299534,
+      "poster": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "title": "Avengers: Endgame",
+      "year": 2019
+    },
+    "Barbie (2023)": {
+      "id": 346698,
+      "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "title": "Barbie",
+      "year": 2023
+    },
+    "Oppenheimer (2023)": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
+    },
+    "The Lord of the Rings: The Return of the King (2003)": {
+      "id": 122,
+      "poster": "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+      "title": "The Lord of the Rings: The Return of the King",
+      "year": 2003
+    },
+    "The Godfather Part III (1990)": {
+      "id": 242,
+      "poster": "/lm3pQ2QoQ16pextRsmnUbG2onES.jpg",
+      "title": "The Godfather Part III",
+      "year": 1990
+    },
+    "Before Midnight (2013)": {
+      "id": 132344,
+      "poster": "/qbGKJmNUroDz75kh5Oafoall89e.jpg",
+      "title": "Before Midnight",
+      "year": 2013
+    },
+    "Mrs. Doubtfire (1993)": {
+      "id": 788,
+      "poster": "/ualFkVe5zYDphGuJv37byW2Suim.jpg",
+      "title": "Mrs. Doubtfire",
+      "year": 1993
+    },
+    "The Hidden Fortress (1958)": {
+      "id": 1059,
+      "poster": "/uQHej0cFJHwSuaENizIZpYtsuNa.jpg",
+      "title": "The Hidden Fortress",
+      "year": 1958
+    },
+    "Flash Gordon (1936)": {
+      "id": 3632,
+      "poster": "/9MPf3bzsw1EtUjlXUGArFD80Y9q.jpg",
+      "title": "Flash Gordon",
+      "year": 1936
+    },
+    "The Empire Strikes Back (1980)": {
+      "id": 1891,
+      "poster": "/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
+      "title": "The Empire Strikes Back",
+      "year": 1980
+    },
+    "Aliens (1986)": {
+      "id": 679,
+      "poster": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+      "title": "Aliens",
+      "year": 1986
+    },
+    "Terminator 2: Judgment Day (1991)": {
+      "id": 280,
+      "poster": "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+      "title": "Terminator 2: Judgment Day",
+      "year": 1991
+    },
+    "Blade Runner (1982)": {
+      "id": 78,
+      "poster": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+      "title": "Blade Runner",
+      "year": 1982
+    },
+    "Arrival (2016)": {
+      "id": 329865,
+      "poster": "/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+      "title": "Arrival",
+      "year": 2016
+    },
+    "Prisoners (2013)": {
+      "id": 146233,
+      "poster": "/uhviyknTT5cEQXbn6vWIqfM4vGm.jpg",
+      "title": "Prisoners",
+      "year": 2013
+    },
+    "Enemy (2013)": {
+      "id": 181886,
+      "poster": "/vf40tyDRKZsBmaLsYeopzfFLzLx.jpg",
+      "title": "Enemy",
+      "year": 2014
+    },
+    "Sicario (2015)": {
+      "id": 273481,
+      "poster": "/lz8vNyXeidqqOdJW9ZjnDAMb5Vr.jpg",
+      "title": "Sicario",
+      "year": 2015
+    },
+    "A Complete Unknown (2024)": {
+      "id": 661539,
+      "poster": "/llWl3GtNoXosbvYboelmoT459NM.jpg",
+      "title": "A Complete Unknown",
+      "year": 2024
+    },
+    "Avengers: Secret Wars (2027)": {
+      "id": 1003598,
+      "poster": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "title": "Avengers: Secret Wars",
+      "year": 2027
+    },
+    "Gatto (2027)": {
+      "id": 1497464,
+      "poster": "/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
+      "title": "Gatto",
+      "year": 2027
+    },
+    "The Lord of the Rings: The Fellowship of the Ring (2001)": {
+      "id": 120,
+      "poster": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001
+    },
+    "The Lord of the Rings: The Two Towers (2002)": {
+      "id": 121,
+      "poster": "/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+      "title": "The Lord of the Rings: The Two Towers",
+      "year": 2002
+    }
+  },
+  "spotifyEpisodeId": "1jc0gVj7c59iOa7mBlcNYi"
+}

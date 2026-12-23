@@ -692,6 +692,12 @@
         "My Neighbor Totoro",
         "Porco Rosso"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "The Odyssey"
+      ]
     }
   ],
   "excluded": {
@@ -710,7 +716,9 @@
   },
   "tmdbOverrides": {
     "Phoenix": 254578,
-    "Nymphomaniac": 258216
+    "Nymphomaniac": 258216,
+    "Cold War": 440298,
+    "The Odyssey": 1368337
   },
   "tmdb": {
     "The Master": {
@@ -1770,10 +1778,10 @@
       "year": 2013
     },
     "Cold War": {
-      "id": 137409,
-      "poster": "/zFiHdFJHppW43xmsnS8whzYnVQ8.jpg",
+      "id": 440298,
+      "poster": "/6rbS8oPIgUMhQgIX8oGVTtlNgLR.jpg",
       "title": "Cold War",
-      "year": 2012
+      "year": 2018
     },
     "Zama": {
       "id": 326382,
@@ -1948,6 +1956,12 @@
       "poster": "/8mIvSvnVBApfORL9N6S38Q7wD6A.jpg",
       "title": "Porco Rosso",
       "year": 1992
+    },
+    "The Odyssey": {
+      "id": 1368337,
+      "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "title": "The Odyssey",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "6uPrpF0xw4Vw6lZ6oLoyTR"

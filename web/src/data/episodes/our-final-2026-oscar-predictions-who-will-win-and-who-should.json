@@ -243,14 +243,14 @@
         },
         {
           "name": "Best Animated Short",
-          "predicted": "Papillon",
+          "predicted": "Butterfly",
           "nominees": [
             {
-              "title": "Papillon",
+              "title": "Butterfly",
               "year": 2025
             },
             {
-              "title": "Forever Green",
+              "title": "Forevergreen",
               "year": 2025
             },
             {
@@ -818,6 +818,12 @@
         "Out of Sight",
         "You've Got Mail"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Oppenheimer"
+      ]
     }
   ],
   "excluded": {
@@ -1054,17 +1060,17 @@
       "title": "Two People Exchanging Saliva",
       "year": 2025
     },
-    "Papillon": {
-      "id": 1401659,
-      "poster": "/huAKMTLo3jwHbgJwCmCRSUBQGcg.jpg",
-      "title": "Papillon",
+    "Butterfly": {
+      "id": 1233361,
+      "poster": "/wM3enj6TmmxmxGpsfARMyUnbpdb.jpg",
+      "title": "Butterfly",
       "year": 2025
     },
-    "Forever Green": {
-      "id": 1591650,
-      "poster": "/9tUZbfMAZGUViK5QABYyiXi6rrw.jpg",
-      "title": "Forever Green",
-      "year": null
+    "Forevergreen": {
+      "id": 1477914,
+      "poster": "/bYmb2SzWZjQvyuBItB3wcO8RAWy.jpg",
+      "title": "Forevergreen",
+      "year": 2025
     },
     "The Girl Who Cried Pearls": {
       "id": 1142149,
@@ -1377,10 +1383,19 @@
       "poster": "/e2uVtH6TpMfUl7WeOM70ezkcjsU.jpg",
       "title": "You've Got Mail",
       "year": 1998
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
     }
   },
   "tmdbOverrides": {
-    "Icarus": 432976
+    "Icarus": 432976,
+    "Butterfly": 1233361,
+    "Forevergreen": 1477914,
+    "Oppenheimer": 872585
   },
   "spotifyEpisodeId": "5c2w9FfiBzg6DocnbrL5FV"
 }

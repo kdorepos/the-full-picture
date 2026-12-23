@@ -238,7 +238,7 @@
           "note": "The Best Picture / Director frontrunner, pointedly shut out at NYFCC; Matt Damon."
         },
         {
-          "title": "Wild Horse 9",
+          "title": "Wild Horse Nine",
           "year": 2026,
           "note": "NBR acting wins for Malkovich and Buscemi."
         },
@@ -443,7 +443,7 @@
           "note": "Sebastian Stan."
         },
         {
-          "title": "Werewolf",
+          "title": "Werwulf",
           "year": 2026,
           "note": "Aaron Taylor-Johnson; unseen, Sean doubts it contends."
         },
@@ -533,7 +533,7 @@
         "Barbie",
         "F1",
         "The Wife",
-        "Mosquito Bowl"
+        "The Mosquito Bowl"
       ]
     }
   ],
@@ -561,7 +561,11 @@
   },
   "tmdbOverrides": {
     "Barbie": 346698,
-    "The Wife": 340613
+    "The Wife": 340613,
+    "Werwulf": 1421903,
+    "Wild Horse Nine": 891621,
+    "The Fantastic Four: First Steps": 617126,
+    "The Mosquito Bowl": 1458300
   },
   "tmdb": {
     "Alfie": {
@@ -822,7 +826,12 @@
       "title": "The Odyssey",
       "year": 2026
     },
-    "Wild Horse 9": null,
+    "Wild Horse Nine": {
+      "id": 891621,
+      "poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "title": "Wild Horse Nine",
+      "year": 2026
+    },
     "Rose": {
       "id": 1176962,
       "poster": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
@@ -985,7 +994,12 @@
       "title": "Materialists",
       "year": 2025
     },
-    "The Fantastic Four: First Steps": null,
+    "The Fantastic Four: First Steps": {
+      "id": 617126,
+      "poster": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+      "title": "The Fantastic 4: First Steps",
+      "year": 2025
+    },
     "Top Gun: Maverick": {
       "id": 361743,
       "poster": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
@@ -1034,11 +1048,11 @@
       "title": "Fjord",
       "year": 2026
     },
-    "Werewolf": {
-      "id": 1575492,
-      "poster": "/eI1TSAlcAogbBDvryT0dJZtEKnv.jpg",
-      "title": "Werewolf",
-      "year": 2025
+    "Werwulf": {
+      "id": 1421903,
+      "poster": "/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "title": "Werwulf",
+      "year": 2026
     },
     "28 Years Later: The Bone Temple": {
       "id": 1272837,
@@ -1130,7 +1144,12 @@
       "title": "The Wife",
       "year": 2017
     },
-    "Mosquito Bowl": null
+    "The Mosquito Bowl": {
+      "id": 1458300,
+      "poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "title": "The Mosquito Bowl",
+      "year": 2026
+    }
   },
   "spotifyEpisodeId": "146rekfuU9Ww1bWSKCtOFE"
 }

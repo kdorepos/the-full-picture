@@ -105,7 +105,7 @@
           "note": "Live-action bomb, $315M worldwide. Sean's biggest prediction miss and maybe the end of Disney live-action."
         },
         {
-          "title": "Minions and Monsters",
+          "title": "Minions & Monsters",
           "year": 2026,
           "note": "$518M reads as failure only against a franchise that clears $900M a pop; still profitable on ~$85M."
         },
@@ -363,7 +363,7 @@
         "Days of Thunder",
         "F1",
         "Anything But Ghosts",
-        "Hadestown",
+        "Hadestown: The Musical",
         "The Devil Wears Prada",
         "Toy Story 4",
         "Toy Story 3",
@@ -374,7 +374,7 @@
         "Avatar",
         "Shrek",
         "Pirates of the Caribbean",
-        "Cat in the Hat",
+        "The Cat in the Hat",
         "Moana 2",
         "Tangled",
         "Ponyo",
@@ -428,7 +428,7 @@
         "Snatch",
         "Thief",
         "Marty Supreme",
-        "Daddy Long Legs",
+        "Daddy Longlegs",
         "Beverly Hills Cop",
         "The Score",
         "Honey, I Shrunk the Kids",
@@ -448,7 +448,7 @@
         "Death Proof",
         "Collateral",
         "Inland Empire",
-        "Whale Fall"
+        "Whalefall"
       ]
     }
   ],
@@ -581,7 +581,12 @@
       "title": "Moana",
       "year": 2026
     },
-    "Minions and Monsters": null,
+    "Minions & Monsters": {
+      "id": 1315772,
+      "poster": "/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+      "title": "Minions & Monsters",
+      "year": 2026
+    },
     "The Mandalorian and Grogu": {
       "id": 1228710,
       "poster": "/fsSMj6TJ6qtMnpg6UIw8TzUeEyE.jpg",
@@ -612,7 +617,12 @@
       "title": "Disclosure Day",
       "year": 2026
     },
-    "Billie Eilish: Hit Me Hard and Soft - The Tour": null,
+    "Billie Eilish: Hit Me Hard and Soft - The Tour": {
+      "id": 1515899,
+      "poster": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
+      "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+      "year": 2026
+    },
     "Power Ballad": {
       "id": 1284016,
       "poster": "/sGgX2K0SJqw90Ju8TONdhDVwlzT.jpg",
@@ -926,7 +936,12 @@
       "title": "Anything but Ghosts",
       "year": null
     },
-    "Hadestown": null,
+    "Hadestown: The Musical": {
+      "id": 1439808,
+      "poster": "/iJNVygzkuOSCOdCPNI1nLSeF7sz.jpg",
+      "title": "Hadestown: The Musical",
+      "year": 2026
+    },
     "The Devil Wears Prada": {
       "id": 350,
       "poster": "/8912AsVuS7Sj915apArUFbv6F9L.jpg",
@@ -982,7 +997,12 @@
       "year": 2001
     },
     "Pirates of the Caribbean": null,
-    "Cat in the Hat": null,
+    "The Cat in the Hat": {
+      "id": 1117898,
+      "poster": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "title": "The Cat in the Hat",
+      "year": 2026
+    },
     "Moana 2": {
       "id": 1241982,
       "poster": "/aLVkiINlIeCkcZIzb7XHzPYgO6L.jpg",
@@ -1241,7 +1261,12 @@
       "title": "Marty Supreme",
       "year": 2025
     },
-    "Daddy Long Legs": null,
+    "Daddy Longlegs": {
+      "id": 58251,
+      "poster": "/lnHRAJ5ucoIXDRCVxfdABpK60OS.jpg",
+      "title": "Daddy Longlegs",
+      "year": 2010
+    },
     "Beverly Hills Cop": {
       "id": 90,
       "poster": "/eBJEvKkhQ0tUt1dBAcTEYW6kCle.jpg",
@@ -1356,13 +1381,22 @@
       "title": "Inland Empire",
       "year": 2006
     },
-    "Whale Fall": null
+    "Whalefall": {
+      "id": 1255833,
+      "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "title": "Whalefall",
+      "year": 2026
+    }
   },
   "tmdbOverrides": {
     "Last Days": 1665,
     "Prince of the City": 32047,
-    "Daddy Long Legs": null,
-    "Whale Fall": null
+    "Minions & Monsters": 1315772,
+    "Billie Eilish: Hit Me Hard and Soft - The Tour": 1515899,
+    "Hadestown: The Musical": 1439808,
+    "The Cat in the Hat": 1117898,
+    "Daddy Longlegs": 58251,
+    "Whalefall": 1255833
   },
   "spotifyEpisodeId": "4RFKWCUC3IzNJROFCJx2Dg"
 }

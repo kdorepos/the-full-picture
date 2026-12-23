@@ -282,6 +282,12 @@
         "The Incredibles",
         "Predator: Badlands"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Oppenheimer"
+      ]
     }
   ],
   "excluded": {
@@ -902,6 +908,12 @@
       "poster": "/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg",
       "title": "Predator: Badlands",
       "year": 2025
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
     }
   },
   "spotifyEpisodeId": "2mH83jgb0l2L2LE0AIVtaG",
@@ -909,6 +921,7 @@
     "Paul McCartney: Man on the Run": 1260643,
     "Ready or Not 2: Here I Come": 1266127,
     "The AI Doc: Or How I Became an Apocaloptimist": 1596335,
-    "Mike & Nick & Nick & Alice": 1115544
+    "Mike & Nick & Nick & Alice": 1115544,
+    "Oppenheimer": 872585
   }
 }

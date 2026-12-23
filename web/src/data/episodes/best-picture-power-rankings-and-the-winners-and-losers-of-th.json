@@ -852,7 +852,12 @@
       "title": "Fatherland",
       "year": 2026
     },
-    "Filipiñana (2026)": null,
+    "Filipiñana (2026)": {
+      "id": 1417935,
+      "poster": "/paJZyL5uwTJZLlWbEcN6MbFLGYA.jpg",
+      "title": "Filipiñana",
+      "year": 2026
+    },
     "Minotaur (2026)": {
       "id": 848700,
       "poster": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
@@ -1162,7 +1167,7 @@
     "Ben'Imana (2026)": 1405200,
     "Coward (2026)": 1437981,
     "Fatherland (2026)": 1437696,
-    "Filipiñana (2026)": null,
+    "Filipiñana (2026)": 1417935,
     "Minotaur (2026)": 848700,
     "Rose (2026)": 1176962,
     "My Undesirable Friends: Part I - Last Air in Moscow (2024)": 1326015,

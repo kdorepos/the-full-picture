@@ -221,7 +221,8 @@
     "The Last Interview": 1475047,
     "Cloud": 1244244,
     "Leviathan": 265180,
-    "Cold War": 440298
+    "Cold War": 440298,
+    "The Entertainment System": 896707
   },
   "tmdb": {
     "Club Kid": {
@@ -542,7 +543,12 @@
       "title": "Three Colors: Red",
       "year": 1994
     },
-    "The Entertainment System": null,
+    "The Entertainment System": {
+      "id": 896707,
+      "poster": "/2AaTNAhTZSvQrdUeajE4hFdafjp.jpg",
+      "title": "The Entertainment System Is Down",
+      "year": null
+    },
     "La Bola Negra": {
       "id": 1422041,
       "poster": "/iKv3KYVmLtfSyFvynYLyJWjIru3.jpg",

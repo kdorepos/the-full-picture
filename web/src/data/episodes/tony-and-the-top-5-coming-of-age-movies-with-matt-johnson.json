@@ -190,7 +190,7 @@
         "Coal Miner's Daughter",
         "The Straight Story",
         "Mud",
-        "The Bike Riders",
+        "The Bikeriders",
         "Magic: The Gathering"
       ]
     }
@@ -216,7 +216,10 @@
     ]
   },
   "tmdbOverrides": {
-    "Manhunter": 11454
+    "Manhunter": 11454,
+    "Nirvanna the Band the Show the Movie": 1154538,
+    "Juror No. 2": 1106739,
+    "The Bikeriders": 1008409
   },
   "tmdb": {
     "Tony": {
@@ -297,7 +300,12 @@
       "title": "Juice",
       "year": 1992
     },
-    "Nirvanna the Band the Show the Movie": null,
+    "Nirvanna the Band the Show the Movie": {
+      "id": 1154538,
+      "poster": "/sm5TGX8WbnCd9Uo26cLyTxVwA1n.jpg",
+      "title": "Nirvanna the Band the Show the Movie",
+      "year": 2026
+    },
     "BlackBerry": {
       "id": 1016084,
       "poster": "/nQSvHZDuMlrZdm7ooMo8gb4CXhW.jpg",
@@ -430,7 +438,12 @@
       "title": "Cry Macho",
       "year": 2021
     },
-    "Juror No. 2": null,
+    "Juror No. 2": {
+      "id": 1106739,
+      "poster": "/ugQkpGajKFQ8eyOEhGheR0HfWQ.jpg",
+      "title": "Juror #2",
+      "year": 2024
+    },
     "In the Line of Fire": {
       "id": 9386,
       "poster": "/3NvOFpmyECI3DNExYMtFIRcGMsu.jpg",
@@ -533,7 +546,12 @@
       "title": "Mud",
       "year": 2013
     },
-    "The Bike Riders": null,
+    "The Bikeriders": {
+      "id": 1008409,
+      "poster": "/ApMuukdDAOR2rgaFDZIcjfigi64.jpg",
+      "title": "The Bikeriders",
+      "year": 2024
+    },
     "Magic: The Gathering": {
       "id": 1430736,
       "poster": "/q2u1TPJDuqutmFeukuAvDIx5fEu.jpg",

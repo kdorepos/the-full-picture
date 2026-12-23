@@ -62,7 +62,7 @@
           "note": "Live-action remake, dir. Thomas Kail. Sean: DOA, CGI hell, no case for being 30-45 minutes longer than the 91-minute original."
         },
         {
-          "title": "Minions and Monsters",
+          "title": "Minions & Monsters",
           "year": 2026,
           "note": "Seventh Minions feature, 1920s Hollywood, dir. Pierre Coffin. Amanda charmed (Babylon with minions); Sean bored. Underperformed at $149M."
         },
@@ -102,7 +102,7 @@
           "note": "Nearly dialogue-free Detroit revenge picture, dir. Potsy Ponciroli, Alan Richson. Formally bold, doesn't fully cohere; Fleetwood Mac needle drop."
         },
         {
-          "title": "Voicemails for Isabel",
+          "title": "Voicemails for Isabelle",
           "year": 2026,
           "note": "Netflix rom-com, Zoey Deutch, Nick Robinson. Grief-then-wrong-number premise you see coming; dessert-nacho food truck and all. Not bad."
         },
@@ -215,7 +215,7 @@
         "Enola Holmes 3",
         "Heartstopper Forever",
         "Descendants: Wicked Wonderland",
-        "Avatar: The Last Airbender",
+        "Avatar Aang: The Last Airbender",
         "Rose of Nevada",
         "The Kidnapping of Arabella",
         "Rosebush Pruning"
@@ -265,7 +265,7 @@
         "Super Troopers 3",
         "Teenage Sex and Death at Camp Miasma",
         "Ice Cream Man",
-        "Rivals of Amziah King",
+        "The Rivals of Amziah King",
         "Nimrods",
         "Insidious",
         "Spa Weekend"
@@ -304,7 +304,11 @@
     "Infested": 1063879,
     "Law of Desire": 4043,
     "Stranger Than Paradise": 469,
-    "Matchbox": 1631887
+    "Matchbox": 1148365,
+    "Minions & Monsters": 1315772,
+    "Voicemails for Isabelle": 614945,
+    "Avatar Aang: The Last Airbender": 980431,
+    "The Rivals of Amziah King": 1124142
   },
   "tmdb": {
     "The Odyssey": {
@@ -343,7 +347,12 @@
       "title": "Moana",
       "year": 2026
     },
-    "Minions and Monsters": null,
+    "Minions & Monsters": {
+      "id": 1315772,
+      "poster": "/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+      "title": "Minions & Monsters",
+      "year": 2026
+    },
     "The Dink": {
       "id": 1361774,
       "poster": "/8dq7vaUkXPqwqKxBFW4qJNBWeop.jpg",
@@ -386,7 +395,12 @@
       "title": "Motor City",
       "year": 2026
     },
-    "Voicemails for Isabel": null,
+    "Voicemails for Isabelle": {
+      "id": 614945,
+      "poster": "/canZTWSxACSnAluir3dCtMxKpA1.jpg",
+      "title": "Voicemails for Isabelle",
+      "year": 2026
+    },
     "The Samurai and the Prisoner": {
       "id": 1620313,
       "poster": "/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg",
@@ -645,7 +659,12 @@
       "title": "Descendants: Wicked Wonderland",
       "year": 2026
     },
-    "Avatar: The Last Airbender": null,
+    "Avatar Aang: The Last Airbender": {
+      "id": 980431,
+      "poster": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+      "title": "Avatar Aang: The Last Airbender",
+      "year": 2026
+    },
     "Rose of Nevada": {
       "id": 1399525,
       "poster": "/rqHgjvD5HV0ojj4CEV31ztertPK.jpg",
@@ -725,9 +744,9 @@
       "year": 2015
     },
     "Matchbox": {
-      "id": 1631887,
-      "poster": "/9jldgwqF3fwr027N6NRoU8NBanB.jpg",
-      "title": "Matchbox",
+      "id": 1148365,
+      "poster": "/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+      "title": "Matchbox the Movie",
       "year": 2026
     },
     "War Machine": {
@@ -850,7 +869,12 @@
       "title": "Ice Cream Man",
       "year": 2026
     },
-    "Rivals of Amziah King": null,
+    "The Rivals of Amziah King": {
+      "id": 1124142,
+      "poster": "/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
+      "title": "The Rivals of Amziah King",
+      "year": 2026
+    },
     "Nimrods": {
       "id": 1432474,
       "poster": "/tDTfqu5XJbtUwstRRnWaUcoHxM2.jpg",

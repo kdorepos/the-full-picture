@@ -170,7 +170,7 @@
           "note": "Mean frontier farmer who mail-orders Liv Ullmann; fights a real bear."
         },
         {
-          "title": "The French Connection II",
+          "title": "French Connection II",
           "year": 1975,
           "note": "A money-grab sequel; garbage next to the original."
         },
@@ -691,7 +691,12 @@
       "title": "Zandy's Bride",
       "year": 1974
     },
-    "The French Connection II": null,
+    "French Connection II": {
+      "id": 10711,
+      "poster": "/55slIJqWAJSd8JdNnmq2oYlqBkX.jpg",
+      "title": "French Connection II",
+      "year": 1975
+    },
     "Lucky Lady": {
       "id": 78353,
       "poster": "/ZqXvQXzOGFBNP674rA5xrI6J23.jpg",
@@ -1378,7 +1383,8 @@
     }
   },
   "tmdbOverrides": {
-    "Bye Bye Birdie": 25167
+    "Bye Bye Birdie": 25167,
+    "French Connection II": 10711
   },
   "spotifyEpisodeId": "19uepCTLwjwhOIORfpFsRk"
 }

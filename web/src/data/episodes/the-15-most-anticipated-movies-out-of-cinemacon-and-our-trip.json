@@ -153,7 +153,7 @@
         "Practical Magic 2",
         "The Mandalorian and Grogu",
         "Masters of the Universe",
-        "Grand Gear"
+        "Grandgear"
       ]
     },
     {
@@ -245,6 +245,12 @@
         "The Electric State",
         "Cherry",
         "The Gray Man"
+      ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Oppenheimer"
       ]
     }
   ],
@@ -446,7 +452,12 @@
       "title": "Masters of the Universe",
       "year": 2026
     },
-    "Grand Gear": null,
+    "Grandgear": {
+      "id": 1388496,
+      "poster": null,
+      "title": "Grandgear",
+      "year": 2028
+    },
     "Toy Story 5": {
       "id": 1084244,
       "poster": "/wLvUuBF2Yj0JmMGLUdRRVu7LvNB.jpg",
@@ -623,16 +634,16 @@
       "year": 2010
     },
     "Birdman": {
-      "id": 435092,
-      "poster": "/9n0u3Ee7OUjgeyF5kIwahxkf4xm.jpg",
-      "title": "Birdman",
-      "year": 2015
+      "id": 194662,
+      "poster": "/rHUg2AuIuLSIYMYFgavVwqt1jtc.jpg",
+      "title": "Birdman or (The Unexpected Virtue of Ignorance)",
+      "year": 2014
     },
     "Bardo": {
-      "id": 1146758,
-      "poster": "/gnT0mjLikYVaGmMib8C5mEb8ayu.jpg",
-      "title": "Bardo",
-      "year": 2016
+      "id": 685691,
+      "poster": "/3e6RA0CzFDC0pz5TqiRlbHcsc2n.jpg",
+      "title": "BARDO, False Chronicle of a Handful of Truths",
+      "year": 2022
     },
     "Amores Perros": {
       "id": 55,
@@ -897,10 +908,20 @@
       "poster": "/8cXbitsS6dWQ5gfMTZdorpAAzEH.jpg",
       "title": "The Gray Man",
       "year": 2022
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
     }
   },
   "spotifyEpisodeId": "5XTWKwRxR1hEWjdnVaLPCm",
   "tmdbOverrides": {
-    "War Machine": 354287
+    "War Machine": 354287,
+    "Birdman": 194662,
+    "Bardo": 685691,
+    "Grandgear": 1388496,
+    "Oppenheimer": 872585
   }
 }

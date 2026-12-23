@@ -262,6 +262,12 @@
         "Project Hail Mary",
         "The Lost Daughter"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "One Battle After Another"
+      ]
     }
   ],
   "excluded": {
@@ -286,7 +292,8 @@
   },
   "tmdbOverrides": {
     "Tower": 125733,
-    "Tony": 1329016
+    "Tony": 1329016,
+    "One Battle After Another": 1054867
   },
   "tmdb": {
     "Top Gun: Maverick": {
@@ -642,6 +649,12 @@
       "poster": "/t1oLNRFixpFOVsyz1HCqCUW3wiW.jpg",
       "title": "The Lost Daughter",
       "year": 2021
+    },
+    "One Battle After Another": {
+      "id": 1054867,
+      "poster": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+      "title": "One Battle After Another",
+      "year": 2025
     }
   },
   "spotifyEpisodeId": "20R2EfPopUxFunXlKCB41W"

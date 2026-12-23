@@ -64,7 +64,7 @@
           "note": "No. 2 - rapturous but slow; needs acting noms (Ivan de la Fuente, Penélope Cruz) to actually win."
         },
         {
-          "title": "Wild Horse 9",
+          "title": "Wild Horse Nine",
           "year": 2026,
           "note": "No. 3 - Malkovich the likely winner, McDonagh in original screenplay, maybe Rockwell in supporting."
         },
@@ -156,7 +156,7 @@
         "Fahrenheit 9/11",
         "Resident Evil",
         "Mortal Kombat 2",
-        "Legend of Zelda",
+        "The Legend of Zelda",
         "Three Identical Strangers",
         "Apollo 11",
         "The Irishman",
@@ -221,8 +221,8 @@
         "The Invite",
         "Michael",
         "Being Human",
-        "The Adventures of Cliff Booth",
-        "Werewolf",
+        "The Further Mis-Adventures of Cliff Booth",
+        "Werwulf",
         "Impossible Love",
         "Josephine",
         "Ink",
@@ -297,7 +297,14 @@
     "Sense and Sensibility (1995)": 4584,
     "Pride and Prejudice": 4348,
     "Fresh": 787752,
-    "Being Human": 1450954
+    "Being Human": 1450954,
+    "Werwulf": 1421903,
+    "Wild Horse Nine": 891621,
+    "Mortal Kombat 2": 931285,
+    "The Legend of Zelda": 1177369,
+    "The Batman": 414906,
+    "The Batman Part Two": 806704,
+    "The Further Mis-Adventures of Cliff Booth": 1457866
   },
   "tmdb": {
     "Street Fighter": {
@@ -330,7 +337,12 @@
       "title": "La bola negra",
       "year": 2026
     },
-    "Wild Horse 9": null,
+    "Wild Horse Nine": {
+      "id": 891621,
+      "poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "title": "Wild Horse Nine",
+      "year": 2026
+    },
     "You Can See Everything": {
       "id": 1765072,
       "poster": "/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
@@ -427,8 +439,18 @@
       "title": "Resident Evil",
       "year": 2026
     },
-    "Mortal Kombat 2": null,
-    "Legend of Zelda": null,
+    "Mortal Kombat 2": {
+      "id": 931285,
+      "poster": "/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
+      "title": "Mortal Kombat II",
+      "year": 2026
+    },
+    "The Legend of Zelda": {
+      "id": 1177369,
+      "poster": "/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
+      "title": "The Legend of Zelda",
+      "year": 2027
+    },
     "Three Identical Strangers": {
       "id": 489988,
       "poster": "/esPoJNMBsgWXahv8gILIl5K6sFk.jpg",
@@ -477,8 +499,18 @@
       "title": "Elden Ring",
       "year": 2028
     },
-    "The Batman": null,
-    "The Batman Part Two": null,
+    "The Batman": {
+      "id": 414906,
+      "poster": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "title": "The Batman",
+      "year": 2022
+    },
+    "The Batman Part Two": {
+      "id": 806704,
+      "poster": "/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
+      "title": "The Batman: Part II",
+      "year": 2028
+    },
     "Raiders of the Lost Ark": {
       "id": 85,
       "poster": "/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
@@ -653,12 +685,17 @@
       "title": "Being Human",
       "year": 2025
     },
-    "The Adventures of Cliff Booth": null,
-    "Werewolf": {
-      "id": 1786352,
-      "poster": "/r7VOGrUYnjFaadFP9syZ0rVLZ9X.jpg",
-      "title": "Werewolf",
-      "year": 2022
+    "The Further Mis-Adventures of Cliff Booth": {
+      "id": 1457866,
+      "poster": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026
+    },
+    "Werwulf": {
+      "id": 1421903,
+      "poster": "/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "title": "Werwulf",
+      "year": 2026
     },
     "Impossible Love": {
       "id": 295276,

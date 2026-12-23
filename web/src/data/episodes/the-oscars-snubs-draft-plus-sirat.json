@@ -223,6 +223,14 @@
         "It Was Just an Accident",
         "Sorcerer"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "One Battle After Another",
+        "Oppenheimer",
+        "Sinners"
+      ]
     }
   ],
   "excluded": {
@@ -559,6 +567,29 @@
       "poster": "/2b7oexm173SF1FSEq0DdgxZZNRH.jpg",
       "title": "Sorcerer",
       "year": 1977
+    },
+    "One Battle After Another": {
+      "id": 1054867,
+      "poster": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+      "title": "One Battle After Another",
+      "year": 2025
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
+    },
+    "Sinners": {
+      "id": 1233413,
+      "poster": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+      "title": "Sinners",
+      "year": 2025
     }
+  },
+  "tmdbOverrides": {
+    "One Battle After Another": 1054867,
+    "Oppenheimer": 872585,
+    "Sinners": 1233413
   }
 }

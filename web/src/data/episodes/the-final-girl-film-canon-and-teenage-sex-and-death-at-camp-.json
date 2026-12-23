@@ -1,6 +1,6 @@
 {
   "slug": "the-final-girl-film-canon-and-teenage-sex-and-death-at-camp-",
-  "title": "The Final Girl Film Canon and ‘Teenage Sex and Death at Camp Miasma’ With Gillian Anderson, Hannah Einbinder, and Jane Schoenbrunn!",
+  "title": "The Final Girl Film Canon and ‘Teenage Sex and Death at Camp Miasma’ With Gillian Anderson, Hannah Einbinder, and Jane Schoenbrun!",
   "show": "The Big Picture",
   "network": "The Ringer",
   "hosts": [
@@ -12,7 +12,7 @@
   ],
   "published": "2026-08-14",
   "runtimeMin": 115,
-  "format": "Sean and critic Adam Nayman review Jane Schoenbrunn's meta-slasher, walk the final-girl canon, then Schoenbrunn, Hannah Einbinder, and Gillian Anderson come on to talk the movie through.",
+  "format": "Sean and critic Adam Nayman review Jane Schoenbrun's meta-slasher, walk the final-girl canon, then Schoenbrun, Hannah Einbinder, and Gillian Anderson come on to talk the movie through.",
   "segments": [
     {
       "kind": "review",
@@ -23,7 +23,7 @@
         {
           "title": "Teenage Sex and Death at Camp Miasma",
           "year": 2026,
-          "note": "Jane Schoenbrunn's third feature: a queer director obsessed with casting the original final girl of the slasher franchise she's rebooting. Hannah Einbinder as Chris, Gillian Anderson as Billie. Candy-coated where TV Glow was melancholy; a Counting Crows needle drop scores the mid-film POV kill."
+          "note": "Jane Schoenbrun's third feature: a queer director obsessed with casting the original final girl of the slasher franchise she's rebooting. Hannah Einbinder as Chris, Gillian Anderson as Billie. Candy-coated where TV Glow was melancholy; a Counting Crows needle drop scores the mid-film POV kill."
         }
       ]
     },
@@ -175,7 +175,7 @@
     {
       "kind": "interview",
       "heading": "In conversation",
-      "guest": "Jane Schoenbrunn, Hannah Einbinder & Gillian Anderson on",
+      "guest": "Jane Schoenbrun, Hannah Einbinder & Gillian Anderson on",
       "films": [
         {
           "title": "Teenage Sex and Death at Camp Miasma",
@@ -185,7 +185,7 @@
         {
           "title": "Abbott and Costello Meet Frankenstein",
           "year": 1948,
-          "note": "Schoenbrunn's first horror, off their grandmother's VHS."
+          "note": "Schoenbrun's first horror, off their grandmother's VHS."
         },
         {
           "title": "Silent Hill",
@@ -195,10 +195,10 @@
         {
           "title": "The End of Evangelion",
           "year": 1997,
-          "note": "Schoenbrunn's last-great: caught it at the Regal, extra-large Icee. 'Disgusting.'"
+          "note": "Schoenbrun's last-great: caught it at the Regal, extra-large Icee. 'Disgusting.'"
         },
         {
-          "title": "Bouchera",
+          "title": "Bouchra",
           "year": 2026,
           "note": "Einbinder's last-great: an animated sapphic French-Moroccan family dramedy."
         },
@@ -212,7 +212,7 @@
   ],
   "referenced": [
     {
-      "group": "Jane Schoenbrunn's other films",
+      "group": "Jane Schoenbrun's other films",
       "films": [
         "I Saw the TV Glow",
         "We're All Going to the World's Fair",
@@ -229,7 +229,7 @@
         "Commando",
         "The Blair Witch Project",
         "Paranormal Activity",
-        "The Backrooms",
+        "Backrooms",
         "Fatal Attraction",
         "I Know What You Did Last Summer",
         "Resident Evil",
@@ -273,7 +273,12 @@
   "tmdbOverrides": {
     "Collective Unconscious": 362216,
     "Scary Movie": 4247,
-    "I Know What You Did Last Summer": 3597
+    "I Know What You Did Last Summer": 3597,
+    "A Nightmare on Elm Street 2: Freddy's Revenge": 10014,
+    "Abbott and Costello Meet Frankenstein": 3073,
+    "The End of Evangelion": 18491,
+    "Bouchra": 1517206,
+    "Backrooms": 1083381
   },
   "tmdb": {
     "Teenage Sex and Death at Camp Miasma": {
@@ -330,7 +335,12 @@
       "title": "A Nightmare on Elm Street",
       "year": 1984
     },
-    "A Nightmare on Elm Street 2: Freddy's Revenge": null,
+    "A Nightmare on Elm Street 2: Freddy's Revenge": {
+      "id": 10014,
+      "poster": "/53kxYw0G3o55yJ23K7s7KMaOyAM.jpg",
+      "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+      "year": 1985
+    },
     "Sleepaway Camp": {
       "id": 13567,
       "poster": "/icRAuGsmXl62Ns0qrTuo9uiP6U1.jpg",
@@ -445,15 +455,30 @@
       "title": "Obsession",
       "year": 2026
     },
-    "Abbott and Costello Meet Frankenstein": null,
+    "Abbott and Costello Meet Frankenstein": {
+      "id": 3073,
+      "poster": "/tCMtyjL7aFRalXBDkHKz1bMVRHm.jpg",
+      "title": "Bud Abbott and Lou Costello Meet Frankenstein",
+      "year": 1948
+    },
     "Silent Hill": {
       "id": 588,
       "poster": "/r0bEDWO2w4a43K2xTNSF284qOsc.jpg",
       "title": "Silent Hill",
       "year": 2006
     },
-    "The End of Evangelion": null,
-    "Bouchera": null,
+    "The End of Evangelion": {
+      "id": 18491,
+      "poster": "/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg",
+      "title": "Neon Genesis Evangelion: The End of Evangelion",
+      "year": 1997
+    },
+    "Bouchra": {
+      "id": 1517206,
+      "poster": "/vphG0OWe7kL0P5xzQJiGNwKZ4EU.jpg",
+      "title": "Bouchra",
+      "year": 2026
+    },
     "The Invite": {
       "id": 950028,
       "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
@@ -520,7 +545,12 @@
       "title": "Paranormal Activity",
       "year": 2007
     },
-    "The Backrooms": null,
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
     "Fatal Attraction": {
       "id": 10998,
       "poster": "/vjB9XwJKnYqFKKjhWcE6WpAf5Ki.jpg",

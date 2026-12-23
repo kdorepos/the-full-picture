@@ -81,7 +81,7 @@
         "Eternals",
         "The Fantastic Four: First Steps",
         "Resident Evil",
-        "Prime Time"
+        "Primetime"
       ]
     },
     {
@@ -121,7 +121,7 @@
         "The Housemaid",
         "Avengers: Secret Wars",
         "The Odyssey",
-        "Cliff Booth",
+        "The Further Mis-Adventures of Cliff Booth",
         "The Riders",
         "Ocean's Fourteen"
       ]
@@ -292,14 +292,24 @@
       "title": "Eternals",
       "year": 2021
     },
-    "The Fantastic Four: First Steps": null,
+    "The Fantastic Four: First Steps": {
+      "id": 617126,
+      "poster": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+      "title": "The Fantastic 4: First Steps",
+      "year": 2025
+    },
     "Resident Evil": {
       "id": 1423191,
       "poster": "/i7UyjfPio0VFHB9rBUZSFyhOoM8.jpg",
       "title": "Resident Evil",
       "year": 2026
     },
-    "Prime Time": null,
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "title": "Primetime",
+      "year": 2026
+    },
     "Cars": {
       "id": 920,
       "poster": "/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
@@ -408,7 +418,12 @@
       "title": "Dead Calm",
       "year": 1989
     },
-    "Starfighter": null,
+    "Starfighter": {
+      "id": 1417668,
+      "poster": "/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+      "title": "Star Wars: Starfighter",
+      "year": 2027
+    },
     "Dune: Part Three": {
       "id": 1170608,
       "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
@@ -439,7 +454,12 @@
       "title": "The Odyssey",
       "year": 2026
     },
-    "Cliff Booth": null,
+    "The Further Mis-Adventures of Cliff Booth": {
+      "id": 1457866,
+      "poster": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026
+    },
     "The Riders": {
       "id": 1139422,
       "poster": null,
@@ -730,8 +750,10 @@
     }
   },
   "tmdbOverrides": {
-    "Prime Time": null,
-    "Starfighter": null
+    "Starfighter": 1417668,
+    "The Fantastic Four: First Steps": 617126,
+    "Primetime": 1375441,
+    "The Further Mis-Adventures of Cliff Booth": 1457866
   },
   "spotifyEpisodeId": "0Gj0ydp6xRExgB8cTbWQy2"
 }

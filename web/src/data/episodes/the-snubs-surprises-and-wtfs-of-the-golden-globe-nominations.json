@@ -48,7 +48,7 @@
           "note": "Pedro Pascal nom; its score, DQ'd at the Academy, would likely have won. Original-song nom survives."
         },
         {
-          "title": "Dune Part 3",
+          "title": "Dune: Part Three",
           "year": 2026,
           "note": "The day's big snub; only Zimmer's score. No Villeneuve, no Chalamet, not even in the box office category."
         },
@@ -88,12 +88,12 @@
           "note": "Sondra Hüller."
         },
         {
-          "title": "Wild Horse 9",
+          "title": "Wild Horse Nine",
           "year": 2026,
-          "note": "McDonough, who always plays well at the Globes."
+          "note": "McDonagh, who always plays well at the Globes."
         },
         {
-          "title": "Cliff Booth",
+          "title": "The Further Mis-Adventures of Cliff Booth",
           "year": 2026,
           "note": "Fincher; zero noms."
         },
@@ -148,7 +148,7 @@
           "note": "Mike Leigh; Kato Flynn its lone nom."
         },
         {
-          "title": "Prime Time",
+          "title": "Primetime",
           "year": 2026,
           "note": "Robert Pattinson for drama."
         },
@@ -158,12 +158,12 @@
           "note": "Jackson biopic; best song and the box office award. Billion-dollar hit."
         },
         {
-          "title": "Back Rooms",
+          "title": "Backrooms",
           "year": 2026,
           "note": "Cinematic and Box Office Achievement nominee."
         },
         {
-          "title": "Godzilla Mighty Zero",
+          "title": "Godzilla Minus Zero",
           "year": 2026,
           "note": "Box office award."
         },
@@ -224,7 +224,7 @@
     {
       "group": "In the Josephine interview",
       "films": [
-        "Soft and Quiet",
+        "Soft & Quiet",
         "Saved",
         "A Prophet",
         "Hook",
@@ -289,7 +289,12 @@
       "title": "Behemoth!",
       "year": 2026
     },
-    "Dune Part 3": null,
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
+    },
     "The Debut": {
       "id": 1391239,
       "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
@@ -332,8 +337,18 @@
       "title": "Project Hail Mary",
       "year": 2026
     },
-    "Wild Horse 9": null,
-    "Cliff Booth": null,
+    "Wild Horse Nine": {
+      "id": 891621,
+      "poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "title": "Wild Horse Nine",
+      "year": 2026
+    },
+    "The Further Mis-Adventures of Cliff Booth": {
+      "id": 1457866,
+      "poster": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026
+    },
     "Elsinore": {
       "id": 1599230,
       "poster": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
@@ -394,11 +409,11 @@
       "title": "Tender Loving Care",
       "year": 2026
     },
-    "Prime Time": {
-      "id": 761380,
-      "poster": "/pUenA1PMOQLuq5CGlxBNSwOgI1N.jpg",
-      "title": "Prime time",
-      "year": null
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "title": "Primetime",
+      "year": 2026
     },
     "Michael": {
       "id": 936075,
@@ -406,8 +421,18 @@
       "title": "Michael",
       "year": 2026
     },
-    "Back Rooms": null,
-    "Godzilla Mighty Zero": null,
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
+    "Godzilla Minus Zero": {
+      "id": 1381071,
+      "poster": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+      "title": "Godzilla Minus Zero",
+      "year": 2026
+    },
     "Avengers Doomsday": {
       "id": 1003596,
       "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -516,7 +541,12 @@
       "title": "Sentimental Value",
       "year": 2025
     },
-    "Soft and Quiet": null,
+    "Soft & Quiet": {
+      "id": 934131,
+      "poster": "/atNLWJm8KO44xeVGxG4LAByr5tm.jpg",
+      "title": "Soft & Quiet",
+      "year": 2022
+    },
     "Saved": {
       "id": 13193,
       "poster": "/nmf2tFTcRJZVEQ9e3mgLH5gAQYs.jpg",
@@ -578,5 +608,14 @@
       "year": 2014
     }
   },
-  "spotifyEpisodeId": "6X3d48M0EaifonVmHNKUnR"
+  "spotifyEpisodeId": "6X3d48M0EaifonVmHNKUnR",
+  "tmdbOverrides": {
+    "Primetime": 1375441,
+    "Dune: Part Three": 1170608,
+    "Wild Horse Nine": 891621,
+    "The Further Mis-Adventures of Cliff Booth": 1457866,
+    "Backrooms": 1083381,
+    "Godzilla Minus Zero": 1381071,
+    "Soft & Quiet": 934131
+  }
 }

@@ -41,7 +41,7 @@
         {
           "title": "Wild Horse Nine",
           "year": 2026,
-          "note": "Martin McDonough; Malkovich is the lead-actor frontrunner, and McDonough a near-lock for original screenplay."
+          "note": "Martin McDonagh; Malkovich is the lead-actor frontrunner, and McDonagh a near-lock for original screenplay."
         },
         {
           "title": "Artificial",
@@ -116,7 +116,7 @@
           "note": "Chin/Vasarhelyi doc; astonishing and ethically fraught, with an on-camera death and the filmmakers themselves taking part in the ambition."
         },
         {
-          "title": "Clara and the Sun",
+          "title": "Klara and the Sun",
           "year": 2026,
           "note": "Taika Waititi adapting Ishiguro; the wrong filmmaker for the material, and Jenna Ortega's rough run continues. Flopping theatrically."
         }
@@ -202,7 +202,7 @@
         "The Fallout",
         "Eat Pray Love",
         "Pillion",
-        "Ella McKay",
+        "Ella McCay",
         "The Love Hypothesis",
         "Way of the Warrior Kid",
         "The Conjuring: Last Rites",
@@ -255,7 +255,11 @@
     "Scream": 646385,
     "Mansfield Park": 10399,
     "Clash of the Titans": 10323,
-    "The Lion King": 420818
+    "The Lion King": 420818,
+    "Matchbox": 1148365,
+    "Klara and the Sun": 858035,
+    "Sunrise on the Reaping": 1300968,
+    "Ella McCay": 1206008
   },
   "tmdb": {
     "Dune: Part Three": {
@@ -343,9 +347,9 @@
       "year": 2026
     },
     "Matchbox": {
-      "id": 1631887,
-      "poster": "/9jldgwqF3fwr027N6NRoU8NBanB.jpg",
-      "title": "Matchbox",
+      "id": 1148365,
+      "poster": "/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+      "title": "Matchbox the Movie",
       "year": 2026
     },
     "Tenzing": {
@@ -366,7 +370,12 @@
       "title": "Everest: The Other Side",
       "year": 2026
     },
-    "Clara and the Sun": null,
+    "Klara and the Sun": {
+      "id": 858035,
+      "poster": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "title": "Klara and the Sun",
+      "year": 2026
+    },
     "The Mosquito Bowl": {
       "id": 1458300,
       "poster": "/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
@@ -571,7 +580,12 @@
       "title": "Moana",
       "year": 2026
     },
-    "Sunrise on the Reaping": null,
+    "Sunrise on the Reaping": {
+      "id": 1300968,
+      "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026
+    },
     "Game Night": {
       "id": 445571,
       "poster": "/85R8LMyn9f2Lev2YPBF8Nughrkv.jpg",
@@ -680,7 +694,12 @@
       "title": "Pillion",
       "year": 2025
     },
-    "Ella McKay": null,
+    "Ella McCay": {
+      "id": 1206008,
+      "poster": "/iQCtK477yqp6xnHHrQG2P0lXoow.jpg",
+      "title": "Ella McCay",
+      "year": 2025
+    },
     "The Love Hypothesis": {
       "id": 1032863,
       "poster": "/vfZxVHextAGC70zrNhS8lsROqP1.jpg",

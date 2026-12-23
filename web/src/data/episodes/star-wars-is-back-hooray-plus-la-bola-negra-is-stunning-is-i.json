@@ -100,7 +100,7 @@
           "note": "Jumped onto Dune's Dec 18; neither blinked."
         },
         {
-          "title": "Narnia",
+          "title": "Narnia: The Magician's Nephew",
           "year": 2026,
           "note": "Netflix's locked-in IMAX for February; the reason Disney invented 'infinity vision.'"
         }
@@ -124,7 +124,7 @@
       "note": "John Hamburg · the fourth Fokkers",
       "films": [
         {
-          "title": "Fokker-in-Law",
+          "title": "Focker In-Law",
           "year": 2026,
           "note": "De Niro, Stiller, Owen Wilson (innocent), Ariana Grande as a hostage-negotiator-turned-life-coach given no jokes. Blood from a stone; Stiller wasted dramatically, shot like a post-Property-Brothers reno. Sean laughed a few times."
         }
@@ -198,8 +198,8 @@
         "Heartland",
         "Hershey",
         "Jimmy",
-        "Brink of War",
-        "Little Drummer Boy"
+        "The Brink of War",
+        "Drummer Boy"
       ]
     },
     {
@@ -353,7 +353,12 @@
       "title": "The Irishman",
       "year": 2019
     },
-    "The Meyerowitz Stories": null,
+    "The Meyerowitz Stories": {
+      "id": 396398,
+      "poster": "/c9teDTgwxgnb7wnZjZo4oNcF80R.jpg",
+      "title": "The Meyerowitz Stories (New and Selected)",
+      "year": 2017
+    },
     "The Hunger Games: Sunrise on the Reaping": {
       "id": 1300968,
       "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
@@ -390,14 +395,24 @@
       "title": "Avengers: Doomsday",
       "year": 2026
     },
-    "Narnia": null,
+    "Narnia: The Magician's Nephew": {
+      "id": 1147572,
+      "poster": "/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "title": "Narnia: The Magician's Nephew",
+      "year": 2027
+    },
     "Hexed": {
       "id": 1538497,
       "poster": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "title": "Hexed",
       "year": 2026
     },
-    "Fokker-in-Law": null,
+    "Focker In-Law": {
+      "id": 1400336,
+      "poster": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "title": "Focker In-Law",
+      "year": 2026
+    },
     "The Mosquito Bowl": {
       "id": 1458300,
       "poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
@@ -495,8 +510,18 @@
       "title": "Jimmy",
       "year": 2026
     },
-    "Brink of War": null,
-    "Little Drummer Boy": null,
+    "The Brink of War": {
+      "id": 192139,
+      "poster": "/vCIQeQ2ynVqEjIvtbOXGnKtcgAX.jpg",
+      "title": "The Brink of War",
+      "year": 2026
+    },
+    "Drummer Boy": {
+      "id": 1697911,
+      "poster": "/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
+      "title": "Drummer Boy",
+      "year": 2026
+    },
     "All of a Sudden": {
       "id": 1476614,
       "poster": "/kFD1vl6FPt8heIIgFiAyIbZqrYh.jpg",
@@ -587,7 +612,12 @@
       "title": "Frozen II",
       "year": 2019
     },
-    "Frozen 3": null,
+    "Frozen 3": {
+      "id": 1024604,
+      "poster": "/g0TIDHZoVNtMIRYVHPncMxqSlOR.jpg",
+      "title": "Frozen III",
+      "year": 2027
+    },
     "Clay": {
       "id": 1749880,
       "poster": "/wn0a5ODRA0wO4QPivspts0gDG5w.jpg",
@@ -744,7 +774,12 @@
       "title": "The Debut",
       "year": 2026
     },
-    "Bunker": null,
+    "Bunker": {
+      "id": 1473784,
+      "poster": "/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
+      "title": "Bunker",
+      "year": 2026
+    },
     "The Invite": {
       "id": 950028,
       "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
@@ -778,7 +813,13 @@
   },
   "tmdbOverrides": {
     "Crash": 1640,
-    "Bunker": null
+    "Bunker": 1473784,
+    "The Meyerowitz Stories": 396398,
+    "Narnia: The Magician's Nephew": 1147572,
+    "Focker In-Law": 1400336,
+    "The Brink of War": 192139,
+    "Drummer Boy": 1697911,
+    "Frozen 3": 1024604
   },
   "spotifyEpisodeId": "5NL5jdKhEF9dD7l9j6djWy"
 }

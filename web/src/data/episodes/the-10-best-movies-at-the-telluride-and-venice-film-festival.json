@@ -89,7 +89,7 @@
           "note": "No. 1. Premiered at Venice; the reveal drops it squarely in her comfort zone. Malkovich gives an incredible performance."
         },
         {
-          "title": "Prime Time",
+          "title": "Primetime",
           "year": 2026,
           "note": "No. 2. Lance Oppenheim's To Catch a Predator narrative feature; Robert Pattinson, Skyler Gisondo, Merritt Wever, Phoebe Bridgers. Pattinson 'so out there in the best way.' Out September 25."
         },
@@ -145,10 +145,10 @@
           "note": "Kieslowski, seen at a Venice Letterboxd rooftop event; Golden Lion winner, tied to Possible Love's Dekalog roots."
         },
         {
-          "title": "The Disciple",
+          "title": "The Disciple: A Wu-Tang Fable",
           "year": 2026,
           "by": "Sean",
-          "note": "Netflix doc on Wu-Tang affiliate Silver Rings and Once Upon a Time in Shaolin. Missed the listening party: sick, fell asleep."
+          "note": "Netflix doc on Wu-Tang affiliate Cilvaringz and Once Upon a Time in Shaolin. Missed the listening party: sick, fell asleep."
         },
         {
           "title": "Musk",
@@ -172,7 +172,7 @@
         "Fatherland",
         "Making Marie Antoinette",
         "Zero Intention of Living Quietly",
-        "We Are Made of Star Stuff"
+        "Carl Sagan: We Are Made of Star Stuff"
       ]
     },
     {
@@ -217,9 +217,9 @@
     {
       "group": "Still to be seen this season",
       "films": [
-        "Dune",
+        "Dune: Part Three",
         "Digger",
-        "Werewolf"
+        "Werwulf"
       ]
     },
     {
@@ -234,6 +234,12 @@
       "group": "Wrong guesses for the secret screening",
       "films": [
         "Famous"
+      ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "The Odyssey"
       ]
     }
   ],
@@ -305,11 +311,11 @@
       "title": "Everest: The Other Side",
       "year": 2026
     },
-    "Prime Time": {
-      "id": 761380,
-      "poster": "/pUenA1PMOQLuq5CGlxBNSwOgI1N.jpg",
-      "title": "Prime time",
-      "year": null
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "title": "Primetime",
+      "year": 2026
     },
     "Possible Love": {
       "id": 1483525,
@@ -347,7 +353,12 @@
       "title": "Three Colors: Blue",
       "year": 1993
     },
-    "The Disciple": null,
+    "The Disciple: A Wu-Tang Fable": {
+      "id": 1596285,
+      "poster": "/fmPDyVkC6xcvTl0WQOWIwDE0z0S.jpg",
+      "title": "The Disciple: A Wu-Tang Fable",
+      "year": 2026
+    },
     "Musk": {
       "id": 1096228,
       "poster": "/fAyZqyN78VYb0usFgsmYjxZIFcN.jpg",
@@ -384,7 +395,12 @@
       "title": "Tenzing",
       "year": 2026
     },
-    "The Only Living Pickpocket": null,
+    "The Only Living Pickpocket": {
+      "id": 1458099,
+      "poster": "/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+      "title": "The Only Living Pickpocket in New York",
+      "year": 2026
+    },
     "Fatherland": {
       "id": 1437696,
       "poster": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
@@ -403,7 +419,12 @@
       "title": "Zero Intention of Living Quietly",
       "year": 2026
     },
-    "We Are Made of Star Stuff": null,
+    "Carl Sagan: We Are Made of Star Stuff": {
+      "id": 1113623,
+      "poster": "/zsNoHDfuIUEoW6fbrHzHRq00AUE.jpg",
+      "title": "Carl Sagan: We Are Made of Star Stuff",
+      "year": 2027
+    },
     "In Bruges": {
       "id": 8321,
       "poster": "/vz3Vd6nfq9YZrVvyYx5RHFaYKV3.jpg",
@@ -548,14 +569,24 @@
       "title": "The End of the Affair",
       "year": 1999
     },
-    "Dune": null,
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
+    },
     "Digger": {
       "id": 1248832,
       "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "title": "Digger",
       "year": 2026
     },
-    "Werewolf": null,
+    "Werwulf": {
+      "id": 1421903,
+      "poster": "/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "title": "Werwulf",
+      "year": 2026
+    },
     "Coyote vs. Acme": {
       "id": 1204680,
       "poster": "/orkLtdgMGiO9rTVMqJ1kKwrnup1.jpg",
@@ -579,6 +610,12 @@
       "poster": "/hsNV5YItzkvUoFjrF62MBRuQGW.jpg",
       "title": "Famous",
       "year": null
+    },
+    "The Odyssey": {
+      "id": 1368337,
+      "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "title": "The Odyssey",
+      "year": 2026
     }
   },
   "tmdbOverrides": {
@@ -586,8 +623,13 @@
     "The Rescue": 680058,
     "Safe": 32646,
     "The Wolf of Wall Street": 106646,
-    "Dune": null,
-    "Werewolf": null
+    "Primetime": 1375441,
+    "The Disciple: A Wu-Tang Fable": 1596285,
+    "The Only Living Pickpocket": 1458099,
+    "Carl Sagan: We Are Made of Star Stuff": 1113623,
+    "Dune: Part Three": 1170608,
+    "Werwulf": 1421903,
+    "The Odyssey": 1368337
   },
   "spotifyEpisodeId": "6BJt2Nw5wqnX1VhFBl4Ncg"
 }

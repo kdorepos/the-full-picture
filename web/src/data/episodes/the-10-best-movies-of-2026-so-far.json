@@ -208,6 +208,12 @@
         "Suddenly, Last Summer",
         "Marnie"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Sinners"
+      ]
     }
   ],
   "excluded": {
@@ -307,7 +313,12 @@
       "title": "Send Help",
       "year": 2026
     },
-    "Sheep Detectives": null,
+    "Sheep Detectives": {
+      "id": 1301421,
+      "poster": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+      "title": "The Sheep Detectives",
+      "year": 2026
+    },
     "Toy Story 5": {
       "id": 1084244,
       "poster": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
@@ -595,6 +606,16 @@
       "poster": "/nRRy4VO2A3Py7wiZBPz11PAlogp.jpg",
       "title": "Marnie",
       "year": 1964
+    },
+    "Sinners": {
+      "id": 1233413,
+      "poster": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+      "title": "Sinners",
+      "year": 2025
     }
+  },
+  "tmdbOverrides": {
+    "Sheep Detectives": 1301421,
+    "Sinners": 1233413
   }
 }

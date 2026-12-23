@@ -34,7 +34,7 @@
           "note": "Teaser framed around the ship, not the cast. Gosling plays Cade Oberon; set five years after the First Order."
         },
         {
-          "title": "Gato",
+          "title": "Gatto",
           "year": 2027,
           "note": "Pixar mafia-cat movie set in Venice; hand-painted look drew the biggest response of the night."
         },
@@ -142,7 +142,7 @@
         {
           "title": "It Ends",
           "year": 2024,
-          "note": "Alexander Allen's never-ending road-trip time loop."
+          "note": "Alexander Ullom's never-ending road-trip time loop."
         }
       ]
     },
@@ -261,11 +261,11 @@
         "Tangled",
         "Zootopia 3",
         "A Minecraft Movie 2",
-        "Romy and Michelle 2",
+        "Romy and Michele 2",
         "The Odyssey",
         "Whalefall",
         "Alien: Romulus",
-        "Ray Gun",
+        "Ray Gunn",
         "Ghost Market",
         "Coco",
         "The Godfather"
@@ -367,10 +367,24 @@
     "Ghost Rider": 1738010,
     "Tangled": 1559978,
     "War of the Worlds": 74,
-    "Planet of the Apes": 871
+    "Planet of the Apes": 871,
+    "X-Men": 1293690,
+    "Gatto": 1497464,
+    "Frozen 3": 1024604,
+    "It Ends": 1422011,
+    "Beyond the Spider-Verse": 911916,
+    "The Fantastic Four: First Steps": 617126,
+    "A Minecraft Movie 2": 1461519,
+    "Romy and Michele 2": 1425932,
+    "Ray Gunn": 940009
   },
   "tmdb": {
-    "X-Men": null,
+    "X-Men": {
+      "id": 1293690,
+      "poster": "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+      "title": "Untitled X-Men Film",
+      "year": 2028
+    },
     "Avengers: Doomsday": {
       "id": 1003596,
       "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -383,7 +397,12 @@
       "title": "Star Wars: Starfighter",
       "year": 2027
     },
-    "Gato": null,
+    "Gatto": {
+      "id": 1497464,
+      "poster": "/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
+      "title": "Gatto",
+      "year": 2027
+    },
     "Incredibles 3": {
       "id": 1327821,
       "poster": "/4pGPF8LuneSJKGnfgO70W3zHChF.jpg",
@@ -396,7 +415,12 @@
       "title": "Coco 2",
       "year": 2029
     },
-    "Frozen 3": null,
+    "Frozen 3": {
+      "id": 1024604,
+      "poster": "/g0TIDHZoVNtMIRYVHPncMxqSlOR.jpg",
+      "title": "Frozen III",
+      "year": 2027
+    },
     "The Bluey Movie": {
       "id": 1403836,
       "poster": "/uTgwBcdFYYYUKpu8DZnOVDEjjxc.jpg",
@@ -469,7 +493,12 @@
       "title": "Field of Dreams",
       "year": 1989
     },
-    "It Ends": null,
+    "It Ends": {
+      "id": 1422011,
+      "poster": "/6dfAGvZWbJnzWfSZ8gxFj63BNAH.jpg",
+      "title": "It Ends",
+      "year": 2026
+    },
     "Seconds": {
       "id": 20620,
       "poster": "/5G3q3OvulFTnFdiouaZdD8wjtIc.jpg",
@@ -602,14 +631,24 @@
       "title": "Eternals",
       "year": 2021
     },
-    "Beyond the Spider-Verse": null,
+    "Beyond the Spider-Verse": {
+      "id": 911916,
+      "poster": "/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "year": 2027
+    },
     "Man of Tomorrow": {
       "id": 1523140,
       "poster": "/tYLgfKk3cEk7LskgxWyW37Nty01.jpg",
       "title": "Man of Tomorrow",
       "year": 2027
     },
-    "The Fantastic Four: First Steps": null,
+    "The Fantastic Four: First Steps": {
+      "id": 617126,
+      "poster": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+      "title": "The Fantastic 4: First Steps",
+      "year": 2025
+    },
     "Deadpool & Wolverine": {
       "id": 533535,
       "poster": "/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
@@ -676,8 +715,18 @@
       "title": "Zootopia 3",
       "year": null
     },
-    "A Minecraft Movie 2": null,
-    "Romy and Michelle 2": null,
+    "A Minecraft Movie 2": {
+      "id": 1461519,
+      "poster": "/dTlFgQFiILG6stHBhXMDXblgdCw.jpg",
+      "title": "A Minecraft Movie Squared",
+      "year": 2027
+    },
+    "Romy and Michele 2": {
+      "id": 1425932,
+      "poster": "/kd0vbccAeeLFjp3tBAV562Tttdh.jpg",
+      "title": "Romy and Michele 2",
+      "year": 2027
+    },
     "The Odyssey": {
       "id": 1368337,
       "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
@@ -696,7 +745,12 @@
       "title": "Alien: Romulus",
       "year": 2024
     },
-    "Ray Gun": null,
+    "Ray Gunn": {
+      "id": 940009,
+      "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "title": "Ray Gunn",
+      "year": 2026
+    },
     "Ghost Market": {
       "id": 1647603,
       "poster": "/yrArRw51BQMIy1y1z3w1XURA7V7.jpg",

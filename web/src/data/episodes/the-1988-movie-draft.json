@@ -251,6 +251,15 @@
         "Blood Diamond",
         "Crime 101"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "The Odyssey",
+        "Project Hail Mary",
+        "One Battle After Another",
+        "Sinners"
+      ]
     }
   ],
   "excluded": {
@@ -264,7 +273,11 @@
   },
   "tmdbOverrides": {
     "Bird": 24679,
-    "The Naked Gun": 37136
+    "The Naked Gun": 37136,
+    "The Odyssey": 1368337,
+    "Project Hail Mary": 687163,
+    "One Battle After Another": 1054867,
+    "Sinners": 1233413
   },
   "tmdb": {
     "The Last Temptation of Christ": {
@@ -584,6 +597,30 @@
       "poster": "/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
       "title": "Crime 101",
       "year": 2026
+    },
+    "The Odyssey": {
+      "id": 1368337,
+      "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "title": "The Odyssey",
+      "year": 2026
+    },
+    "Project Hail Mary": {
+      "id": 687163,
+      "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "title": "Project Hail Mary",
+      "year": 2026
+    },
+    "One Battle After Another": {
+      "id": 1054867,
+      "poster": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+      "title": "One Battle After Another",
+      "year": 2025
+    },
+    "Sinners": {
+      "id": 1233413,
+      "poster": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+      "title": "Sinners",
+      "year": 2025
     }
   }
 }

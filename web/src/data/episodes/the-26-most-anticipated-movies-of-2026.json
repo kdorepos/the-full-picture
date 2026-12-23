@@ -274,7 +274,7 @@
           "by": "Sean Fennessey",
           "title": "Teenage Sex and Death at Camp Miasma",
           "year": 2026,
-          "note": "His No. 7. Jane Schoenbrunn's riff on a hardcore camp slasher, after 'We're All Going to the World's Fair' and 'I Saw the TV Glow.' Hannah Einbinder and Gillian Anderson. Another serious director taking a swing at horror."
+          "note": "His No. 7. Jane Schoenbrun's riff on a hardcore camp slasher, after 'We're All Going to the World's Fair' and 'I Saw the TV Glow.' Hannah Einbinder and Gillian Anderson. Another serious director taking a swing at horror."
         },
         {
           "by": "Amanda Dobbins",
@@ -1371,12 +1371,7 @@
       "title": "Other Mommy",
       "year": 2026
     },
-    "The Mummy": {
-      "id": 1662599,
-      "poster": "/cgGC1l5ZnpDyHzR5WWY94KxBGgI.jpg",
-      "title": "The Mummy",
-      "year": 2026
-    },
+    "The Mummy": null,
     "Undertow": {
       "id": 1107619,
       "poster": "/3KJ0jT615YMHky0uHiV3tbjkxix.jpg",
@@ -2205,6 +2200,7 @@
     "The Trip": 63578,
     "Close": 901563,
     "Host": 723072,
-    "Predators": 1400382
+    "Predators": 1400382,
+    "The Mummy": null
   }
 }

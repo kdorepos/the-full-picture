@@ -165,7 +165,7 @@
           "note": "Chris's cause; Crowe acts most of it from a Bethesda backyard on a Bluetooth."
         },
         {
-          "title": "The Duelists",
+          "title": "The Duellists",
           "year": 1977,
           "note": "Chris nearly went to The Hague over its placement."
         },
@@ -302,10 +302,16 @@
     ]
   },
   "tmdbOverrides": {
-    "9 to 5": null
+    "9 to 5": 19494,
+    "The Duellists": 19067
   },
   "tmdb": {
-    "9 to 5": null,
+    "9 to 5": {
+      "id": 19494,
+      "poster": "/wndwKY8WnSfhCUn7iSXI37dE7yo.jpg",
+      "title": "Nine to Five",
+      "year": 1980
+    },
     "The Best Little Whorehouse in Texas": {
       "id": 16363,
       "poster": "/yw3PNR3NVeKKfLWv8SgFQnXoHZh.jpg",
@@ -462,7 +468,12 @@
       "title": "Body of Lies",
       "year": 2008
     },
-    "The Duelists": null,
+    "The Duellists": {
+      "id": 19067,
+      "poster": "/nqjMYlUXnmmO8Jqucow4nj9alE5.jpg",
+      "title": "The Duellists",
+      "year": 1977
+    },
     "The Last Duel": {
       "id": 617653,
       "poster": "/zjrJE0fpzPvX8saJXj8VNfcjBoU.jpg",

@@ -298,6 +298,13 @@
         "Ghostbusters",
         "Triple Frontier"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "One Battle After Another",
+        "Sinners"
+      ]
     }
   ],
   "tmdbOverrides": {
@@ -312,7 +319,9 @@
     "Love, Weddings and Other Disasters": 627103,
     "Treasure of the Sierra Madre": 3090,
     "Three Billboards": 359940,
-    "The Fantastic Four: First Steps": 617126
+    "The Fantastic Four: First Steps": 617126,
+    "One Battle After Another": 1054867,
+    "Sinners": 1233413
   },
   "excluded": {
     "TV": [
@@ -950,6 +959,18 @@
       "poster": "/aBw8zYuAljVM1FeK5bZKITPH8ZD.jpg",
       "title": "Triple Frontier",
       "year": 2019
+    },
+    "One Battle After Another": {
+      "id": 1054867,
+      "poster": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+      "title": "One Battle After Another",
+      "year": 2025
+    },
+    "Sinners": {
+      "id": 1233413,
+      "poster": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+      "title": "Sinners",
+      "year": 2025
     }
   }
 }

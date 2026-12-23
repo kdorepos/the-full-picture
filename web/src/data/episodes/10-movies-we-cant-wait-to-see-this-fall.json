@@ -72,7 +72,7 @@
           "note": "Simon Stone directs Andrew Scott and Olivia Colman, based on actor Ian Charleson playing Hamlet while dying of AIDS. Whispered Andrew Scott nomination."
         },
         {
-          "title": "Whale Fall",
+          "title": "Whalefall",
           "year": 2026,
           "by": "Sean Fennessey",
           "note": "Brian Duffield adapts Daniel Kraus's novel; Austin Abrams swallowed by a whale, Josh Brolin as the survivalist father."
@@ -299,7 +299,7 @@
         "One Battle After Another",
         "Sinners",
         "Anatomy of a Fall",
-        "Fokkers-in-Law"
+        "Focker In-Law"
       ]
     },
     {
@@ -449,11 +449,11 @@
       "title": "Elsinore",
       "year": 2026
     },
-    "Whale Fall": {
-      "id": 1635011,
-      "poster": null,
-      "title": "Whale Fall",
-      "year": null
+    "Whalefall": {
+      "id": 1255833,
+      "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "title": "Whalefall",
+      "year": 2026
     },
     "Artificial": {
       "id": 1492198,
@@ -701,7 +701,12 @@
       "title": "Anatomy of a Fall",
       "year": 2023
     },
-    "Fokkers-in-Law": null,
+    "Focker In-Law": {
+      "id": 1400336,
+      "poster": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "title": "Focker In-Law",
+      "year": 2026
+    },
     "Fiddler on the Roof": {
       "id": 14811,
       "poster": "/v65PHx7Q6Jx0anyNeUOX07SJic9.jpg",
@@ -840,7 +845,12 @@
       "title": "Marie Antoinette",
       "year": 2006
     },
-    "Hearts of Darkness": null,
+    "Hearts of Darkness": {
+      "id": 4539,
+      "poster": "/nVMCtL3r2nj4fySihDDvamaVkfx.jpg",
+      "title": "Hearts of Darkness: A Filmmaker's Apocalypse",
+      "year": 1991
+    },
     "Apocalypse Now": {
       "id": 28,
       "poster": "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg",
@@ -895,7 +905,12 @@
       "title": "Practical Magic 2",
       "year": 2026
     },
-    "The Chronicles of Narnia: The Magician's Nephew": null,
+    "The Chronicles of Narnia: The Magician's Nephew": {
+      "id": 1147572,
+      "poster": "/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "title": "Narnia: The Magician's Nephew",
+      "year": 2027
+    },
     "The Batman Part II": {
       "id": 806704,
       "poster": "/caeBJHLNld1h14uvcLvzyHf3Rlk.jpg",
@@ -920,7 +935,12 @@
       "title": "Barbie",
       "year": 2023
     },
-    "Mortal Kombat 2": null,
+    "Mortal Kombat 2": {
+      "id": 931285,
+      "poster": "/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
+      "title": "Mortal Kombat II",
+      "year": 2026
+    },
     "Lady Bird": {
       "id": 391713,
       "poster": "/gl66K7zRdtNYGrxyS2YDUP5ASZd.jpg",
@@ -940,5 +960,12 @@
       "year": 2024
     }
   },
-  "spotifyEpisodeId": "3RdCLDEmdOhe6BAMwdo0Mf"
+  "spotifyEpisodeId": "3RdCLDEmdOhe6BAMwdo0Mf",
+  "tmdbOverrides": {
+    "Whalefall": 1255833,
+    "Focker In-Law": 1400336,
+    "Hearts of Darkness": 4539,
+    "The Chronicles of Narnia: The Magician's Nephew": 1147572,
+    "Mortal Kombat 2": 931285
+  }
 }

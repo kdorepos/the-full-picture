@@ -127,7 +127,7 @@
           "year": 2023
         },
         {
-          "title": "Sperm World",
+          "title": "Spermworld",
           "year": 2023,
           "note": "Oppenheim doc Sean recommends."
         },
@@ -426,7 +426,7 @@
         },
         {
           "title": "Teenage Sex and Death at Camp Miasma",
-          "note": "Jane Schoenbrunn; he pitched the Norman Bates rewrite; a Mulholland Drive talisman."
+          "note": "Jane Schoenbrun; he pitched the Norman Bates rewrite; a Mulholland Drive talisman."
         },
         {
           "title": "The Social Reckoning",
@@ -450,7 +450,7 @@
         {
           "title": "I Saw the TV Glow",
           "year": 2024,
-          "note": "Loved it - why he said yes to Schoenbrunn."
+          "note": "Loved it - why he said yes to Schoenbrun."
         },
         {
           "title": "Friday the 13th",
@@ -489,7 +489,8 @@
         "Halloween",
         "Babylon",
         "Golden Exits",
-        "Duplicity"
+        "Duplicity",
+        "Dune: Part Three"
       ]
     },
     {
@@ -541,9 +542,12 @@
     ]
   },
   "tmdbOverrides": {
-    "Artificial": 1586108,
+    "Artificial": 1492198,
     "Fade to Black": 40034,
-    "JAY-Z: Fade to Black": 19614
+    "JAY-Z: Fade to Black": 19614,
+    "Jack of Spades": 1486200,
+    "Spermworld": 1177076,
+    "Dune: Part Three": 1170608
   },
   "tmdb": {
     "Spider-Man: Brand New Day": {
@@ -643,8 +647,8 @@
       "year": 2025
     },
     "Artificial": {
-      "id": 1586108,
-      "poster": "/pxPmvPaOp1c9XXnsM52a96dlKhB.jpg",
+      "id": 1492198,
+      "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
       "title": "Artificial",
       "year": 2026
     },
@@ -690,7 +694,12 @@
       "title": "Oppenheimer",
       "year": 2023
     },
-    "Sperm World": null,
+    "Spermworld": {
+      "id": 1177076,
+      "poster": "/2KMLMNPcAMccaUbTDQxryqbvvYW.jpg",
+      "title": "SPERMWORLD",
+      "year": 2024
+    },
     "Eddington": {
       "id": 648878,
       "poster": "/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
@@ -1130,10 +1139,10 @@
       "year": null
     },
     "Jack of Spades": {
-      "id": 533433,
-      "poster": "/ibizX6owwYgrFNAPdqWigY2txl7.jpg",
+      "id": 1486200,
+      "poster": null,
       "title": "Jack of Spades",
-      "year": 1960
+      "year": null
     },
     "Ink": {
       "id": 1532610,
@@ -1212,6 +1221,12 @@
       "poster": "/7hQ7GFrdFzs3CWGD5ntTY8z98Nr.jpg",
       "title": "JAY-Z: Fade to Black",
       "year": 2004
+    },
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "77yYWovu2mwxAVI4CgK5sn"

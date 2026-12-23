@@ -695,7 +695,7 @@
         "The Devil Wears Prada 2",
         "Toy Story 5",
         "Star Wars: Starfighter",
-        "Werewolf",
+        "Werwulf",
         "Ocean's 14",
         "The Odyssey",
         "Avengers: Secret Wars",
@@ -1435,10 +1435,10 @@
       "year": 2013
     },
     "Birdman": {
-      "id": 435092,
-      "poster": "/9n0u3Ee7OUjgeyF5kIwahxkf4xm.jpg",
-      "title": "Birdman",
-      "year": 2015
+      "id": 194662,
+      "poster": "/rHUg2AuIuLSIYMYFgavVwqt1jtc.jpg",
+      "title": "Birdman or (The Unexpected Virtue of Ignorance)",
+      "year": 2014
     },
     "Whiplash": {
       "id": 244786,
@@ -1674,11 +1674,11 @@
       "title": "Star Wars: Starfighter",
       "year": 2027
     },
-    "Werewolf": {
-      "id": 1181826,
-      "poster": "/w11YnpvISK0Rn2cwle1RyOL51Bv.jpg",
-      "title": "Werewolf",
-      "year": 2024
+    "Werwulf": {
+      "id": 1421903,
+      "poster": "/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "title": "Werwulf",
+      "year": 2026
     },
     "Ocean's 14": {
       "id": 436155,
@@ -1698,14 +1698,24 @@
       "title": "Avengers: Secret Wars",
       "year": 2027
     },
-    "The Chronicles of Narnia: The Magician's Nephew": null,
+    "The Chronicles of Narnia: The Magician's Nephew": {
+      "id": 1147572,
+      "poster": "/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "title": "Narnia: The Magician's Nephew",
+      "year": 2027
+    },
     "Spider-Man: Brand New Day": {
       "id": 969681,
       "poster": "/yyB2VJEW3an2xCdcYCPQhn9QERR.jpg",
       "title": "Spider-Man: Brand New Day",
       "year": 2026
     },
-    "The Fantastic Four: First Steps": null,
+    "The Fantastic Four: First Steps": {
+      "id": 617126,
+      "poster": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+      "title": "The Fantastic 4: First Steps",
+      "year": 2025
+    },
     "The Social Reckoning": {
       "id": 1281331,
       "poster": "/blm3cRs7avmaHWtPqk6fzj3VIKF.jpg",
@@ -1719,10 +1729,10 @@
       "year": 2026
     },
     "Jack of Spades": {
-      "id": 533433,
-      "poster": "/ibizX6owwYgrFNAPdqWigY2txl7.jpg",
+      "id": 1486200,
+      "poster": null,
       "title": "Jack of Spades",
-      "year": 1960
+      "year": null
     },
     "Wild Horse Nine": {
       "id": 891621,
@@ -1743,10 +1753,10 @@
       "year": 2026
     },
     "Josephine": {
-      "id": 199661,
-      "poster": "/iXu2U7KUdMwahA0Wwuk83cbHZCs.jpg",
+      "id": 1299329,
+      "poster": "/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
       "title": "Josephine",
-      "year": 2013
+      "year": 2026
     },
     "Megadoc": {
       "id": 1290369,
@@ -1760,14 +1770,24 @@
       "title": "The Beekeeper 2",
       "year": 2027
     },
-    "Frozen 3": null,
+    "Frozen 3": {
+      "id": 1024604,
+      "poster": "/g0TIDHZoVNtMIRYVHPncMxqSlOR.jpg",
+      "title": "Frozen III",
+      "year": 2027
+    },
     "The Batman Part II": {
       "id": 806704,
       "poster": "/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
       "title": "The Batman: Part II",
       "year": 2027
     },
-    "Beyond the Spider-Verse": null,
+    "Beyond the Spider-Verse": {
+      "id": 911916,
+      "poster": "/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "year": 2027
+    },
     "Shrek 5": {
       "id": 421892,
       "poster": "/zVGvsXptUWd1PgptipLNoIQYytW.jpg",
@@ -1847,5 +1867,15 @@
       "year": 2025
     }
   },
-  "spotifyEpisodeId": "64GZ0fl6w7puhl7Zi5BUd5"
+  "spotifyEpisodeId": "64GZ0fl6w7puhl7Zi5BUd5",
+  "tmdbOverrides": {
+    "Birdman": 194662,
+    "Werwulf": 1421903,
+    "Jack of Spades": 1486200,
+    "Josephine": 1299329,
+    "The Chronicles of Narnia: The Magician's Nephew": 1147572,
+    "The Fantastic Four: First Steps": 617126,
+    "Frozen 3": 1024604,
+    "Beyond the Spider-Verse": 911916
+  }
 }

@@ -316,7 +316,7 @@
           "note": "No. 35 Ayo Edebiri."
         },
         {
-          "title": "Ella McKay",
+          "title": "Ella McCay",
           "year": 2025,
           "note": "No. 35 Ayo Edebiri: A subplot that felt beamed in from another planet."
         },
@@ -381,7 +381,7 @@
           "note": "No. 30 Chase Infiniti: A PTA launch that got snubbed, per Sean."
         },
         {
-          "title": "The Julius Set",
+          "title": "The Julia Set",
           "year": 2026,
           "note": "No. 30 Chase Infiniti."
         },
@@ -451,7 +451,7 @@
           "note": "No. 26 Bad Bunny."
         },
         {
-          "title": "Puerto Rico",
+          "title": "Porto Rico",
           "year": 2026,
           "note": "No. 26 Bad Bunny."
         },
@@ -1413,7 +1413,12 @@
       "title": "The Last Showgirl",
       "year": 2024
     },
-    "Ella McKay": null,
+    "Ella McCay": {
+      "id": 1206008,
+      "poster": "/iQCtK477yqp6xnHHrQG2P0lXoow.jpg",
+      "title": "Ella McCay",
+      "year": 2025
+    },
     "Resident Evil": {
       "id": 1423191,
       "poster": "/zP83bIkBViw5b1s9bDemYJ3AAgX.jpg",
@@ -1480,7 +1485,12 @@
       "title": "One Battle After Another",
       "year": 2025
     },
-    "The Julius Set": null,
+    "The Julia Set": {
+      "id": 1376284,
+      "poster": "/vyxXaFMQfeMctbQdpcapiFJOHmH.jpg",
+      "title": "The Julia Set",
+      "year": 2026
+    },
     "Mile End Kicks": {
       "id": 1177767,
       "poster": "/qq3Q1tsxAxMqP38YTZKl8m5zmA4.jpg",
@@ -1553,7 +1563,12 @@
       "title": "Bullet Train",
       "year": 2022
     },
-    "Puerto Rico": null,
+    "Porto Rico": {
+      "id": 1408761,
+      "poster": null,
+      "title": "Porto Rico",
+      "year": null
+    },
     "Rebel Ridge": {
       "id": 646097,
       "poster": "/xEt2GSz9z5rSVpIHMiGdtf0czyf.jpg",
@@ -2229,7 +2244,10 @@
     }
   },
   "tmdbOverrides": {
-    "The Fantastic Four: First Steps": 617126
+    "The Fantastic Four: First Steps": 617126,
+    "Ella McCay": 1206008,
+    "The Julia Set": 1376284,
+    "Porto Rico": 1408761
   },
   "spotifyEpisodeId": "0L1O1wTlwsi3lnp87asKWD"
 }

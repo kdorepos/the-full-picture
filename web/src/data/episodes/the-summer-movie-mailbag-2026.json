@@ -25,7 +25,7 @@
           "note": "Martin McDonagh; Malkovich, Rockwell, Buscemi. Effectively the festival's biggest movie this year, which says a lot."
         },
         {
-          "title": "Prime Time",
+          "title": "Primetime",
           "note": "A24, Lance Oppenheim; Robert Pattinson as a Chris Hansen figure. Dated Sept 25."
         },
         {
@@ -51,7 +51,7 @@
           "note": "Cliff Booth drives past the Cinerama Dome, the theater Alamo Drafthouse is now restoring for 2028."
         },
         {
-          "title": "Pride of the Yankees",
+          "title": "The Pride of the Yankees",
           "year": 1942,
           "note": "Gary Cooper as Lou Gehrig; a stiff but good original now that Linklater and Simon Rich are doing a Gehrig biopic with Glenn Powell."
         },
@@ -381,7 +381,12 @@
       "title": "Wild Horse Nine",
       "year": 2026
     },
-    "Prime Time": null,
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "title": "Primetime",
+      "year": 2026
+    },
     "Bunker": {
       "id": 1473784,
       "poster": "/rGuzyTaghYm6Uo3dbNufsUInUOX.jpg",
@@ -400,14 +405,24 @@
       "title": "Look Back",
       "year": 2024
     },
-    "Oasis: Don't Look Back in Anger": null,
+    "Oasis: Don't Look Back in Anger": {
+      "id": 1447853,
+      "poster": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+      "title": "Oasis: Don't Look Back in Anger",
+      "year": 2026
+    },
     "Once Upon a Time in Hollywood": {
       "id": 466272,
       "poster": "/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
       "title": "Once Upon a Time... in Hollywood",
       "year": 2019
     },
-    "Pride of the Yankees": null,
+    "The Pride of the Yankees": {
+      "id": 19140,
+      "poster": "/tbSMm0IAa5WgTcyoeUn7AKAViVY.jpg",
+      "title": "The Pride of the Yankees",
+      "year": 1942
+    },
     "Days of Thunder": {
       "id": 2119,
       "poster": "/8UvcoeMJag8UWGF8sg7eYspzq0Q.jpg",
@@ -667,10 +682,10 @@
       "year": 2024
     },
     "Sentimental Value": {
-      "id": 1697369,
-      "poster": "/9lKnSnTFCj8TVWPi5ENNgS6qrbq.jpg",
+      "id": 1124566,
+      "poster": "/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
       "title": "Sentimental Value",
-      "year": 2026
+      "year": 2025
     },
     "The Descendants": {
       "id": 65057,
@@ -859,10 +874,10 @@
       "year": 2026
     },
     "Mr. Irrelevant": {
-      "id": 1599336,
-      "poster": null,
+      "id": 1372443,
+      "poster": "/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
       "title": "Mr. Irrelevant",
-      "year": null
+      "year": 2026
     },
     "La La Land": {
       "id": 313369,
@@ -896,8 +911,12 @@
     }
   },
   "tmdbOverrides": {
-    "Prime Time": null,
-    "Ghostbusters": 620
+    "Ghostbusters": 620,
+    "Sentimental Value": 1124566,
+    "Mr. Irrelevant": 1372443,
+    "Primetime": 1375441,
+    "Oasis: Don't Look Back in Anger": 1447853,
+    "The Pride of the Yankees": 19140
   },
   "spotifyEpisodeId": "1usw2AERwpyryKRciaDfb8"
 }

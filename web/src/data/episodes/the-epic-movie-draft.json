@@ -349,7 +349,8 @@
         "In the Grey",
         "Minions",
         "Moneyball",
-        "Chariots of Fire"
+        "Chariots of Fire",
+        "The Odyssey"
       ]
     }
   ],
@@ -369,7 +370,8 @@
     "Sleeping Dogs": 37582,
     "Barabbas": 24248,
     "Prince of the City": 32047,
-    "Birdman": 194662
+    "Birdman": 194662,
+    "The Odyssey": 1368337
   },
   "tmdb": {
     "Tenet": {
@@ -1271,6 +1273,12 @@
       "poster": "/qnRaum8k0HqGRml2i7OawFqUtEb.jpg",
       "title": "Chariots of Fire",
       "year": 1981
+    },
+    "The Odyssey": {
+      "id": 1368337,
+      "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "title": "The Odyssey",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "4h98u5zYGaSzq6m1pYncLI"

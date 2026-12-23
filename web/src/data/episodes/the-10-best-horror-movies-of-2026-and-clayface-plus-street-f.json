@@ -23,12 +23,12 @@
           "note": "Breakout doc that broke containment; expected to outgross Clayface."
         },
         {
-          "title": "Clara and the Sun",
+          "title": "Klara and the Sun",
           "year": 2026,
           "note": "Taika Waititi / Jenna Ortega robot film, theater count slashed before a VOD dump."
         },
         {
-          "title": "Ali G, Who Is I?",
+          "title": "Ali G: Who Iz I?",
           "year": 2026,
           "note": "Sony wide release also getting pulled back."
         },
@@ -208,12 +208,12 @@
           "note": "Shudder; more comedy than horror, Dot-Marie Jones as a poodle breeder."
         },
         {
-          "title": "Hollow Warrior",
+          "title": "Hallowarrior",
           "year": 2026,
-          "note": "Milly Shapiro, Shannon Sossamon; reliable throwback-80s one-hander on Shudder."
+          "note": "Milly Shapiro, Shannyn Sossamon; reliable throwback-80s one-hander on Shudder."
         },
         {
-          "title": "Insidious",
+          "title": "Insidious: Out of the Further",
           "year": 2026,
           "note": "Sixth entry; A-tier studio scares up front, the Further swallows the final hour."
         },
@@ -231,7 +231,7 @@
           "year": 2026
         },
         {
-          "title": "Hocum",
+          "title": "Hokum",
           "year": 2026
         },
         {
@@ -249,7 +249,7 @@
           "note": "Twilight Zone-adjacent, not really horror."
         },
         {
-          "title": "End of Oak Street",
+          "title": "The End of Oak Street",
           "year": 2026
         },
         {
@@ -380,7 +380,7 @@
       "films": [
         "Heat",
         "One Night Only",
-        "Dog Stars"
+        "The Dog Stars"
       ]
     },
     {
@@ -418,15 +418,15 @@
         "Predestination",
         "Daybreakers",
         "The Beast Must Die",
-        "Exorcist III",
+        "The Exorcist III",
         "Raiders of the Lost Ark",
         "Skinamarink",
         "I Saw the TV Glow",
         "We're All Going to the World's Fair",
         "Hereditary",
         "Nosferatu",
-        "Exorcist Martyrs",
-        "Werewolf",
+        "The Exorcist: Martyrs",
+        "Werwulf",
         "The Nun",
         "Fall",
         "Coco",
@@ -441,8 +441,7 @@
         "Mortal Kombat II",
         "Top Gun",
         "The Karate Kid",
-        "The Rip",
-        "Whale Fall"
+        "The Rip"
       ]
     },
     {
@@ -457,7 +456,7 @@
         "Rumble in the Bronx",
         "Wheels on Meals",
         "Police Story",
-        "First Strike",
+        "Police Story 4: First Strike",
         "Kill Bill: Vol. 1",
         "The Matrix",
         "The One",
@@ -510,9 +509,22 @@
   },
   "tmdbOverrides": {
     "The Karate Kid": 1885,
-    "Whale Fall": 1255833,
-    "Werewolf": null,
-    "First Strike": null
+    "Whalefall": 1255833,
+    "Klara and the Sun": 858035,
+    "Ali G: Who Iz I?": 1727734,
+    "The Bone Temple": 1272837,
+    "Hallowarrior": 1393929,
+    "Insidious: Out of the Further": 1291595,
+    "Hokum": 1430077,
+    "The End of Oak Street": 1101383,
+    "Ready or Not 2": 1266127,
+    "Drunken Master II": 12207,
+    "The Dog Stars": 1384216,
+    "Poltergeist II": 11133,
+    "The Exorcist III": 11587,
+    "The Exorcist: Martyrs": 1297467,
+    "Werwulf": 1421903,
+    "Police Story 4: First Strike": 9404
   },
   "tmdb": {
     "You Can See Everything": {
@@ -521,8 +533,18 @@
       "title": "You Can See Everything",
       "year": 2026
     },
-    "Clara and the Sun": null,
-    "Ali G, Who Is I?": null,
+    "Klara and the Sun": {
+      "id": 858035,
+      "poster": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "title": "Klara and the Sun",
+      "year": 2026
+    },
+    "Ali G: Who Iz I?": {
+      "id": 1727734,
+      "poster": "/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
+      "title": "Ali G: Who Iz I?",
+      "year": 2026
+    },
     "The Odyssey": {
       "id": 1368337,
       "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
@@ -631,7 +653,12 @@
       "title": "Resident Evil",
       "year": 2026
     },
-    "The Bone Temple": null,
+    "The Bone Temple": {
+      "id": 1272837,
+      "poster": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
+      "title": "28 Years Later: The Bone Temple",
+      "year": 2026
+    },
     "Teenage Sex and Death at Camp Miasma": {
       "id": 1240889,
       "poster": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
@@ -704,8 +731,18 @@
       "title": "Breeder",
       "year": 2026
     },
-    "Hollow Warrior": null,
-    "Insidious": null,
+    "Hallowarrior": {
+      "id": 1393929,
+      "poster": "/kwbCAGU3yV06GLq9FZd6MVltWGo.jpg",
+      "title": "Hallowarrior",
+      "year": 2026
+    },
+    "Insidious: Out of the Further": {
+      "id": 1291595,
+      "poster": "/8cT4UySP5VmojUyntoBhkQlfxVw.jpg",
+      "title": "Insidious: Out of the Further",
+      "year": 2026
+    },
     "Fall 2: Deadpoint": {
       "id": 1101412,
       "poster": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
@@ -724,7 +761,12 @@
       "title": "Exit 8",
       "year": 2025
     },
-    "Hocum": null,
+    "Hokum": {
+      "id": 1430077,
+      "poster": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
+      "title": "Hokum",
+      "year": 2026
+    },
     "Leviticus": {
       "id": 1564614,
       "poster": "/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
@@ -743,7 +785,12 @@
       "title": "Rose of Nevada",
       "year": 2026
     },
-    "End of Oak Street": null,
+    "The End of Oak Street": {
+      "id": 1101383,
+      "poster": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+      "title": "The End of Oak Street",
+      "year": 2026
+    },
     "Tinsman Road": {
       "id": 752880,
       "poster": "/x9Yt3fxEl5ITDK1BZCxhwpIsXSD.jpg",
@@ -780,7 +827,12 @@
       "title": "The Devils",
       "year": 1971
     },
-    "Ready or Not 2": null,
+    "Ready or Not 2": {
+      "id": 1266127,
+      "poster": "/13ZcJzSGEqVgDSqsS9U5EkQwPkV.jpg",
+      "title": "Ready or Not: Here I Come",
+      "year": 2026
+    },
     "They Will Kill You": {
       "id": 1292695,
       "poster": "/6oI4oQKTWMVUlr8Ivqydp28Ruu6.jpg",
@@ -835,7 +887,12 @@
       "title": "Undisputed II: Last Man Standing",
       "year": 2006
     },
-    "Drunken Master II": null,
+    "Drunken Master II": {
+      "id": 12207,
+      "poster": "/xqUBrSBtPYLvCtfqHF5sapU6Div.jpg",
+      "title": "The Legend of Drunken Master",
+      "year": 1994
+    },
     "Bloodsport": {
       "id": 11690,
       "poster": "/kndxR9TRK0kJ5hxzDprRSS80F2W.jpg",
@@ -860,7 +917,12 @@
       "title": "One Night Only",
       "year": 2026
     },
-    "Dog Stars": null,
+    "The Dog Stars": {
+      "id": 1384216,
+      "poster": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
+      "title": "The Dog Stars",
+      "year": 2026
+    },
     "The Fly": {
       "id": 9426,
       "poster": "/8gZWMhJHRvaXdXsNhERtqNHYpH3.jpg",
@@ -999,7 +1061,12 @@
       "title": "Phantasm",
       "year": 1979
     },
-    "Poltergeist II": null,
+    "Poltergeist II": {
+      "id": 11133,
+      "poster": "/tVQPv69XWIgzF5n1MRrTuhPyNr5.jpg",
+      "title": "Poltergeist II: The Other Side",
+      "year": 1986
+    },
     "Predestination": {
       "id": 206487,
       "poster": "/38Xr1JnV1ZcLQ55zmdSp6n475cZ.jpg",
@@ -1018,7 +1085,12 @@
       "title": "The Beast Must Die",
       "year": 1974
     },
-    "Exorcist III": null,
+    "The Exorcist III": {
+      "id": 11587,
+      "poster": "/275gw2JA5YCk10o6n84rZdZBycM.jpg",
+      "title": "The Exorcist III",
+      "year": 1990
+    },
     "Raiders of the Lost Ark": {
       "id": 85,
       "poster": "/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
@@ -1055,8 +1127,18 @@
       "title": "Nosferatu",
       "year": 2024
     },
-    "Exorcist Martyrs": null,
-    "Werewolf": null,
+    "The Exorcist: Martyrs": {
+      "id": 1297467,
+      "poster": "/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+      "title": "The Exorcist: Martyrs",
+      "year": 2027
+    },
+    "Werwulf": {
+      "id": 1421903,
+      "poster": "/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "title": "Werwulf",
+      "year": 2026
+    },
     "The Nun": {
       "id": 439079,
       "poster": "/sFC1ElvoKGdHJIWRpNB3xWJ9lJA.jpg",
@@ -1097,12 +1179,6 @@
       "id": 1306368,
       "poster": "/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
       "title": "The Rip",
-      "year": 2026
-    },
-    "Whale Fall": {
-      "id": 1255833,
-      "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "title": "Whalefall",
       "year": 2026
     },
     "The Furious": {
@@ -1154,7 +1230,12 @@
       "title": "Police Story",
       "year": 1985
     },
-    "First Strike": null,
+    "Police Story 4: First Strike": {
+      "id": 9404,
+      "poster": "/dOZJQTn8Ys57pH5trpG5y9DaUBq.jpg",
+      "title": "Police Story 4: First Strike",
+      "year": 1996
+    },
     "Kill Bill: Vol. 1": {
       "id": 24,
       "poster": "/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",

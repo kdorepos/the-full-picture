@@ -316,11 +316,12 @@
         "The Wizard of Oz",
         "The Kissing Booth",
         "Guys and Dolls",
-        "The Adventures of Cliff Booth",
+        "The Further Mis-Adventures of Cliff Booth",
         "Madden",
         "Sinners",
         "Paint Your Wagon",
-        "Around the World in 80 Days"
+        "Around the World in 80 Days",
+        "Dune: Part Three"
       ]
     }
   ],
@@ -716,7 +717,12 @@
       "title": "Guys and Dolls",
       "year": 1955
     },
-    "The Adventures of Cliff Booth": null,
+    "The Further Mis-Adventures of Cliff Booth": {
+      "id": 1457866,
+      "poster": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026
+    },
     "Madden": {
       "id": 1131943,
       "poster": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
@@ -740,7 +746,17 @@
       "poster": "/bBiMw6Jtg8tSTcEq8jFV7qk9TRW.jpg",
       "title": "Around the World in 80 Days",
       "year": 2004
+    },
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
     }
   },
-  "spotifyEpisodeId": "3DIQ8IsI9mKh3g82xz6Qnw"
+  "spotifyEpisodeId": "3DIQ8IsI9mKh3g82xz6Qnw",
+  "tmdbOverrides": {
+    "The Further Mis-Adventures of Cliff Booth": 1457866,
+    "Dune: Part Three": 1170608
+  }
 }

@@ -73,7 +73,7 @@
           "year": 2026
         },
         {
-          "title": "Devil Wears Prada 2",
+          "title": "The Devil Wears Prada 2",
           "year": 2026
         },
         {
@@ -97,7 +97,7 @@
           "note": "Aaron Pierre attached."
         },
         {
-          "title": "Miami Vice 85",
+          "title": "Miami Vice '85",
           "year": 2026,
           "note": "Michael B. Jordan splitting the top line with Austin Butler."
         },
@@ -117,7 +117,7 @@
           "note": "Apple/Coogler; 'the cinematic event of the year,' per Amanda."
         },
         {
-          "title": "Exorcist: Martyrs",
+          "title": "The Exorcist: Martyrs",
           "year": 2026,
           "note": "Early screenings reportedly disturbing."
         },
@@ -299,7 +299,7 @@
         "21 Jump Street",
         "The Exorcist III",
         "Love of Your Life",
-        "Prime Time"
+        "Primetime"
       ]
     }
   ],
@@ -320,7 +320,13 @@
   "tmdbOverrides": {
     "Singin' in the Rain": 872,
     "Blue Thunder": 6341,
-    "Prime Time": null
+    "Matchbox": 1148365,
+    "Super Mario Galaxy": 1226863,
+    "The Devil Wears Prada 2": 1314481,
+    "Miami Vice '85": 1467853,
+    "Minecraft 2": 1461519,
+    "The Exorcist: Martyrs": 1297467,
+    "Primetime": 1375441
   },
   "tmdb": {
     "Top Gun: Maverick": {
@@ -341,7 +347,12 @@
       "title": "You Can See Everything",
       "year": 2026
     },
-    "Super Mario Galaxy": null,
+    "Super Mario Galaxy": {
+      "id": 1226863,
+      "poster": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+      "title": "The Super Mario Galaxy Movie",
+      "year": 2026
+    },
     "Project Hail Mary": {
       "id": 687163,
       "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
@@ -384,7 +395,12 @@
       "title": "Dune: Part Three",
       "year": 2026
     },
-    "Devil Wears Prada 2": null,
+    "The Devil Wears Prada 2": {
+      "id": 1314481,
+      "poster": "/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg",
+      "title": "The Devil Wears Prada 2",
+      "year": 2026
+    },
     "The Hunger Games: Sunrise on the Reaping": {
       "id": 1300968,
       "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
@@ -409,21 +425,36 @@
       "title": "Man of Tomorrow",
       "year": 2027
     },
-    "Miami Vice 85": null,
+    "Miami Vice '85": {
+      "id": 1467853,
+      "poster": "/rgySkOtj7cbhIwkfm5st7qucA2B.jpg",
+      "title": "Miami Vice '85",
+      "year": 2028
+    },
     "The Thomas Crown Affair": {
       "id": 615121,
       "poster": "/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
       "title": "The Thomas Crown Affair",
       "year": 2027
     },
-    "Minecraft 2": null,
-    "Matchbox": {
-      "id": 1478540,
-      "poster": "/uXIdmNi4JjKhqyy67sVom71hz50.jpg",
-      "title": "Matchbox",
-      "year": 2025
+    "Minecraft 2": {
+      "id": 1461519,
+      "poster": "/dTlFgQFiILG6stHBhXMDXblgdCw.jpg",
+      "title": "A Minecraft Movie Squared",
+      "year": 2027
     },
-    "Exorcist: Martyrs": null,
+    "Matchbox": {
+      "id": 1148365,
+      "poster": "/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+      "title": "Matchbox the Movie",
+      "year": 2026
+    },
+    "The Exorcist: Martyrs": {
+      "id": 1297467,
+      "poster": "/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+      "title": "The Exorcist: Martyrs",
+      "year": 2027
+    },
     "La Bola Negra": {
       "id": 1422041,
       "poster": "/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
@@ -640,6 +671,11 @@
       "title": "Love of Your Life",
       "year": 2026
     },
-    "Prime Time": null
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "title": "Primetime",
+      "year": 2026
+    }
   }
 }

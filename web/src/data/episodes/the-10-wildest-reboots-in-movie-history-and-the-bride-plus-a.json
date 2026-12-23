@@ -15,7 +15,9 @@
     "Birds of Prey": 495764,
     "Amy": 331781,
     "Point Blank": 26039,
-    "My Undesirable Friends": 1326015
+    "My Undesirable Friends": 1326015,
+    "Icarus": 432976,
+    "Twenty Feet from Stardom": 159014
   },
   "segments": [
     {
@@ -997,10 +999,10 @@
       "year": 2019
     },
     "Icarus": {
-      "id": 35402,
-      "poster": "/cmDDkOXzEICJ3v6pIxOsmulwPi9.jpg",
+      "id": 432976,
+      "poster": "/x5azMi1KvZWbBbfjmGqpHNGqjH.jpg",
       "title": "Icarus",
-      "year": 2010
+      "year": 2017
     },
     "My Octopus Teacher": {
       "id": 682110,
@@ -1008,7 +1010,12 @@
       "title": "My Octopus Teacher",
       "year": 2020
     },
-    "Twenty Feet from Stardom": null,
+    "Twenty Feet from Stardom": {
+      "id": 159014,
+      "poster": "/6iRxKxfE6SB586cQV3BH8NSMzoZ.jpg",
+      "title": "20 Feet from Stardom",
+      "year": 2013
+    },
     "Searching for Sugar Man": {
       "id": 84334,
       "poster": "/ucM98HuBHSWmn44oiE83hIDc6VB.jpg",

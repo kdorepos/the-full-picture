@@ -188,8 +188,7 @@
           "note": "A man stuck in a woman's body, played straight; shot months after giving birth, body shown unglamorously."
         },
         {
-          "title": "The Mask of the Red Death",
-          "year": 2026,
+          "title": "The Masque of the Red Death",
           "note": "Charlie Polinger, from Poe; she uses a British accent, with Mikey Madison and Franz Rogowski."
         },
         {
@@ -244,7 +243,7 @@
         {
           "title": "Sister",
           "year": 2012,
-          "note": "Ursula Meyer; she'll reunite with Meyer next on an English film with Bill Murray and Sigourney Weaver."
+          "note": "Ursula Meier; she'll reunite with Meier next on an English film with Bill Murray and Sigourney Weaver."
         },
         {
           "title": "Corsage",
@@ -382,7 +381,11 @@
     ]
   },
   "tmdbOverrides": {
-    "Beauty and the Beast": 648
+    "Beauty and the Beast": 648,
+    "The Masque of the Red Death": 1421337,
+    "The French Dispatch": 542178,
+    "Sister": 102000,
+    "Notre Salut": 1318864
   },
   "tmdb": {
     "Casino Royale": {
@@ -523,7 +526,12 @@
       "title": "The Unknown",
       "year": 2026
     },
-    "The Mask of the Red Death": null,
+    "The Masque of the Red Death": {
+      "id": 1421337,
+      "poster": "/lT6IMZrhS4zjAQioeQU3Fft11Et.jpg",
+      "title": "The Masque of the Red Death",
+      "year": null
+    },
     "The Beast": {
       "id": 914206,
       "poster": "/96Jb7yjDkzluBqQZ21j54CJdYeM.jpg",
@@ -536,7 +544,12 @@
       "title": "Crimes of the Future",
       "year": 2022
     },
-    "The French Dispatch": null,
+    "The French Dispatch": {
+      "id": 542178,
+      "poster": "/6JXR3KJH5roiBCjWFt09xfgxHZc.jpg",
+      "title": "The French Dispatch of the Liberty, Kansas Evening Sun",
+      "year": 2021
+    },
     "Mission: Impossible - Ghost Protocol": {
       "id": 56292,
       "poster": "/eRZTGx7GsiKqPch96k27LK005ZL.jpg",
@@ -567,7 +580,12 @@
       "title": "Belle épine",
       "year": 2010
     },
-    "Sister": null,
+    "Sister": {
+      "id": 102000,
+      "poster": "/lLxtv8TFBBGhDIZMVwziUJwrRZQ.jpg",
+      "title": "Sister",
+      "year": 2012
+    },
     "Corsage": {
       "id": 888321,
       "poster": "/bhS9oqoJdMSoejB8keZpg9G5uVC.jpg",
@@ -850,7 +868,12 @@
       "title": "The Baker's Wife",
       "year": 1938
     },
-    "Notre Salut": null,
+    "Notre Salut": {
+      "id": 1318864,
+      "poster": "/4w44Dj2rfv57S27RxXpRGTW3q7V.jpg",
+      "title": "A Man of His Time",
+      "year": 2026
+    },
     "Irish Travelers": null,
     "The Hunger Games: Sunrise on the Reaping": {
       "id": 1300968,

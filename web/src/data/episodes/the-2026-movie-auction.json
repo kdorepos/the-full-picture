@@ -327,6 +327,12 @@
         "The Handmaiden",
         "Last Christmas"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Oppenheimer"
+      ]
     }
   ],
   "excluded": {
@@ -353,7 +359,14 @@
   },
   "tmdbOverrides": {
     "Bardo": 685691,
-    "Hope": 1058424
+    "Hope": 1058424,
+    "Birdman": 194662,
+    "Flowervale Street": 1101383,
+    "Sheep Detectives": 1301421,
+    "Mortal Kombat 2": 931285,
+    "Minions 3": 1315772,
+    "Ready or Not 2": 1266127,
+    "Oppenheimer": 872585
   },
   "tmdb": {
     "Dune: Part Three": {
@@ -680,15 +693,30 @@
       "title": "Werwulf",
       "year": 2026
     },
-    "Flowervale Street": null,
-    "Sheep Detectives": null,
+    "Flowervale Street": {
+      "id": 1101383,
+      "poster": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+      "title": "The End of Oak Street",
+      "year": 2026
+    },
+    "Sheep Detectives": {
+      "id": 1301421,
+      "poster": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+      "title": "The Sheep Detectives",
+      "year": 2026
+    },
     "Street Fighter": {
       "id": 1153576,
       "poster": "/wOnoOeDcsLSo72ON1UC6c1VHKk1.jpg",
       "title": "Street Fighter",
       "year": 2026
     },
-    "Mortal Kombat 2": null,
+    "Mortal Kombat 2": {
+      "id": 931285,
+      "poster": "/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
+      "title": "Mortal Kombat II",
+      "year": 2026
+    },
     "Michael": {
       "id": 936075,
       "poster": "/zm0KAbOjlt9eR5y7vDiL2dEOwMl.jpg",
@@ -707,7 +735,12 @@
       "title": "Avengers: Doomsday",
       "year": 2026
     },
-    "Minions 3": null,
+    "Minions 3": {
+      "id": 1315772,
+      "poster": "/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+      "title": "Minions & Monsters",
+      "year": 2026
+    },
     "Crime 101": {
       "id": 1171145,
       "poster": "/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
@@ -738,7 +771,12 @@
       "title": "Scream 7",
       "year": 2026
     },
-    "Ready or Not 2": null,
+    "Ready or Not 2": {
+      "id": 1266127,
+      "poster": "/13ZcJzSGEqVgDSqsS9U5EkQwPkV.jpg",
+      "title": "Ready or Not: Here I Come",
+      "year": 2026
+    },
     "Faces of Death": {
       "id": 855435,
       "poster": "/vPVY3S57lEooBLJCg6KGdMHkUxm.jpg",
@@ -836,10 +874,10 @@
       "year": 1995
     },
     "Birdman": {
-      "id": 435092,
-      "poster": "/9n0u3Ee7OUjgeyF5kIwahxkf4xm.jpg",
-      "title": "Birdman",
-      "year": 2015
+      "id": 194662,
+      "poster": "/rHUg2AuIuLSIYMYFgavVwqt1jtc.jpg",
+      "title": "Birdman or (The Unexpected Virtue of Ignorance)",
+      "year": 2014
     },
     "The Revenant": {
       "id": 281957,
@@ -888,6 +926,12 @@
       "poster": "/kDEjffiKgjuGo2DRzsqfjvW0CQh.jpg",
       "title": "Last Christmas",
       "year": 2019
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
     }
   }
 }

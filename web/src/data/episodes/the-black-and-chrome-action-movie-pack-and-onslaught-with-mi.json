@@ -327,7 +327,7 @@
         "The Silence of the Lambs",
         "The Irishman",
         "Man Finds Tape",
-        "Devil's Mouth"
+        "The Devil's Mouth"
       ]
     },
     {
@@ -373,7 +373,7 @@
         "Harry Potter",
         "The Lord of the Rings",
         "Ares",
-        "Howard's End"
+        "Howards End"
       ]
     },
     {
@@ -433,10 +433,11 @@
     "The Road Warrior": 8810,
     "Aeon Flux": 8202,
     "Without Remorse": 567189,
-    "You're Next": 78383,
+    "You're Next": 83899,
     "Alien": 348,
     "Alien 3": 8077,
-    "Howard's End": 11607
+    "Howards End": 8293,
+    "The Devil's Mouth": 1481343
   },
   "tmdb": {
     "Mutiny": {
@@ -668,9 +669,9 @@
       "year": 2014
     },
     "You're Next": {
-      "id": 78383,
-      "poster": "/sZhXsT6ch1Z7NKFspMH7QyfpsBa.jpg",
-      "title": "Nurse 3-D",
+      "id": 83899,
+      "poster": "/l163jakfKvchUTVTtBi0KA7ZhIc.jpg",
+      "title": "You're Next",
       "year": 2013
     },
     "Blair Witch": {
@@ -811,7 +812,12 @@
       "title": "Man Finds Tape",
       "year": 2025
     },
-    "Devil's Mouth": null,
+    "The Devil's Mouth": {
+      "id": 1481343,
+      "poster": "/lH8k9uCWYn2b2gsYleqYBDPbWa8.jpg",
+      "title": "The Devil's Mouth",
+      "year": 2026
+    },
     "Shelter": {
       "id": 1290821,
       "poster": "/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
@@ -927,11 +933,11 @@
       "title": "Ares",
       "year": 2016
     },
-    "Howard's End": {
-      "id": 11607,
-      "poster": "/ueQQx7fyPjN643EwKIMHNF8A1Cw.jpg",
-      "title": "DeepStar Six",
-      "year": 1989
+    "Howards End": {
+      "id": 8293,
+      "poster": "/1009nhfj28VhhQnVadtjkOacduX.jpg",
+      "title": "Howards End",
+      "year": 1992
     },
     "Man of Tomorrow": {
       "id": 1523140,

@@ -217,6 +217,12 @@
         "Shang-Chi and the Legend of the Ten Rings",
         "Guardians of the Galaxy Vol. 3"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Dune: Part Three"
+      ]
     }
   ],
   "excluded": {
@@ -241,7 +247,8 @@
   },
   "tmdbOverrides": {
     "Robin Hood (Bergin)": 30840,
-    "Sing Sing": 1155828
+    "Sing Sing": 1155828,
+    "Dune: Part Three": 1170608
   },
   "tmdb": {
     "Artificial": {
@@ -633,6 +640,12 @@
       "poster": "/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
       "title": "Guardians of the Galaxy Vol. 3",
       "year": 2023
+    },
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "4SyfQzJ4yNjd72kApiDC2X"

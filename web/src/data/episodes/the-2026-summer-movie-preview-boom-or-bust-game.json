@@ -418,7 +418,9 @@
     "Fall 2: Deadpoint": 1101412,
     "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)": 1515899,
     "Solo Mio": 1291335,
-    "Faces of Death": 855435
+    "Faces of Death": 855435,
+    "Manhunter": 11454,
+    "Jack Ryan: Ghost War": 1380291
   },
   "tmdb": {
     "Project Hail Mary": {
@@ -1045,7 +1047,12 @@
       "title": "Remarkably Bright Creatures",
       "year": 2026
     },
-    "Jack Ryan: Ghost War": null,
+    "Jack Ryan: Ghost War": {
+      "id": 1380291,
+      "poster": "/8ehYxUh5MWE41AeE9gkHE8DKzvB.jpg",
+      "title": "Tom Clancy's Jack Ryan: Ghost War",
+      "year": 2026
+    },
     "The Dink": {
       "id": 1361774,
       "poster": "/8dq7vaUkXPqwqKxBFW4qJNBWeop.jpg",
@@ -1083,10 +1090,10 @@
       "year": 2008
     },
     "Manhunter": {
-      "id": 100279,
-      "poster": "/jkVpV6Crjc6i7sf5EjezAqam5oY.jpg",
+      "id": 11454,
+      "poster": "/6rb24x39vV8n5301IelC8rCPJTH.jpg",
       "title": "Manhunter",
-      "year": 1974
+      "year": 1986
     },
     "The Silence of the Lambs": {
       "id": 274,

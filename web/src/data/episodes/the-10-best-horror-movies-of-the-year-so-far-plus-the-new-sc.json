@@ -156,7 +156,7 @@
         "Evil Dead Burn",
         "Teenage Sex and Death at Camp Miasma",
         "Leviticus",
-        "Whale Fall",
+        "Whalefall",
         "Buddy",
         "Digger",
         "Dragons",
@@ -282,7 +282,10 @@
   "tmdbOverrides": {
     "The Mummy": 1304313,
     "Alpha": 1284460,
-    "Mortal Kombat": 9312
+    "Mortal Kombat": 9312,
+    "Whalefall": 1255833,
+    "Buddy": 1514026,
+    "Infested": 1063879
   },
   "tmdb": {
     "Backrooms": {
@@ -459,17 +462,17 @@
       "title": "Leviticus",
       "year": 2026
     },
-    "Whale Fall": {
-      "id": 1369003,
-      "poster": null,
-      "title": "Whale Fall",
-      "year": 2023
+    "Whalefall": {
+      "id": 1255833,
+      "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "title": "Whalefall",
+      "year": 2026
     },
     "Buddy": {
-      "id": 246894,
-      "poster": "/uWGfl0DHyUvCdXLdQmC3n5bZsPR.jpg",
+      "id": 1514026,
+      "poster": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
       "title": "Buddy",
-      "year": 2013
+      "year": 2026
     },
     "Digger": {
       "id": 1248832,
@@ -683,10 +686,10 @@
       "year": 2025
     },
     "Infested": {
-      "id": 69437,
-      "poster": "/vopnye2ckkJFQCeoMp3BSB7mPJn.jpg",
+      "id": 1063879,
+      "poster": "/dY98PkUAbIGUUg0FhXEcOkbzHIZ.jpg",
       "title": "Infested",
-      "year": 2002
+      "year": 2023
     },
     "Superhost": {
       "id": 849369,

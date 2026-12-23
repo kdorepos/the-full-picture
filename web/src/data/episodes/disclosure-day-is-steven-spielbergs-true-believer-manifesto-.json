@@ -22,7 +22,7 @@
           "note": "Aaron Sorkin's written-and-directed follow-up to 'The Social Network,' effectively a sequel. Jeremy Strong as Zuckerberg, Jeremy Allen White and Mikey Madison as reporter and whistleblower. The trailer even borrows the Reznor/Ross scoring though the two aren't on the film. Both hosts read it as a movie about a system, not a person, and don't expect much."
         },
         {
-          "title": "Whale Fall",
+          "title": "Whalefall",
           "year": 2026,
           "note": "The survival film from Daniel Kraus's novel, a man swallowed by a whale; Josh Brolin and Austin Abrams. Sean and Amanda saw the clip at CinemaCon and are pumped. Kraus just won a Pulitzer, though for 'Angel Down,' not this."
         },
@@ -130,13 +130,21 @@
         "The Adventures of Cliff Booth",
         "Pressure"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Sinners"
+      ]
     }
   ],
   "tmdbOverrides": {
     "War of the Worlds": 74,
     "The Wife": 340613,
     "The Jungle Book": 9325,
-    "Robin Hood": 11886
+    "Robin Hood": 11886,
+    "Whalefall": 1255833,
+    "Sinners": 1233413
   },
   "excluded": {
     "TV": [
@@ -164,7 +172,12 @@
       "title": "The Social Reckoning",
       "year": 2026
     },
-    "Whale Fall": null,
+    "Whalefall": {
+      "id": 1255833,
+      "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "title": "Whalefall",
+      "year": 2026
+    },
     "Once Upon a Time in Harlem": {
       "id": 1596300,
       "poster": "/wM96AK0ezMgmfdDdam0IKGcj94h.jpg",
@@ -536,6 +549,12 @@
       "poster": "/gFjEggtrejCN79r6SXRjM269OtG.jpg",
       "title": "Pressure",
       "year": 2026
+    },
+    "Sinners": {
+      "id": 1233413,
+      "poster": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+      "title": "Sinners",
+      "year": 2025
     }
   },
   "spotifyEpisodeId": "4osdGbaJ61Y7DEKLvpnNHa"

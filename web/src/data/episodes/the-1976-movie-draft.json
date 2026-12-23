@@ -230,6 +230,12 @@
         "Unforgiven",
         "In the Line of Fire"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Project Hail Mary"
+      ]
     }
   ],
   "excluded": {
@@ -572,6 +578,12 @@
       "poster": "/3NvOFpmyECI3DNExYMtFIRcGMsu.jpg",
       "title": "In the Line of Fire",
       "year": 1993
+    },
+    "Project Hail Mary": {
+      "id": 687163,
+      "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "title": "Project Hail Mary",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "6CrUFsBll143Vk0ONS2tn6",
@@ -583,6 +595,7 @@
     "The Stepford Wives": 12223,
     "Grey Gardens": 17346,
     "The Passenger": 9652,
-    "Daguerréotypes": 49650
+    "Daguerréotypes": 49650,
+    "Project Hail Mary": 687163
   }
 }

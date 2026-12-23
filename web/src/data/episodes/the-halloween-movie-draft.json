@@ -50,11 +50,6 @@
               "note": "Michael Keaton; she showed it to her older son, who kept asking 'Where's Beetlejuice?'"
             },
             {
-              "title": "Carrie",
-              "year": 1976,
-              "category": "Stephen King adaptation"
-            },
-            {
               "title": "Midsommar",
               "year": 2019,
               "category": "Other holiday horror",
@@ -64,7 +59,7 @@
               "title": "Casper",
               "year": 1995,
               "category": "Halloween movies for kids",
-              "note": "Two words: Devin Sawa."
+              "note": "Two words. Devon Sawa."
             },
             {
               "title": "Marriage Story",
@@ -98,7 +93,8 @@
             {
               "title": "Digger",
               "category": "Dress-up (makeup/costume transformation)",
-              "note": "Transcript unclear; Chris cites a Jesse Plemons transformation, 'a guy playing a guy dressed as another guy' (compared to House of Gucci). Verify title/year in review."
+              "note": "Chris picks it for Jesse Plemons and the hours he spent in makeup.",
+              "year": 2026
             },
             {
               "title": "Maximum Overdrive",
@@ -897,12 +893,19 @@
       "poster": "/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
       "title": "Weapons",
       "year": 2025
+    },
+    "Digger": {
+      "id": 1248832,
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "title": "Digger",
+      "year": 2026
     }
   },
   "tmdbOverrides": {
     "Halloween (2018)": 424139,
     "Rob Zombie's Halloween": 2082,
-    "Rob Zombie's Halloween II": 24150
+    "Rob Zombie's Halloween II": 24150,
+    "Digger": 1248832
   },
   "spotifyEpisodeId": "3IkzmzeqTcRyQLjH6e70tj"
 }

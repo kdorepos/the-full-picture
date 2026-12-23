@@ -98,7 +98,7 @@
       "ranked": true,
       "films": [
         {
-          "title": "Every Time",
+          "title": "Everytime",
           "year": 2026,
           "note": "No. 1. Sandra Wollner. A mother, her dead daughter's boyfriend, and a reality-reconfiguring resort trip. Two moments stopped his heart; evoked Chris Marker and Don't Look Now."
         },
@@ -184,7 +184,7 @@
           "note": "Nolan to Greece and Iceland with puppets; a big swing that lands. The siren sequence, 'we are the people from the sea.'"
         },
         {
-          "title": "Wild Horse 9",
+          "title": "Wild Horse Nine",
           "year": 2026,
           "note": "Martin McDonagh on Easter Island; Malkovich and Rockwell as washed-up CIA men chasing the JFK answer. An end-of-empire movie."
         }
@@ -229,7 +229,7 @@
       "note": "beyond the top fives",
       "picks": [
         {
-          "title": "Cliff Booth",
+          "title": "The Further Mis-Adventures of Cliff Booth",
           "year": 2026,
           "by": "Chris Ryan",
           "note": "A discourse topic apart from its makers' intentions."
@@ -247,7 +247,7 @@
           "note": "Late-breaking horror worth checking out."
         },
         {
-          "title": "Monsters",
+          "title": "Trauma or, Monsters All",
           "year": 2026,
           "by": "Adam Nayman",
           "note": "Larry Fessenden's monster-mash uniting three of his earlier protagonists."
@@ -333,7 +333,7 @@
         "A Bigger Splash",
         "28 Days Later",
         "28 Weeks Later",
-        "Whale Fall",
+        "Whalefall",
         "The Blair Witch Project",
         "Lost Highway",
         "BlackBerry",
@@ -345,10 +345,11 @@
         "Avatar",
         "The Hurt Locker",
         "The Super Mario Bros. Galaxy",
-        "The Other Mommy",
+        "Other Mommy",
         "Rap World",
         "Shang-Chi 2",
-        "Days of Thunder 2"
+        "Days of Thunder 2",
+        "One Battle After Another"
       ]
     }
   ],
@@ -464,11 +465,11 @@
       "title": "Avengers: Doomsday",
       "year": 2026
     },
-    "Every Time": {
-      "id": 638899,
-      "poster": null,
-      "title": "Every Time",
-      "year": null
+    "Everytime": {
+      "id": 1655419,
+      "poster": "/pK9GKlofqqWvBxO42aqJ8X34Pzg.jpg",
+      "title": "Everytime",
+      "year": 2026
     },
     "The Samurai and the Prisoner": {
       "id": 1620313,
@@ -542,7 +543,12 @@
       "title": "Artificial",
       "year": 2026
     },
-    "Wild Horse 9": null,
+    "Wild Horse Nine": {
+      "id": 891621,
+      "poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "title": "Wild Horse Nine",
+      "year": 2026
+    },
     "Nirvanna, the Band, the Show, the Movie": {
       "id": 1154538,
       "poster": "/sm5TGX8WbnCd9Uo26cLyTxVwA1n.jpg",
@@ -567,7 +573,12 @@
       "title": "Remake",
       "year": 2026
     },
-    "Cliff Booth": null,
+    "The Further Mis-Adventures of Cliff Booth": {
+      "id": 1457866,
+      "poster": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026
+    },
     "The Drama": {
       "id": 1325734,
       "poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
@@ -580,11 +591,11 @@
       "title": "The Cycle",
       "year": 2026
     },
-    "Monsters": {
-      "id": 1566170,
-      "poster": "/thebZURuxbS6VdrV7A52OKaLfyO.jpg",
-      "title": "Monsters",
-      "year": 2025
+    "Trauma or, Monsters All": {
+      "id": 1525810,
+      "poster": "/zTZ3gcwVl1vM5sEj866ucu6XwPX.jpg",
+      "title": "Trauma or, Monsters All",
+      "year": 2026
     },
     "Teenage Sex and Death at Camp Miasma": {
       "id": 1240889,
@@ -671,18 +682,8 @@
       "title": "Godzilla Minus One",
       "year": 2023
     },
-    "The Lord of the Rings": {
-      "id": 123,
-      "poster": "/9DWamUNW6OV5U4iGvbXmAD1SHCS.jpg",
-      "title": "The Lord of the Rings",
-      "year": 1978
-    },
-    "The Hobbit": {
-      "id": 1362,
-      "poster": "/2ohvyMPhvjftLrM6S6Ljr6QrL0u.jpg",
-      "title": "The Hobbit",
-      "year": 1977
-    },
+    "The Lord of the Rings": null,
+    "The Hobbit": null,
     "Jaws": {
       "id": 578,
       "poster": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
@@ -797,11 +798,11 @@
       "title": "28 Weeks Later",
       "year": 2007
     },
-    "Whale Fall": {
-      "id": 1369003,
-      "poster": null,
-      "title": "Whale Fall",
-      "year": 2023
+    "Whalefall": {
+      "id": 1255833,
+      "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "title": "Whalefall",
+      "year": 2026
     },
     "The Blair Witch Project": {
       "id": 2667,
@@ -839,7 +840,12 @@
       "title": "Coyote vs. Acme",
       "year": 2026
     },
-    "Evil Dead 2": null,
+    "Evil Dead 2": {
+      "id": 765,
+      "poster": "/4zqCKJVHUolGs6C5AZwAZqLWixW.jpg",
+      "title": "Evil Dead II",
+      "year": 1987
+    },
     "Heat": {
       "id": 949,
       "poster": "/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
@@ -858,8 +864,18 @@
       "title": "The Hurt Locker",
       "year": 2008
     },
-    "The Super Mario Bros. Galaxy": null,
-    "The Other Mommy": null,
+    "The Super Mario Bros. Galaxy": {
+      "id": 1226863,
+      "poster": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+      "title": "The Super Mario Galaxy Movie",
+      "year": 2026
+    },
+    "Other Mommy": {
+      "id": 1400837,
+      "poster": "/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+      "title": "Other Mommy",
+      "year": 2026
+    },
     "Rap World": {
       "id": 1255834,
       "poster": "/iKYBuxO6MSaxu0UrVHwUv3CkkMP.jpg",
@@ -872,10 +888,27 @@
       "poster": "/xVT7gq3tIhZXu4hAmTXLVRU4B01.jpg",
       "title": "Days of Thunder 2",
       "year": 2028
+    },
+    "One Battle After Another": {
+      "id": 1054867,
+      "poster": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+      "title": "One Battle After Another",
+      "year": 2025
     }
   },
   "tmdbOverrides": {
-    "Daddy Issues": 1865863
+    "Daddy Issues": 1865863,
+    "Everytime": 1655419,
+    "Trauma or, Monsters All": 1525810,
+    "Whalefall": 1255833,
+    "The Lord of the Rings": null,
+    "The Hobbit": null,
+    "Wild Horse Nine": 891621,
+    "The Further Mis-Adventures of Cliff Booth": 1457866,
+    "Evil Dead 2": 765,
+    "The Super Mario Bros. Galaxy": 1226863,
+    "Other Mommy": 1400837,
+    "One Battle After Another": 1054867
   },
   "spotifyEpisodeId": "0YJnSpbdDqrq7lAYoG5aRC"
 }

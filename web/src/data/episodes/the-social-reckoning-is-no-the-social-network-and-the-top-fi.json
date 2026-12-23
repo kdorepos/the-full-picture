@@ -268,7 +268,7 @@
         "Smile",
         "World War Z",
         "Paranormal Activity",
-        "Terminator",
+        "The Terminator",
         "Beverly Hills Cop",
         "G.I. Joe",
         "Star Trek"
@@ -359,6 +359,12 @@
       "films": [
         "Digger"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Barbie"
+      ]
     }
   ],
   "excluded": {
@@ -381,7 +387,13 @@
   },
   "tmdbOverrides": {
     "Scary Movie": 4247,
-    "Teenage Mutant Ninja Turtles": 1498
+    "Teenage Mutant Ninja Turtles": 1498,
+    "Animals": 1236045,
+    "Borat Subsequent Moviefilm": 740985,
+    "The Terminator": 218,
+    "Deliver Me from Nowhere": 1230368,
+    "Borat": 496,
+    "Barbie": 346698
   },
   "tmdb": {
     "Transformers": {
@@ -564,7 +576,12 @@
       "title": "The Devil Wears Prada 2",
       "year": 2026
     },
-    "Borat Subsequent Moviefilm": null,
+    "Borat Subsequent Moviefilm": {
+      "id": 740985,
+      "poster": "/3L1Ml5RWjFVfVq3rQENvgFymT0U.jpg",
+      "title": "Borat Subsequent Moviefilm: Delivery of Prodigious Bribe to American Regime for Make Benefit Once Glorious Nation of Kazakhstan",
+      "year": 2020
+    },
     "Halloween H20: 20 Years Later": {
       "id": 11675,
       "poster": "/lqLXUm3oK59sGJKRH2Zjj2m3iMg.jpg",
@@ -679,7 +696,12 @@
       "title": "Paranormal Activity",
       "year": 2009
     },
-    "Terminator": null,
+    "The Terminator": {
+      "id": 218,
+      "poster": "/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+      "title": "The Terminator",
+      "year": 1984
+    },
     "Beverly Hills Cop": {
       "id": 90,
       "poster": "/eBJEvKkhQ0tUt1dBAcTEYW6kCle.jpg",
@@ -897,7 +919,12 @@
       "title": "Reds",
       "year": 1981
     },
-    "Deliver Me from Nowhere": null,
+    "Deliver Me from Nowhere": {
+      "id": 1230368,
+      "poster": "/csBV3eq4RDjNg1acNQ8kwOZyPlZ.jpg",
+      "title": "Springsteen: Deliver Me from Nowhere",
+      "year": 2025
+    },
     "The Iron Claw": {
       "id": 850165,
       "poster": "/s2VLjcykJfwplJNGT5iEeCA0mRx.jpg",
@@ -916,7 +943,12 @@
       "title": "The Wizard of Oz",
       "year": 1939
     },
-    "Borat": null,
+    "Borat": {
+      "id": 496,
+      "poster": "/7g9kBHMN2KTr5KUf8aen187Mdn.jpg",
+      "title": "Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan",
+      "year": 2006
+    },
     "Coming to America": {
       "id": 9602,
       "poster": "/djRAvxyvvN2yqlJKDbT3uy4vOBw.jpg",
@@ -966,8 +998,8 @@
       "year": 2010
     },
     "Animals": {
-      "id": 1599993,
-      "poster": "/9fbZdiOI9fRinl44mNm3CYgEtYR.jpg",
+      "id": 1236045,
+      "poster": "/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
       "title": "Animals",
       "year": 2026
     },
@@ -982,6 +1014,12 @@
       "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "title": "Digger",
       "year": 2026
+    },
+    "Barbie": {
+      "id": 346698,
+      "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "title": "Barbie",
+      "year": 2023
     }
   },
   "spotifyEpisodeId": "45KYc97S3DIzhBr5woa1wh"

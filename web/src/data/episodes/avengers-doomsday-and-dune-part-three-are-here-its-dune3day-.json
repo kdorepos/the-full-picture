@@ -334,7 +334,7 @@
         "La bola negra (2026)",
         "Wild Horse Nine (2026)",
         "Project Hail Mary (2026)",
-        "Debut (2026)",
+        "The Debut (2026)",
         "Possible Love (2026)",
         "All of a Sudden (2026)",
         "I Play Rocky (2026)",
@@ -853,7 +853,12 @@
       "title": "Project Hail Mary",
       "year": 2026
     },
-    "Debut (2026)": null,
+    "The Debut (2026)": {
+      "id": 1391239,
+      "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+      "title": "The Debut",
+      "year": 2026
+    },
     "Possible Love (2026)": {
       "id": 1483525,
       "poster": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
@@ -943,11 +948,11 @@
     "Never Let Me Go (2010)": 42188,
     "The Odyssey (2026)": 1368337,
     "The Drama (2026)": 1325734,
-    "Debut (2026)": null,
     "All of a Sudden (2026)": 1476614,
     "Artificial (2026)": 1492198,
     "Fjord (2026)": 1401459,
-    "Ink (2026)": 1532610
+    "Ink (2026)": 1532610,
+    "The Debut (2026)": 1391239
   },
   "spotifyEpisodeId": "4xRzd1Hx6wgnVQaXTN99Y7"
 }

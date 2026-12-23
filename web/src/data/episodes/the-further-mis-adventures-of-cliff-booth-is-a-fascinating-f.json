@@ -146,7 +146,7 @@
         "X-Men",
         "The Flood",
         "The Batman Part II",
-        "Narnia",
+        "Narnia: The Magician's Nephew",
         "Resident Evil",
         "Heart of the Beast",
         "How Green Was My Valley",
@@ -184,7 +184,8 @@
   "tmdbOverrides": {
     "The Flood": 1529259,
     "Bad News Bears": null,
-    "X-Men": null
+    "X-Men": 1293690,
+    "Narnia: The Magician's Nephew": 1147572
   },
   "tmdb": {
     "The Heart in Winter": {
@@ -470,7 +471,12 @@
       "title": "Days of Thunder",
       "year": 1990
     },
-    "X-Men": null,
+    "X-Men": {
+      "id": 1293690,
+      "poster": "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+      "title": "Untitled X-Men Film",
+      "year": 2028
+    },
     "The Flood": {
       "id": 1529259,
       "poster": null,
@@ -483,7 +489,12 @@
       "title": "The Batman: Part II",
       "year": 2028
     },
-    "Narnia": null,
+    "Narnia: The Magician's Nephew": {
+      "id": 1147572,
+      "poster": "/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "title": "Narnia: The Magician's Nephew",
+      "year": 2027
+    },
     "Resident Evil": {
       "id": 1423191,
       "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",

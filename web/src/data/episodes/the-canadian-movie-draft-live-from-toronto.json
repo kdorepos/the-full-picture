@@ -396,7 +396,7 @@
         "Eastern Promises",
         "Adventureland",
         "Last Night",
-        "Going Down the Road",
+        "Goin' Down the Road",
         "Mansfield Park",
         "Bon Cop Bad Cop",
         "Matt and Mara",
@@ -485,7 +485,7 @@
       "group": "In passing",
       "films": [
         "Ghostbusters",
-        "Ghost of Mississippi",
+        "Ghosts of Mississippi",
         "The Sound of Music",
         "The Neon Demon",
         "Seven Veils",
@@ -909,7 +909,12 @@
       "title": "Last Night",
       "year": 1998
     },
-    "Going Down the Road": null,
+    "Goin' Down the Road": {
+      "id": 44606,
+      "poster": "/pmWjQY5NSLG4aBR9wzqKHEXANtH.jpg",
+      "title": "Goin' Down the Road",
+      "year": 1970
+    },
     "Mansfield Park": {
       "id": 10399,
       "poster": "/4l6KP9BSU1QgSgj9cjpeS3Bfhsr.jpg",
@@ -1156,7 +1161,12 @@
       "title": "Ghostbusters",
       "year": 1984
     },
-    "Ghost of Mississippi": null,
+    "Ghosts of Mississippi": {
+      "id": 31908,
+      "poster": "/sN5mSBHR1HurME2gNmRy0sSCh6w.jpg",
+      "title": "Ghosts of Mississippi",
+      "year": 1996
+    },
     "The Sound of Music": {
       "id": 15121,
       "poster": "/c6CrUZypAsBCaRWX0M3RVRDbhNS.jpg",
@@ -1204,7 +1214,9 @@
     "Last Night": 16129,
     "Mansfield Park": 10399,
     "The Thomas Crown Affair": 912,
-    "Ghostbusters": 620
+    "Ghostbusters": 620,
+    "Goin' Down the Road": 44606,
+    "Ghosts of Mississippi": 31908
   },
   "spotifyEpisodeId": "7fiMWO08buw6irOe8N2Dxc"
 }

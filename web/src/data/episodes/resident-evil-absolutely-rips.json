@@ -45,7 +45,7 @@
           "note": "Mary Bronstein's follow-up to 'If I Had Legs, I'd Kick You,' at Clockwork; Rose Byrne and Jenna Ortega, produced by Margot Robbie's LuckyChap."
         },
         {
-          "title": "Tiamo",
+          "title": "Ti Amo!",
           "note": "Sean Baker's Anora follow-up, at Clockwork."
         },
         {
@@ -54,7 +54,7 @@
           "note": "The Baker film Tiamo follows."
         },
         {
-          "title": "The Brigands of Rattle Creek",
+          "title": "The Brigands of Rattlecreek",
           "note": "Park Chan-wook's first English film since Stoker; Zahler script; Butler, McConaughey, Pascal, Adele Exarchopoulos, Tang Wei."
         },
         {
@@ -301,8 +301,8 @@
         "People We Meet on Vacation",
         "The Whisper Man",
         "Animals",
-        "Narnia",
-        "Ray Gun",
+        "Narnia: The Magician's Nephew",
+        "Ray Gunn",
         "Supergirl",
         "The Batman",
         "If I Had Legs, I'd Kick You"
@@ -349,7 +349,17 @@
     ]
   },
   "tmdbOverrides": {
-    "The Evil Dead": 764
+    "The Evil Dead": 764,
+    "Nasty": 1732463,
+    "River": 1520592,
+    "Animals": 1236045,
+    "The Meyerowitz Stories (New and Selected)": 396398,
+    "Ti Amo!": 1635594,
+    "The Brigands of Rattlecreek": 1581417,
+    "The Texas Chainsaw Massacre 2": 16337,
+    "Abbott and Costello Meet Frankenstein": 3073,
+    "Narnia: The Magician's Nephew": 1147572,
+    "Ray Gunn": 940009
   },
   "tmdb": {
     "Jay Kelly": {
@@ -364,7 +374,12 @@
       "title": "White Noise",
       "year": 2022
     },
-    "The Meyerowitz Stories (New and Selected)": null,
+    "The Meyerowitz Stories (New and Selected)": {
+      "id": 396398,
+      "poster": "/c9teDTgwxgnb7wnZjZo4oNcF80R.jpg",
+      "title": "The Meyerowitz Stories (New and Selected)",
+      "year": 2017
+    },
     "Marriage Story": {
       "id": 492188,
       "poster": "/2JRyCKaRKyJAVpsIHeLvPw5nHmw.jpg",
@@ -378,19 +393,29 @@
       "year": 1971
     },
     "Nasty": {
-      "id": 1262310,
-      "poster": "/xWNJW9YwB5Sbrbbscra3EZS9VP4.jpg",
+      "id": 1732463,
+      "poster": "/eUU0eiA6iLt6TOz0XetHIxkujFD.jpg",
       "title": "Nasty",
-      "year": 2024
+      "year": null
     },
-    "Tiamo": null,
+    "Ti Amo!": {
+      "id": 1635594,
+      "poster": "/oGjCZQ3xJ8sbKVvtWZ77BceIQQX.jpg",
+      "title": "Ti Amo!",
+      "year": null
+    },
     "Anora": {
       "id": 1064213,
       "poster": "/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg",
       "title": "Anora",
       "year": 2024
     },
-    "The Brigands of Rattle Creek": null,
+    "The Brigands of Rattlecreek": {
+      "id": 1581417,
+      "poster": "/yM6BM5csrKu0J2jkJBiebx3cF0R.jpg",
+      "title": "The Brigands of Rattlecreek",
+      "year": null
+    },
     "Stoker": {
       "id": 86825,
       "poster": "/o0giW5oasaef5m9sgBuq0C7IkIa.jpg",
@@ -428,10 +453,10 @@
       "year": 2026
     },
     "River": {
-      "id": 1756340,
-      "poster": null,
+      "id": 1520592,
+      "poster": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
       "title": "River",
-      "year": 2026
+      "year": 2027
     },
     "Miami Vice 85": {
       "id": 1467853,
@@ -511,7 +536,12 @@
       "title": "The Cabin in the Woods",
       "year": 2012
     },
-    "The Texas Chainsaw Massacre 2": null,
+    "The Texas Chainsaw Massacre 2": {
+      "id": 16337,
+      "poster": "/cO1Dvg7k87lHSPOdumn3ddJEKdX.jpg",
+      "title": "The Texas Chainsaw Massacre Part 2",
+      "year": 1986
+    },
     "The Return of the Living Dead": {
       "id": 10925,
       "poster": "/oNsV9BychAe4Sk6xFKp558Rlpyz.jpg",
@@ -530,7 +560,12 @@
       "title": "Lake Placid",
       "year": 1999
     },
-    "Abbott and Costello Meet Frankenstein": null,
+    "Abbott and Costello Meet Frankenstein": {
+      "id": 3073,
+      "poster": "/tCMtyjL7aFRalXBDkHKz1bMVRHm.jpg",
+      "title": "Bud Abbott and Lou Costello Meet Frankenstein",
+      "year": 1948
+    },
     "Frankenstein": {
       "id": 3035,
       "poster": "/mu6wHwH0IwCCaEYtpqujuPJYat1.jpg",
@@ -773,13 +808,23 @@
       "year": 2026
     },
     "Animals": {
-      "id": 1599993,
-      "poster": "/9fbZdiOI9fRinl44mNm3CYgEtYR.jpg",
+      "id": 1236045,
+      "poster": "/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
       "title": "Animals",
       "year": 2026
     },
-    "Narnia": null,
-    "Ray Gun": null,
+    "Narnia: The Magician's Nephew": {
+      "id": 1147572,
+      "poster": "/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "title": "Narnia: The Magician's Nephew",
+      "year": 2027
+    },
+    "Ray Gunn": {
+      "id": 940009,
+      "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "title": "Ray Gunn",
+      "year": 2026
+    },
     "Supergirl": {
       "id": 1081003,
       "poster": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",

@@ -168,7 +168,7 @@
           "note": "Lee; watched on a plane via Netflix. Elegant, patient class drama that all three admired more than loved; loses the thread in the third act, not as deep as Burning."
         },
         {
-          "title": "Beni Mana",
+          "title": "Ben'Imana",
           "year": 2026,
           "note": "Rwanda. Marie-Clémentine Dusabejambo. Post-genocide drama about forgiveness and mothers; feels Mike Leigh-lived-in. Isabel Cabano extraordinary as the AIDS-ravaged sister."
         },
@@ -213,12 +213,12 @@
           "note": "Iraq, Halkat Mustafa. A Kurdish female sniper hunting a Swedish sniper; shot in war-torn Mosul. Letts's pick for best sniper movie he's seen."
         },
         {
-          "title": "Ang",
+          "title": "Angh",
           "year": 2026,
           "note": "Nagaland, in Konyak; won the Toronto Platform award, not India's official pick. An old tribal chief resisting a missionary's encroachment, shot on grainy 16mm. Lead Ang Long Konyak is a standup comic in real life."
         },
         {
-          "title": "Gandhal",
+          "title": "Gondhal",
           "year": 2026,
           "note": "India's official submission; a good movie, but Letts rates Ang the superior film."
         },
@@ -243,12 +243,12 @@
           "note": "Pakistan. A 75-minute survival doc about boys trapped in a snapped cable car, told with drone footage."
         },
         {
-          "title": "Sons of the Neon Knight",
+          "title": "Sons of the Neon Night",
           "year": 2026,
           "note": "Hong Kong. High-concept gun-fu that looks like an anime; makes no sense but a kick."
         },
         {
-          "title": "Rokia",
+          "title": "Roqia",
           "year": 2026,
           "note": "Algeria. Demonic-possession horror tying possession to the oppressors' evils; borrows liberally from Poltergeist."
         }
@@ -362,7 +362,7 @@
         "Bring It On",
         "Marie Antoinette",
         "Harold and Maude",
-        "The Adventures of Cliff Booth",
+        "The Further Mis-Adventures of Cliff Booth",
         "A Few Good Men"
       ]
     }
@@ -399,7 +399,13 @@
     "The Longest Yard": 4985,
     "Cold War": 440298,
     "Leviathan": 265180,
-    "The Touch": 105254
+    "The Touch": 105254,
+    "Ben'Imana": 1405200,
+    "Angh": 1460933,
+    "Gondhal": 1576389,
+    "Sons of the Neon Night": 478798,
+    "Roqia": 1516534,
+    "The Further Mis-Adventures of Cliff Booth": 1457866
   },
   "tmdb": {
     "You Can See Everything": {
@@ -510,7 +516,12 @@
       "title": "Possible Love",
       "year": 2026
     },
-    "Beni Mana": null,
+    "Ben'Imana": {
+      "id": 1405200,
+      "poster": "/y1Z3TGmdsK0v2sqHmUzJiXEqBn0.jpg",
+      "title": "Ben'Imana",
+      "year": 2026
+    },
     "Mabanda": {
       "id": 1768940,
       "poster": "/suAppBOB5FwroelU95DFSAM9cOl.jpg",
@@ -559,8 +570,18 @@
       "title": "No Paradise If You Are Killed by a Woman",
       "year": 2026
     },
-    "Ang": null,
-    "Gandhal": null,
+    "Angh": {
+      "id": 1460933,
+      "poster": "/jkmdnLSOV5Bdc9VtCezvZp4Uexz.jpg",
+      "title": "Angh",
+      "year": 2026
+    },
+    "Gondhal": {
+      "id": 1576389,
+      "poster": "/hUIXIenoIPPhEUFcfR5PBSLX9oZ.jpg",
+      "title": "Gondhal",
+      "year": 2025
+    },
     "The Meltdown": {
       "id": 1210268,
       "poster": "/aTHNCoegE3YL2sweHTBsyAx5MeM.jpg",
@@ -585,8 +606,18 @@
       "title": "Hanging by a Wire",
       "year": 2026
     },
-    "Sons of the Neon Knight": null,
-    "Rokia": null,
+    "Sons of the Neon Night": {
+      "id": 478798,
+      "poster": "/fNaUvdCzyNeMZFQOnfCWvMoxEeG.jpg",
+      "title": "Sons of the Neon Night",
+      "year": 2025
+    },
+    "Roqia": {
+      "id": 1516534,
+      "poster": "/gNsss9lWMEvPShHN96xgTTxoGrq.jpg",
+      "title": "Roqia",
+      "year": 2025
+    },
     "Toy Story": {
       "id": 862,
       "poster": "/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
@@ -1025,7 +1056,12 @@
       "title": "Harold and Maude",
       "year": 1971
     },
-    "The Adventures of Cliff Booth": null,
+    "The Further Mis-Adventures of Cliff Booth": {
+      "id": 1457866,
+      "poster": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026
+    },
     "A Few Good Men": {
       "id": 881,
       "poster": "/rLOk4z9zL1tTukIYV56P94aZXKk.jpg",

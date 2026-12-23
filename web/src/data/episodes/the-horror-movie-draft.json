@@ -342,7 +342,8 @@
   },
   "tmdbOverrides": {
     "Suspiria": 11906,
-    "Dracula": 138
+    "Dracula": 138,
+    "Alien³": 8077
   },
   "tmdb": {
     "Arachnophobia": {
@@ -682,10 +683,10 @@
       "year": 1986
     },
     "Alien³": {
-      "id": 348,
-      "poster": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
-      "title": "Alien",
-      "year": 1979
+      "id": 8077,
+      "poster": "/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+      "title": "Alien³",
+      "year": 1992
     },
     "Alien: Covenant": {
       "id": 126889,
@@ -945,5 +946,6 @@
       "title": "Dark Water",
       "year": 2002
     }
-  }
+  },
+  "spotifyEpisodeId": "0gXzQSyz0YmOrrD0isMFfR"
 }

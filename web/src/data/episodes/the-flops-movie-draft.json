@@ -344,7 +344,7 @@
         "Event Horizon",
         "48 Hrs.",
         "Passenger 57",
-        "Gone in 60 Seconds",
+        "Gone in Sixty Seconds",
         "Cocktail",
         "Grown Ups 2",
         "Rumor Has It",
@@ -474,8 +474,10 @@
     "Flawless": 31582,
     "Fearless": 10443,
     "Faces of Death": 12237,
-    "Gone in 60 Seconds": 6280,
-    "The Bonfire of the Vanities": 5788
+    "The Bonfire of the Vanities": 5788,
+    "Gone in Sixty Seconds": 9679,
+    "Dice Rules": 37891,
+    "Blood In, Blood Out": 9702
   },
   "tmdb": {
     "Freddy Got Fingered": {
@@ -1060,7 +1062,12 @@
       "title": "I Spit on Your Grave",
       "year": 2010
     },
-    "Dice Rules": null,
+    "Dice Rules": {
+      "id": 37891,
+      "poster": "/yXmkQVETaCr8BHITkLeJe6x1GdA.jpg",
+      "title": "Andrew Dice Clay: Dice Rules",
+      "year": 1991
+    },
     "10 to Midnight": {
       "id": 18587,
       "poster": "/ykeDbePv1xtyyWsE6PhmunvDTKw.jpg",
@@ -1133,11 +1140,11 @@
       "title": "Passenger 57",
       "year": 1992
     },
-    "Gone in 60 Seconds": {
-      "id": 6280,
-      "poster": "/swxxtzYc60qqnFhfWMFdmx9QXvY.jpg",
-      "title": "Junior",
-      "year": 1994
+    "Gone in Sixty Seconds": {
+      "id": 9679,
+      "poster": "/fToQDmkBtiXYGh9xfgAh3gpo6GZ.jpg",
+      "title": "Gone in Sixty Seconds",
+      "year": 2000
     },
     "Cocktail": {
       "id": 7520,
@@ -1205,7 +1212,12 @@
       "title": "Eddie and the Cruisers",
       "year": 1983
     },
-    "Blood In, Blood Out": null,
+    "Blood In, Blood Out": {
+      "id": 9702,
+      "poster": "/8t9ojZ7fyn5iTqKCVjGvJ6nMacN.jpg",
+      "title": "Bound by Honor",
+      "year": 1993
+    },
     "28 Years Later: The Bone Temple": {
       "id": 1272837,
       "poster": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",

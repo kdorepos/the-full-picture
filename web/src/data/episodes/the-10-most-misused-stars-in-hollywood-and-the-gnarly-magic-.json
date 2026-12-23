@@ -269,7 +269,7 @@
         "Zack Snyder's Justice League",
         "Hillbilly Elegy",
         "Vice",
-        "Clara and the Sun"
+        "Klara and the Sun"
       ]
     },
     {
@@ -334,14 +334,17 @@
       "films": [
         "People We Meet on Vacation",
         "Train Dreams",
-        "The Moment"
+        "The Moment",
+        "Dune: Part Three"
       ]
     }
   ],
   "tmdbOverrides": {
     "The Contractor": 628900,
     "Scoop": 512,
-    "Scary Movie": 4247
+    "Scary Movie": 4247,
+    "Klara and the Sun": 858035,
+    "Dune: Part Three": 1170608
   },
   "excluded": {
     "TV": [
@@ -1048,7 +1051,12 @@
       "title": "Vice",
       "year": 2018
     },
-    "Clara and the Sun": null,
+    "Klara and the Sun": {
+      "id": 858035,
+      "poster": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "title": "Klara and the Sun",
+      "year": 2026
+    },
     "Girls Trip": {
       "id": 417870,
       "poster": "/fM1h8CwtdileV3zlemXx7UWJjOP.jpg",
@@ -1287,6 +1295,12 @@
       "id": 1422562,
       "poster": "/dYgCgTqqMnWdsnP2XirdcFB28ch.jpg",
       "title": "The Moment",
+      "year": 2026
+    },
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
       "year": 2026
     }
   },

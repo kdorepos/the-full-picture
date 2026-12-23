@@ -35,8 +35,8 @@
           "note": "The 'Dog' movie; older-skewing, headed past $100M worldwide."
         },
         {
-          "title": "Prime Time",
-          "year": 2025,
+          "title": "Primetime",
+          "year": 2026,
           "note": "A24, Robert Pattinson; found its young audience."
         },
         {
@@ -50,7 +50,7 @@
           "note": "Trailer ran before Other Mommy. Blumhouse slasher, Jane Levy and Jessica Rothe; Jan 15, 2027."
         },
         {
-          "title": "Exorcist: Martyrs",
+          "title": "The Exorcist: Martyrs",
           "note": "Mike Flanagan's 5th Exorcist, pretending Believer didn't happen. Scarlett Johansson as Det. Kinderman, John Leguizamo; read as a direct sequel to Exorcist III."
         },
         {
@@ -123,7 +123,7 @@
           "note": "Colleen Hoover adaptation; Josh Hartnett, Dakota Johnson, Anne Hathaway. Amanda: 'a Hitchcock movie' that works until the Hoover of it doesn't. Sean: trash."
         },
         {
-          "title": "Love Hypothesis",
+          "title": "The Love Hypothesis",
           "year": 2025,
           "note": "The streaming romance both concede landed with its audience."
         }
@@ -164,7 +164,7 @@
           "note": "Another recent example of that swarming, frenetic cutting style."
         },
         {
-          "title": "The 14th",
+          "title": "14TH",
           "note": "Ava DuVernay's NYFF premiere, under fire for AI-animated archival photos."
         },
         {
@@ -324,7 +324,7 @@
         "Doctor Sleep",
         "Hustlers",
         "The Odyssey",
-        "Prince of Egypt",
+        "The Prince of Egypt",
         "Spider-Man",
         "Notting Hill",
         "Morning Glory",
@@ -378,7 +378,14 @@
     "The Good Mother": 104301,
     "Deep Water": 619979,
     "Death on the Nile": 4192,
-    "Halloween": 424139
+    "Halloween": 424139,
+    "Primetime": 1375441,
+    "The Exorcist: Martyrs": 1297467,
+    "The Love Hypothesis": 1032863,
+    "14TH": 1732479,
+    "This Is Me... Now: A Love Story": 1217343,
+    "The Prince of Egypt": 9837,
+    "Mission: Impossible 2": 955
   },
   "tmdb": {
     "Miami Vice 85": {
@@ -405,11 +412,11 @@
       "title": "Heart of the Beast",
       "year": 2026
     },
-    "Prime Time": {
-      "id": 761380,
-      "poster": "/pUenA1PMOQLuq5CGlxBNSwOgI1N.jpg",
-      "title": "Prime time",
-      "year": null
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "title": "Primetime",
+      "year": 2026
     },
     "Resident Evil": {
       "id": 1423191,
@@ -423,7 +430,12 @@
       "title": "River",
       "year": 2027
     },
-    "Exorcist: Martyrs": null,
+    "The Exorcist: Martyrs": {
+      "id": 1297467,
+      "poster": "/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+      "title": "The Exorcist: Martyrs",
+      "year": 2027
+    },
     "Paper Tiger": {
       "id": 1381273,
       "poster": "/zVYm9mNSyr9EYhUUI72DOGgYRZH.jpg",
@@ -487,7 +499,12 @@
       "title": "Verity",
       "year": 2026
     },
-    "Love Hypothesis": null,
+    "The Love Hypothesis": {
+      "id": 1032863,
+      "poster": "/vfZxVHextAGC70zrNhS8lsROqP1.jpg",
+      "title": "The Love Hypothesis",
+      "year": 2026
+    },
     "Animals": {
       "id": 1236045,
       "poster": "/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
@@ -524,7 +541,12 @@
       "title": "Forgotten Island",
       "year": 2026
     },
-    "The 14th": null,
+    "14TH": {
+      "id": 1732479,
+      "poster": "/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+      "title": "14TH",
+      "year": 2026
+    },
     "The Brutalist": {
       "id": 549509,
       "poster": "/vP7Yd6couiAaw9jgMd5cjMRj3hQ.jpg",
@@ -921,7 +943,12 @@
       "title": "The Flash",
       "year": 2023
     },
-    "This Is Me... Now: A Love Story": null,
+    "This Is Me... Now: A Love Story": {
+      "id": 1217343,
+      "poster": "/nEMSjYpT0B7uxNwu1kEU8fTycs4.jpg",
+      "title": "This Is Me…Now",
+      "year": 2024
+    },
     "The Accountant 2": {
       "id": 870028,
       "poster": "/lUvfTcOZiK0sdcX0WNLPbMyKjGm.jpg",
@@ -1030,7 +1057,12 @@
       "title": "The Odyssey",
       "year": 2026
     },
-    "Prince of Egypt": null,
+    "The Prince of Egypt": {
+      "id": 9837,
+      "poster": "/2xUjYwL6Ol7TLJPPKs7sYW5PWLX.jpg",
+      "title": "The Prince of Egypt",
+      "year": 1998
+    },
     "Spider-Man": {
       "id": 557,
       "poster": "/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
@@ -1079,7 +1111,12 @@
       "title": "Scent of a Woman",
       "year": 1992
     },
-    "Mission: Impossible 2": null,
+    "Mission: Impossible 2": {
+      "id": 955,
+      "poster": "/hfnrual76gPeNFduhD4xzHWpfTw.jpg",
+      "title": "Mission: Impossible II",
+      "year": 2000
+    },
     "Can't Hardly Wait": {
       "id": 15037,
       "poster": "/r3a5gGWfS0SDS9nriNrJzSSrErf.jpg",

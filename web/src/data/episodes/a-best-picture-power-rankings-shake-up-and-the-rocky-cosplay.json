@@ -50,8 +50,8 @@
         },
         {
           "title": "Pride and Prejudice",
-          "year": 2025,
-          "note": "Jack Loudon as Mr. Darcy, the Bond-disqualifying role."
+          "year": 2026,
+          "note": "Jack Lowden as Mr. Darcy, the Bond-disqualifying role."
         },
         {
           "title": "Sense and Sensibility",
@@ -199,12 +199,12 @@
           "note": "Netflix Spanish epic; survived the social-media backlash, Netflix machine behind it."
         },
         {
-          "title": "Wild Horse 9",
+          "title": "Wild Horse Nine",
           "year": 2026,
-          "note": "McDonough; 'delightful,' goes wide this weekend despite the Twitter turn."
+          "note": "McDonagh; 'delightful,' goes wide this weekend despite the Twitter turn."
         },
         {
-          "title": "Dune Part 3",
+          "title": "Dune: Part Three",
           "year": 2026,
           "note": "Unseen; the second trailer rattled them."
         },
@@ -313,7 +313,7 @@
         "Wildwood",
         "Josephine",
         "The Further Misadventures of Cliff Booth",
-        "Werewolf",
+        "Werwulf",
         "Paper Tiger",
         "Behemoth",
         "Ink"
@@ -338,7 +338,7 @@
         "Creed",
         "Creed II",
         "Creed III",
-        "Fist"
+        "F.I.S.T."
       ]
     },
     {
@@ -354,7 +354,7 @@
         "Man of Tomorrow",
         "Toy Story 5",
         "Harold and Maude",
-        "Ella McKay",
+        "Ella McCay",
         "Crip Camp",
         "Green Book",
         "Dumb and Dumber",
@@ -383,9 +383,14 @@
     ]
   },
   "tmdbOverrides": {
-    "Werewolf": null,
-    "Fist": null,
-    "The Code": null
+    "The Code": null,
+    "Pride and Prejudice": null,
+    "Wild Horse Nine": 891621,
+    "Dune: Part Three": 1170608,
+    "Werwulf": 1421903,
+    "F.I.S.T.": 28932,
+    "Ella McCay": 1206008,
+    "Crip Camp": 653725
   },
   "tmdb": {
     "Tenet": {
@@ -430,12 +435,7 @@
       "title": "Challengers",
       "year": 2024
     },
-    "Pride and Prejudice": {
-      "id": 1574341,
-      "poster": "/3WyGPhxrn96yKht1DQLzm64Si2i.jpg",
-      "title": "Pride and Prejudice",
-      "year": 2025
-    },
+    "Pride and Prejudice": null,
     "Sense and Sensibility": {
       "id": 4584,
       "poster": "/cBK2yL3HqhFvIVd7lLtazWlRZPR.jpg",
@@ -586,8 +586,18 @@
       "title": "La Bola Negra",
       "year": 2026
     },
-    "Wild Horse 9": null,
-    "Dune Part 3": null,
+    "Wild Horse Nine": {
+      "id": 891621,
+      "poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "title": "Wild Horse Nine",
+      "year": 2026
+    },
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
+    },
     "Project Hail Mary": {
       "id": 687163,
       "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
@@ -739,7 +749,12 @@
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "year": 2026
     },
-    "Werewolf": null,
+    "Werwulf": {
+      "id": 1421903,
+      "poster": "/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "title": "Werwulf",
+      "year": 2026
+    },
     "Paper Tiger": {
       "id": 1381273,
       "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
@@ -824,7 +839,12 @@
       "title": "Creed III",
       "year": 2023
     },
-    "Fist": null,
+    "F.I.S.T.": {
+      "id": 28932,
+      "poster": "/yiqQHB0vZg9O6z7VvAefV3fSPqX.jpg",
+      "title": "F.I.S.T.",
+      "year": 1978
+    },
     "Forrest Gump": {
       "id": 13,
       "poster": "/saHP97rTPS5eLmrLQEcANmKrsFl.jpg",
@@ -885,8 +905,18 @@
       "title": "Harold and Maude",
       "year": 1971
     },
-    "Ella McKay": null,
-    "Crip Camp": null,
+    "Ella McCay": {
+      "id": 1206008,
+      "poster": "/iQCtK477yqp6xnHHrQG2P0lXoow.jpg",
+      "title": "Ella McCay",
+      "year": 2025
+    },
+    "Crip Camp": {
+      "id": 653725,
+      "poster": "/iALSypN3MhC6kBVwc9VpuJUlm1j.jpg",
+      "title": "Crip Camp: A Disability Revolution",
+      "year": 2020
+    },
     "Green Book": {
       "id": 490132,
       "poster": "/7BsvSuDQuoqhWmU2fL7W2GOcZHU.jpg",

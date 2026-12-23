@@ -243,7 +243,8 @@
     "Father of the Bride": 746419,
     "Frankenstein": 3035,
     "Dracula": 138,
-    "Dr. Strangelove": 935
+    "Dr. Strangelove": 935,
+    "The Fantastic Four: First Steps": 617126
   },
   "tmdb": {
     "The Thomas Crown Affair": {
@@ -504,7 +505,12 @@
       "title": "Oppenheimer",
       "year": 2023
     },
-    "The Fantastic Four: First Steps": null,
+    "The Fantastic Four: First Steps": {
+      "id": 617126,
+      "poster": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+      "title": "The Fantastic 4: First Steps",
+      "year": 2025
+    },
     "Materialists": {
       "id": 1136867,
       "poster": "/eDo0pNruy0Qgj6BdTyHIR4cxHY8.jpg",

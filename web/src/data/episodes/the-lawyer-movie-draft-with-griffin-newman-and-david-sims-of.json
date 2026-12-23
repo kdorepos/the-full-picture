@@ -277,7 +277,7 @@
       "group": "Earlier adaptations, discussed but not drafted",
       "films": [
         "The Caine Mutiny",
-        "The Caine Mutiny Court Martial"
+        "The Caine Mutiny Court-Martial (1988)"
       ]
     },
     {
@@ -701,11 +701,11 @@
       "title": "The Caine Mutiny",
       "year": 1954
     },
-    "The Caine Mutiny Court Martial": {
-      "id": 1018332,
-      "poster": "/jii0CWMcjFmCfrTXsRyMuwjlNY3.jpg",
+    "The Caine Mutiny Court-Martial (1988)": {
+      "id": 132961,
+      "poster": "/A3YSJrhAAU7DW5AAgpADZIXRIhP.jpg",
       "title": "The Caine Mutiny Court-Martial",
-      "year": 2023
+      "year": 1988
     },
     "Ratatouille": {
       "id": 2062,
@@ -874,6 +874,8 @@
     "Abraham Lincoln: Vampire Hunter": 72331,
     "Compulsion": 35921,
     "Consenting Adults": 37753,
-    "The Last Duel": 617653
-  }
+    "The Last Duel": 617653,
+    "The Caine Mutiny Court-Martial (1988)": 132961
+  },
+  "spotifyEpisodeId": "6xI4lzKpiSRJkVN5jIf32s"
 }

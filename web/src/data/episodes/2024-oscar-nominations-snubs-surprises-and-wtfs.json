@@ -3,7 +3,10 @@
   "title": "2024 Oscar Nominations: Snubs, Surprises, and WTFs",
   "show": "The Big Picture",
   "network": "The Ringer",
-  "hosts": ["Sean Fennessey", "Amanda Dobbins"],
+  "hosts": [
+    "Sean Fennessey",
+    "Amanda Dobbins"
+  ],
   "published": "2024-01-23",
   "runtimeMin": 69,
   "format": "Sean Fennessey and Amanda Dobbins react to the 2024 Oscar nominations the morning they dropped: Oppenheimer's 13, the Gerwig and Robbie snubs, and the year's what-the-fucks.",
@@ -13,16 +16,56 @@
       "heading": "The Best Picture and Director races",
       "note": "the ten, plus the snubs",
       "films": [
-        { "title": "Oppenheimer", "year": 2023, "note": "Led the field with 13 nominations, one shy of the all-time record held by All About Eve, La La Land, and Titanic. Fennessey calls it Oppenheimer's Oscar to lose." },
-        { "title": "Poor Things", "year": 2023, "note": "Eleven nominations, which the hosts read as the real threat to Oppenheimer in the craft categories. Lanthimos held his Director slot; Mark Ruffalo got in, Willem Dafoe did not." },
-        { "title": "Killers of the Flower Moon", "year": 2023, "note": "Scorsese's 10th directing nomination, most among living filmmakers. DiCaprio was snubbed and the film missed Adapted Screenplay — Fennessey fears another Irishman situation." },
-        { "title": "Barbie", "year": 2023, "note": "Eight nominations, but Greta Gerwig missed Best Director and Margot Robbie missed Best Actress. The hosts' central grievance: enough love to keep Robbie and Gerwig on stage, none of the real awards." },
-        { "title": "The Zone of Interest", "year": 2023, "note": "Five nominations including Director for Jonathan Glazer. Fennessey calls it the least commercial film in the field and a work of textural art more than a movie-movie." },
-        { "title": "Anatomy of a Fall", "year": 2023, "note": "Justine Triet took a Director slot over Gerwig; Sandra Hüller landed in Best Actress and the film cracked Film Editing, a sign voters take it seriously." },
-        { "title": "The Holdovers", "year": 2023, "note": "Five nominations, but Alexander Payne missed Director and Dominic Sessa missed Supporting Actor — no splashy surprise anywhere on the morning." },
-        { "title": "American Fiction", "year": 2023, "note": "Five nominations including Sterling K. Brown in Supporting Actor and an Adapted Screenplay nod." },
-        { "title": "Past Lives", "year": 2023, "note": "Best Picture plus Original Screenplay for Celine Song — the nomination Dobbins was most anxious about surviving." },
-        { "title": "Maestro", "year": 2023, "note": "Seven quiet nominations Fennessey found forgettable; the only Best Picture nominee from a streamer as the Netflix-era wave recedes." }
+        {
+          "title": "Oppenheimer",
+          "year": 2023,
+          "note": "Led the field with 13 nominations, one shy of the all-time record held by All About Eve, La La Land, and Titanic. Fennessey calls it Oppenheimer's Oscar to lose."
+        },
+        {
+          "title": "Poor Things",
+          "year": 2023,
+          "note": "Eleven nominations, which the hosts read as the real threat to Oppenheimer in the craft categories. Lanthimos held his Director slot; Mark Ruffalo got in, Willem Dafoe did not."
+        },
+        {
+          "title": "Killers of the Flower Moon",
+          "year": 2023,
+          "note": "Scorsese's 10th directing nomination, most among living filmmakers. DiCaprio was snubbed and the film missed Adapted Screenplay — Fennessey fears another Irishman situation."
+        },
+        {
+          "title": "Barbie",
+          "year": 2023,
+          "note": "Eight nominations, but Greta Gerwig missed Best Director and Margot Robbie missed Best Actress. The hosts' central grievance: enough love to keep Robbie and Gerwig on stage, none of the real awards."
+        },
+        {
+          "title": "The Zone of Interest",
+          "year": 2023,
+          "note": "Five nominations including Director for Jonathan Glazer. Fennessey calls it the least commercial film in the field and a work of textural art more than a movie-movie."
+        },
+        {
+          "title": "Anatomy of a Fall",
+          "year": 2023,
+          "note": "Justine Triet took a Director slot over Gerwig; Sandra Hüller landed in Best Actress and the film cracked Film Editing, a sign voters take it seriously."
+        },
+        {
+          "title": "The Holdovers",
+          "year": 2023,
+          "note": "Five nominations, but Alexander Payne missed Director and Dominic Sessa missed Supporting Actor — no splashy surprise anywhere on the morning."
+        },
+        {
+          "title": "American Fiction",
+          "year": 2023,
+          "note": "Five nominations including Sterling K. Brown in Supporting Actor and an Adapted Screenplay nod."
+        },
+        {
+          "title": "Past Lives",
+          "year": 2023,
+          "note": "Best Picture plus Original Screenplay for Celine Song — the nomination Dobbins was most anxious about surviving."
+        },
+        {
+          "title": "Maestro",
+          "year": 2023,
+          "note": "Seven quiet nominations Fennessey found forgettable; the only Best Picture nominee from a streamer as the Netflix-era wave recedes."
+        }
       ]
     },
     {
@@ -30,51 +73,156 @@
       "heading": "The acting races",
       "note": "the fillers and the fringe",
       "films": [
-        { "title": "Nyad", "year": 2023, "note": "Annette Bening and Jodie Foster both nominated; Fennessey files Bening's under campaign-driven and wildly forgettable." },
-        { "title": "Rustin", "year": 2023, "note": "Colman Domingo's Best Actor nod, which the hosts read as the slot DiCaprio lost. Traditional biopic work behind a strong Netflix campaign." },
-        { "title": "The Color Purple", "year": 2023, "note": "Danielle Brooks in a funky Supporting Actress field." },
-        { "title": "May December", "year": 2023, "note": "Only an Original Screenplay nomination — nothing for Charles Melton, Julianne Moore, or Todd Haynes." }
+        {
+          "title": "Nyad",
+          "year": 2023,
+          "note": "Annette Bening and Jodie Foster both nominated; Fennessey files Bening's under campaign-driven and wildly forgettable."
+        },
+        {
+          "title": "Rustin",
+          "year": 2023,
+          "note": "Colman Domingo's Best Actor nod, which the hosts read as the slot DiCaprio lost. Traditional biopic work behind a strong Netflix campaign."
+        },
+        {
+          "title": "The Color Purple",
+          "year": 2023,
+          "note": "Danielle Brooks in a funky Supporting Actress field."
+        },
+        {
+          "title": "May December",
+          "year": 2023,
+          "note": "Only an Original Screenplay nomination — nothing for Charles Melton, Julianne Moore, or Todd Haynes."
+        }
       ]
     },
     {
       "kind": "discussion",
       "heading": "Best Animated Feature",
       "films": [
-        { "title": "The Boy and the Heron", "year": 2023, "note": "Miyazaki, and the presumptive winner." },
-        { "title": "Spider-Man: Across the Spider-Verse", "year": 2023, "note": "In the field, though its score was snubbed — which Fennessey found galling." },
-        { "title": "Elemental", "year": 2023, "note": "Pixar avoided the shutout the Annie snubs hinted at." },
-        { "title": "Robot Dreams", "year": 2023, "note": "Pablo Berger's Spanish film, the category's surprise entrant." },
-        { "title": "Nimona", "year": 2023 },
-        { "title": "Wish", "year": 2023, "note": "Disney's centennial film, shut out despite the hosts' garage full of Wish gear." }
+        {
+          "title": "The Boy and the Heron",
+          "year": 2023,
+          "note": "Miyazaki, and the presumptive winner."
+        },
+        {
+          "title": "Spider-Man: Across the Spider-Verse",
+          "year": 2023,
+          "note": "In the field, though its score was snubbed — which Fennessey found galling."
+        },
+        {
+          "title": "Elemental",
+          "year": 2023,
+          "note": "Pixar avoided the shutout the Annie snubs hinted at."
+        },
+        {
+          "title": "Robot Dreams",
+          "year": 2023,
+          "note": "Pablo Berger's Spanish film, the category's surprise entrant."
+        },
+        {
+          "title": "Nimona",
+          "year": 2023
+        },
+        {
+          "title": "Wish",
+          "year": 2023,
+          "note": "Disney's centennial film, shut out despite the hosts' garage full of Wish gear."
+        }
       ]
     },
     {
       "kind": "discussion",
       "heading": "Effects, craft, and international",
       "films": [
-        { "title": "Godzilla Minus One", "year": 2023, "note": "Visual Effects nominee and a possible winner; the room reportedly screamed when it was announced." },
-        { "title": "The Creator", "year": 2023, "note": "Two nominations; Fennessey rates its effects work legit." },
-        { "title": "Napoleon", "year": 2023, "note": "Three nominations for Ridley Scott." },
-        { "title": "Mission: Impossible - Dead Reckoning Part One", "year": 2023, "note": "Two nominations, and the launchpad for a long bit about how many emails it took to drop 'Part One' from the title." },
-        { "title": "El Conde", "year": 2023, "note": "Ed Lachman's Cinematography nod, the happiest surprise of the morning for Fennessey." },
-        { "title": "Indiana Jones and the Dial of Destiny", "year": 2023, "note": "John Williams' 54th nomination, for Best Score — which Fennessey found an odd inclusion." },
-        { "title": "Society of the Snow", "year": 2023, "note": "Netflix's international entry; the hosts wondered whether a fall release would have made it a bigger player." },
-        { "title": "The Taste of Things", "year": 2023, "note": "France's submission, left out of International Feature — a travesty in Fennessey's view." },
-        { "title": "Fallen Leaves", "year": 2023, "note": "Also snubbed in International Feature." }
+        {
+          "title": "Godzilla Minus One",
+          "year": 2023,
+          "note": "Visual Effects nominee and a possible winner; the room reportedly screamed when it was announced."
+        },
+        {
+          "title": "The Creator",
+          "year": 2023,
+          "note": "Two nominations; Fennessey rates its effects work legit."
+        },
+        {
+          "title": "Napoleon",
+          "year": 2023,
+          "note": "Three nominations for Ridley Scott."
+        },
+        {
+          "title": "Mission: Impossible - Dead Reckoning Part One",
+          "year": 2023,
+          "note": "Two nominations, and the launchpad for a long bit about how many emails it took to drop 'Part One' from the title."
+        },
+        {
+          "title": "El Conde",
+          "year": 2023,
+          "note": "Ed Lachman's Cinematography nod, the happiest surprise of the morning for Fennessey."
+        },
+        {
+          "title": "Indiana Jones and the Dial of Destiny",
+          "year": 2023,
+          "note": "John Williams' 54th nomination, for Best Score — which Fennessey found an odd inclusion."
+        },
+        {
+          "title": "Society of the Snow",
+          "year": 2023,
+          "note": "Netflix's international entry; the hosts wondered whether a fall release would have made it a bigger player."
+        },
+        {
+          "title": "The Taste of Things",
+          "year": 2023,
+          "note": "France's submission, left out of International Feature — a travesty in Fennessey's view."
+        },
+        {
+          "title": "Fallen Leaves",
+          "year": 2023,
+          "note": "Also snubbed in International Feature."
+        }
       ]
     },
     {
       "kind": "discussion",
       "heading": "Song, documentary, and shorts",
       "films": [
-        { "title": "Flamin' Hot", "year": 2023, "note": "'The Fire Inside' nominated for Original Song — the Cheetos movie, barely based on reality." },
-        { "title": "American Symphony", "year": 2023, "note": "'It Never Went Away' got a song nod even though the film missed Documentary Feature." },
-        { "title": "20 Days in Mariupol", "year": 2023, "note": "The Documentary Feature front-runner, chronicling the devastation in Ukraine." },
-        { "title": "The Eternal Memory", "year": 2023, "note": "Fennessey's likely runner-up in Documentary — a marriage, Alzheimer's, and a journalist." },
-        { "title": "Bobi Wine: The People's President", "year": 2023 },
-        { "title": "Four Daughters", "year": 2023 },
-        { "title": "To Kill a Tiger", "year": 2023, "note": "A very small release, so its Documentary nomination surprised both hosts." },
-        { "title": "The Wonderful Story of Henry Sugar", "year": 2023, "note": "Wes Anderson's short, all but certain to win — while Asteroid City got nothing." }
+        {
+          "title": "Flamin' Hot",
+          "year": 2023,
+          "note": "'The Fire Inside' nominated for Original Song — the Cheetos movie, barely based on reality."
+        },
+        {
+          "title": "American Symphony",
+          "year": 2023,
+          "note": "'It Never Went Away' got a song nod even though the film missed Documentary Feature."
+        },
+        {
+          "title": "20 Days in Mariupol",
+          "year": 2023,
+          "note": "The Documentary Feature front-runner, chronicling the devastation in Ukraine."
+        },
+        {
+          "title": "The Eternal Memory",
+          "year": 2023,
+          "note": "Fennessey's likely runner-up in Documentary — a marriage, Alzheimer's, and a journalist."
+        },
+        {
+          "title": "Bobi Wine: The People's President",
+          "year": 2023
+        },
+        {
+          "title": "Four Daughters",
+          "year": 2023
+        },
+        {
+          "title": "To Kill a Tiger",
+          "year": 2023,
+          "note": "A very small release, so its Documentary nomination surprised both hosts."
+        },
+        {
+          "title": "The Wonderful Story of Henry Sugar",
+          "year": 2023,
+          "note": "Wes Anderson's short, all but certain to win — while Asteroid City got nothing."
+        }
       ]
     }
   ],
@@ -82,18 +230,433 @@
     {
       "group": "In passing",
       "films": [
-        "All About Eve", "La La Land", "Titanic", "Black Panther", "Little Women",
-        "Lady Bird", "The Irishman", "Captain Phillips", "Once Upon a Time in Hollywood",
-        "An Education", "A Star Is Born", "Spotlight", "The Post", "First Man",
-        "A Man Called Otto", "All Quiet on the Western Front", "Avengers: Endgame",
-        "Blade Runner", "Fast X", "Teenage Mutant Ninja Turtles: Mutant Mayhem",
-        "The Boys in the Boat", "Asteroid City", "Saltburn", "All of Us Strangers"
+        "All About Eve",
+        "La La Land",
+        "Titanic",
+        "Black Panther",
+        "Little Women",
+        "Lady Bird",
+        "The Irishman",
+        "Captain Phillips",
+        "Once Upon a Time in Hollywood",
+        "An Education",
+        "A Star Is Born",
+        "Spotlight",
+        "The Post",
+        "First Man",
+        "A Man Called Otto",
+        "All Quiet on the Western Front",
+        "Avengers: Endgame",
+        "Blade Runner",
+        "Fast X",
+        "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+        "The Boys in the Boat",
+        "Asteroid City",
+        "Saltburn",
+        "All of Us Strangers"
       ]
     }
   ],
   "excluded": {
-    "TV": ["Blue Eye Samurai", "Scavengers Reign", "Mr. Spade", "Saturday Night Live"],
-    "Podcasts": ["House of R", "The Rewatchables"],
-    "Ads": ["Amazon Prime", "Tremfya", "State Farm", "Wells Fargo Autograph Journey"]
-  }
+    "TV": [
+      "Blue Eye Samurai",
+      "Scavengers Reign",
+      "Mr. Spade",
+      "Saturday Night Live"
+    ],
+    "Podcasts": [
+      "House of R",
+      "The Rewatchables"
+    ],
+    "Ads": [
+      "Amazon Prime",
+      "Tremfya",
+      "State Farm",
+      "Wells Fargo Autograph Journey"
+    ]
+  },
+  "tmdb": {
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
+    },
+    "Poor Things": {
+      "id": 792307,
+      "poster": "/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+      "title": "Poor Things",
+      "year": 2023
+    },
+    "Killers of the Flower Moon": {
+      "id": 466420,
+      "poster": "/dB6Krk806zeqd0YNp2ngQ9zXteH.jpg",
+      "title": "Killers of the Flower Moon",
+      "year": 2023
+    },
+    "Barbie": {
+      "id": 346698,
+      "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "title": "Barbie",
+      "year": 2023
+    },
+    "The Zone of Interest": {
+      "id": 467244,
+      "poster": "/hUu9zyZmDd8VZegKi1iK1Vk0RYS.jpg",
+      "title": "The Zone of Interest",
+      "year": 2023
+    },
+    "Anatomy of a Fall": {
+      "id": 915935,
+      "poster": "/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg",
+      "title": "Anatomy of a Fall",
+      "year": 2023
+    },
+    "The Holdovers": {
+      "id": 840430,
+      "poster": "/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+      "title": "The Holdovers",
+      "year": 2023
+    },
+    "American Fiction": {
+      "id": 1056360,
+      "poster": "/57MFWGHarg9jid7yfDTka4RmcMU.jpg",
+      "title": "American Fiction",
+      "year": 2023
+    },
+    "Past Lives": {
+      "id": 666277,
+      "poster": "/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg",
+      "title": "Past Lives",
+      "year": 2023
+    },
+    "Maestro": {
+      "id": 523607,
+      "poster": "/kxj7rMco6RNYsVcNwuGAIlfWu64.jpg",
+      "title": "Maestro",
+      "year": 2023
+    },
+    "Nyad": {
+      "id": 895549,
+      "poster": "/ydSqUhKFvg5cZ5OwImmf3K1R6SS.jpg",
+      "title": "NYAD",
+      "year": 2023
+    },
+    "Rustin": {
+      "id": 898713,
+      "poster": "/lCawCmTJhKT7c2ZOzLBTXDIR8JS.jpg",
+      "title": "Rustin",
+      "year": 2023
+    },
+    "The Color Purple": {
+      "id": 558915,
+      "poster": "/h5bqIxM8GO4TewJ0u6Rzkg58ssJ.jpg",
+      "title": "The Color Purple",
+      "year": 2023
+    },
+    "May December": {
+      "id": 839369,
+      "poster": "/zhV7B610l7hjlri4ywikJ18ONuq.jpg",
+      "title": "May December",
+      "year": 2023
+    },
+    "The Boy and the Heron": {
+      "id": 508883,
+      "poster": "/4GKye5dR4uJyYbcyTveSue1gATD.jpg",
+      "title": "The Boy and the Heron",
+      "year": 2023
+    },
+    "Spider-Man: Across the Spider-Verse": {
+      "id": 569094,
+      "poster": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023
+    },
+    "Elemental": {
+      "id": 976573,
+      "poster": "/4Y1WNkd88JXmGfhtWR7dmDAo1T2.jpg",
+      "title": "Elemental",
+      "year": 2023
+    },
+    "Robot Dreams": {
+      "id": 838240,
+      "poster": "/ds402Qq09ybgBcXKiQNTZfzsP5o.jpg",
+      "title": "Robot Dreams",
+      "year": 2023
+    },
+    "Nimona": {
+      "id": 961323,
+      "poster": "/2NQljeavtfl22207D1kxLpa4LS3.jpg",
+      "title": "Nimona",
+      "year": 2023
+    },
+    "Wish": {
+      "id": 1022796,
+      "poster": "/nesuSdJakNkf0zs7OfoasB6Clxf.jpg",
+      "title": "Wish",
+      "year": 2023
+    },
+    "Godzilla Minus One": {
+      "id": 940721,
+      "poster": "/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
+      "title": "Godzilla Minus One",
+      "year": 2023
+    },
+    "The Creator": {
+      "id": 670292,
+      "poster": "/3dSivDtOuyxLDxPH4v2tcNG1fP7.jpg",
+      "title": "The Creator",
+      "year": 2023
+    },
+    "Napoleon": {
+      "id": 753342,
+      "poster": "/ytFOXyghxLzAM4KZyazDdEkM66q.jpg",
+      "title": "Napoleon",
+      "year": 2023
+    },
+    "Mission: Impossible - Dead Reckoning Part One": {
+      "id": 575264,
+      "poster": "/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
+      "title": "Mission: Impossible - Dead Reckoning Part One",
+      "year": 2023
+    },
+    "El Conde": {
+      "id": 991708,
+      "poster": "/5tcbdLbMzYEMBeJwf5PWcgUnmVa.jpg",
+      "title": "El Conde",
+      "year": 2023
+    },
+    "Indiana Jones and the Dial of Destiny": {
+      "id": 335977,
+      "poster": "/Af4bXE63pVsb2FtbW8uYIyPBadD.jpg",
+      "title": "Indiana Jones and the Dial of Destiny",
+      "year": 2023
+    },
+    "Society of the Snow": {
+      "id": 906126,
+      "poster": "/2e853FDVSIso600RqAMunPxiZjq.jpg",
+      "title": "Society of the Snow",
+      "year": 2023
+    },
+    "The Taste of Things": {
+      "id": 964960,
+      "poster": "/pYwK6rg0pmxDxzdtECABUsf49Eu.jpg",
+      "title": "The Taste of Things",
+      "year": 2023
+    },
+    "Fallen Leaves": {
+      "id": 986280,
+      "poster": "/9ayYOpeqHhxfHHUoyt3kXzznECO.jpg",
+      "title": "Fallen Leaves",
+      "year": 2023
+    },
+    "Flamin' Hot": {
+      "id": 626332,
+      "poster": "/a7KyFMPXj0iY4EoLq1PIGU1WJPw.jpg",
+      "title": "Flamin' Hot",
+      "year": 2023
+    },
+    "American Symphony": {
+      "id": 1171816,
+      "poster": "/skfO62LOEg805x9fMYeEDQRorXP.jpg",
+      "title": "American Symphony",
+      "year": 2023
+    },
+    "20 Days in Mariupol": {
+      "id": 1058616,
+      "poster": "/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
+      "title": "20 Days in Mariupol",
+      "year": 2023
+    },
+    "The Eternal Memory": {
+      "id": 1032760,
+      "poster": "/dKIcHpK6EtKocvE2PHVfmkYtrdK.jpg",
+      "title": "The Eternal Memory",
+      "year": 2023
+    },
+    "Bobi Wine: The People's President": {
+      "id": 1004683,
+      "poster": "/gehzAC8zE85Qiyn5HcXgiky7W1W.jpg",
+      "title": "Bobi Wine: The People's President",
+      "year": 2023
+    },
+    "Four Daughters": {
+      "id": 1069193,
+      "poster": "/iSpJ6fg1OOSO30IUkZskZDufVzN.jpg",
+      "title": "Four Daughters",
+      "year": 2023
+    },
+    "To Kill a Tiger": {
+      "id": 1015356,
+      "poster": "/qxzaYYRAH6gZoyJlnajCvYeL6Ms.jpg",
+      "title": "To Kill a Tiger",
+      "year": 2023
+    },
+    "The Wonderful Story of Henry Sugar": {
+      "id": 923939,
+      "poster": "/fDUywEHwHh6nsLnVXAdPN9m4ZUG.jpg",
+      "title": "The Wonderful Story of Henry Sugar",
+      "year": 2023
+    },
+    "All About Eve": {
+      "id": 705,
+      "poster": "/blBzZaatPWVuWpXEnPscMA4Xp6m.jpg",
+      "title": "All About Eve",
+      "year": 1950
+    },
+    "La La Land": {
+      "id": 313369,
+      "poster": "/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+      "title": "La La Land",
+      "year": 2016
+    },
+    "Titanic": {
+      "id": 597,
+      "poster": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+      "title": "Titanic",
+      "year": 1997
+    },
+    "Black Panther": {
+      "id": 284054,
+      "poster": "/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+      "title": "Black Panther",
+      "year": 2018
+    },
+    "Little Women": {
+      "id": 331482,
+      "poster": "/yn5ihODtZ7ofn8pDYfxCmxh8AXI.jpg",
+      "title": "Little Women",
+      "year": 2019
+    },
+    "Lady Bird": {
+      "id": 391713,
+      "poster": "/gl66K7zRdtNYGrxyS2YDUP5ASZd.jpg",
+      "title": "Lady Bird",
+      "year": 2017
+    },
+    "The Irishman": {
+      "id": 398978,
+      "poster": "/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg",
+      "title": "The Irishman",
+      "year": 2019
+    },
+    "Captain Phillips": {
+      "id": 109424,
+      "poster": "/8Td0kkocW6sD3uRpzwfMfkqMWhx.jpg",
+      "title": "Captain Phillips",
+      "year": 2013
+    },
+    "Once Upon a Time in Hollywood": {
+      "id": 466272,
+      "poster": "/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
+      "title": "Once Upon a Time in... Hollywood",
+      "year": 2019
+    },
+    "An Education": {
+      "id": 24684,
+      "poster": "/gLIvvUdlocGjm8XVLxhWHAKWrRq.jpg",
+      "title": "An Education",
+      "year": 2009
+    },
+    "A Star Is Born": {
+      "id": 332562,
+      "poster": "/wrFpXMNBRj2PBiN4Z5kix51XaIZ.jpg",
+      "title": "A Star Is Born",
+      "year": 2018
+    },
+    "Spotlight": {
+      "id": 314365,
+      "poster": "/8DPGG400FgaFWaqcv11n8mRd2NG.jpg",
+      "title": "Spotlight",
+      "year": 2015
+    },
+    "The Post": {
+      "id": 446354,
+      "poster": "/h4XG3g6uMMPIBPjAoQhC2QIMdkl.jpg",
+      "title": "The Post",
+      "year": 2017
+    },
+    "First Man": {
+      "id": 369972,
+      "poster": "/i91mfvFcPPlaegcbOyjGgiWfZzh.jpg",
+      "title": "First Man",
+      "year": 2018
+    },
+    "A Man Called Otto": {
+      "id": 937278,
+      "poster": "/130H1gap9lFfiTF9iDrqNIkFvC9.jpg",
+      "title": "A Man Called Otto",
+      "year": 2022
+    },
+    "All Quiet on the Western Front": {
+      "id": 49046,
+      "poster": "/2IRjbi9cADuDMKmHdLK7LaqQDKA.jpg",
+      "title": "All Quiet on the Western Front",
+      "year": 2022
+    },
+    "Avengers: Endgame": {
+      "id": 299534,
+      "poster": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "title": "Avengers: Endgame",
+      "year": 2019
+    },
+    "Blade Runner": {
+      "id": 78,
+      "poster": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+      "title": "Blade Runner",
+      "year": 1982
+    },
+    "Fast X": {
+      "id": 385687,
+      "poster": "/fiVW06jE7z9YnO4trhaMEdclSiC.jpg",
+      "title": "Fast X",
+      "year": 2023
+    },
+    "Teenage Mutant Ninja Turtles: Mutant Mayhem": {
+      "id": 614930,
+      "poster": "/gyh0eECE2IqrW8GWl3KoHBfc45j.jpg",
+      "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+      "year": 2023
+    },
+    "The Boys in the Boat": {
+      "id": 823452,
+      "poster": "/ncJMztHprw3gLRAnDjNnnT23CIt.jpg",
+      "title": "The Boys in the Boat",
+      "year": 2023
+    },
+    "Asteroid City": {
+      "id": 747188,
+      "poster": "/hfo7pvL9Fys7rocfL4VOzw9qDEQ.jpg",
+      "title": "Asteroid City",
+      "year": 2023
+    },
+    "Saltburn": {
+      "id": 930564,
+      "poster": "/zGTfMwG112BC66mpaveVxoWPOaB.jpg",
+      "title": "Saltburn",
+      "year": 2023
+    },
+    "All of Us Strangers": {
+      "id": 994108,
+      "poster": "/aviJMFZSnnCAsCVyJGaPNx4Ef3i.jpg",
+      "title": "All of Us Strangers",
+      "year": 2023
+    }
+  },
+  "tmdbOverrides": {
+    "Past Lives": 666277,
+    "Maestro": 523607,
+    "All About Eve": 705,
+    "La La Land": 313369,
+    "Titanic": 597,
+    "Black Panther": 284054,
+    "Little Women": 331482,
+    "The Irishman": 398978,
+    "An Education": 24684,
+    "A Star Is Born": 332562,
+    "Spotlight": 314365,
+    "The Post": 446354,
+    "All Quiet on the Western Front": 49046
+  },
+  "spotifyEpisodeId": "6cnWeXBY0A0HsFkeCrxsX7"
 }

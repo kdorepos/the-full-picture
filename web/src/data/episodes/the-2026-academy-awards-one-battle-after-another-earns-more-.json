@@ -429,6 +429,12 @@
         "The Dog Stars",
         "Dune Part Three"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Oppenheimer"
+      ]
     }
   ],
   "excluded": {
@@ -774,11 +780,18 @@
       "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "title": "Dune: Part Three",
       "year": 2026
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
     }
   },
   "tmdbOverrides": {
     "Anastasia": 38171,
-    "Murder on the Orient Express": 4176
+    "Murder on the Orient Express": 4176,
+    "Oppenheimer": 872585
   },
   "spotifyEpisodeId": "31TmyfbKJRzzkyqGU6VWW5"
 }

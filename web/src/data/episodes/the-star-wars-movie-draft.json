@@ -262,6 +262,13 @@
         "JFK",
         "Avengers: Doomsday"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Project Hail Mary",
+        "Oppenheimer"
+      ]
     }
   ],
   "excluded": {
@@ -398,6 +405,22 @@
       "poster": "/8HkIe2i4ScpCkcX9SzZ9IPasqWV.jpg",
       "title": "Avengers: Doomsday",
       "year": 2026
+    },
+    "Project Hail Mary": {
+      "id": 687163,
+      "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "title": "Project Hail Mary",
+      "year": 2026
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
     }
+  },
+  "tmdbOverrides": {
+    "Project Hail Mary": 687163,
+    "Oppenheimer": 872585
   }
 }

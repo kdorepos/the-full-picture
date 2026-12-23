@@ -3,7 +3,10 @@
   "title": "‘Hubie Halloween’ and 25 Horror Movies Classics",
   "show": "The Big Picture",
   "network": "The Ringer",
-  "hosts": ["Sean Fennessey", "Chris Ryan"],
+  "hosts": [
+    "Sean Fennessey",
+    "Chris Ryan"
+  ],
   "published": "2020-10-20",
   "runtimeMin": 84,
   "format": "Sean and Chris check the state of 2020 horror, review Adam Sandler's 'Hubie Halloween,' then trade a 20-deep countdown of under-seen scary movies, each pitched by its premise.",
@@ -13,12 +16,36 @@
       "heading": "Horror in the terrifying year of 2020",
       "note": "state of the genre",
       "films": [
-        { "title": "Host", "year": 2020, "note": "Their pick for horror movie of the year, 'if only by circumstance' — a séance-over-Zoom feature born entirely of lockdown." },
-        { "title": "Possessor", "year": 2020, "note": "Brandon Cronenberg's extreme body horror; Sean interviewed him the week before." },
-        { "title": "The Wolf of Snow Hollow", "year": 2020, "note": "Jim Cummings's small-town monster-movie riff, a follow-up in spirit to 'Thunder Road.'" },
-        { "title": "Bad Hair", "year": 2020, "note": "Justin Simien's '70s/'80s-influenced horror satire, hitting Hulu the week of taping." },
-        { "title": "Synchronic", "year": 2019, "note": "Benson and Moorhead's time-travel sci-fi with Anthony Mackie and Jamie Dornan; a sister film to 'The Endless.'" },
-        { "title": "The Dark and the Wicked", "year": 2020, "note": "Brian Bertino ('The Strangers') returns with what Sean calls one of the most depraved movies he's seen; out that November." }
+        {
+          "title": "Host",
+          "year": 2020,
+          "note": "Their pick for horror movie of the year, 'if only by circumstance' — a séance-over-Zoom feature born entirely of lockdown."
+        },
+        {
+          "title": "Possessor",
+          "year": 2020,
+          "note": "Brandon Cronenberg's extreme body horror; Sean interviewed him the week before."
+        },
+        {
+          "title": "The Wolf of Snow Hollow",
+          "year": 2020,
+          "note": "Jim Cummings's small-town monster-movie riff, a follow-up in spirit to 'Thunder Road.'"
+        },
+        {
+          "title": "Bad Hair",
+          "year": 2020,
+          "note": "Justin Simien's '70s/'80s-influenced horror satire, hitting Hulu the week of taping."
+        },
+        {
+          "title": "Synchronic",
+          "year": 2019,
+          "note": "Benson and Moorhead's time-travel sci-fi with Anthony Mackie and Jamie Dornan; a sister film to 'The Endless.'"
+        },
+        {
+          "title": "The Dark and the Wicked",
+          "year": 2020,
+          "note": "Brian Bertino ('The Strangers') returns with what Sean calls one of the most depraved movies he's seen; out that November."
+        }
       ]
     },
     {
@@ -26,7 +53,11 @@
       "heading": "'Hubie Halloween'",
       "note": "the new Adam Sandler Netflix vehicle",
       "films": [
-        { "title": "Hubie Halloween", "year": 2020, "note": "Stephen Brill directs Sandler as Salem's bullied Halloween safety coordinator. Sean sees a return to form; Chris was 'on mushrooms' at the cast of walk-ons and Ray Liotta's presence." }
+        {
+          "title": "Hubie Halloween",
+          "year": 2020,
+          "note": "Stephen Brill directs Sandler as Salem's bullied Halloween safety coordinator. Sean sees a return to form; Chris was 'on mushrooms' at the cast of walk-ons and Ray Liotta's presence."
+        }
       ]
     },
     {
@@ -34,42 +65,863 @@
       "heading": "20 underrated scary-movie classics",
       "note": "counting down 10 to 1, one pick per host, each pitched by its premise",
       "picks": [
-        { "title": "The Houses October Built", "year": 2014, "by": "Chris Ryan", "note": "No. 10 — found-footage RV trip across Texas hunting an underground haunted house. Chris compared the dread to first seeing 'Texas Chain Saw.'" },
-        { "title": "La Llorona", "year": 2019, "by": "Sean Fennessey", "note": "No. 10 — Jayro Bustamante's Guatemalan film folds the folk legend into a general's genocide trial, protest as haunting. On Shudder. Not the Conjuring-universe 'Curse of La Llorona.'" },
-        { "title": "As Above, So Below", "year": 2014, "by": "Chris Ryan", "note": "No. 9 — a treasure hunt gone wrong in the Paris catacombs; a solid C-plus scare on Netflix." },
-        { "title": "Salem's Lot", "year": 1979, "by": "Sean Fennessey", "note": "No. 9 — Tobe Hooper's three-hour Stephen King miniseries; Sean rates the window reveal the scariest moment ever on broadcast TV." },
-        { "title": "Pontypool", "year": 2008, "by": "Chris Ryan", "note": "No. 8 — Canadian one-location horror: a radio DJ works through a language-borne virus. 'It's such a great movie.'" },
-        { "title": "Witchfinder General", "year": 1968, "by": "Sean Fennessey", "note": "No. 8 — Michael Reeves at 25; Vincent Price hangs witches during the English Civil War. Brutal, hard to find, 85 minutes." },
-        { "title": "The Bay", "year": 2012, "by": "Chris Ryan", "note": "No. 7 — Barry Levinson's eco found-footage horror on a July 4th weekend in Chesapeake Bay; a 'JV Cloverfield' with Heather Donahue." },
-        { "title": "Halloween III: Season of the Witch", "year": 1982, "by": "Sean Fennessey", "note": "No. 7 — the Michael-Myers-free anthology entry: Silver Shamrock masks and Tom Atkins. The franchise's original vision." },
-        { "title": "House of the Devil", "year": 2009, "by": "Chris Ryan", "note": "No. 6 — Ti West's slow-burn '80s throwback: a broke babysitter takes a too-good gig at Tom Noonan's house. Early Greta Gerwig." },
-        { "title": "Def by Temptation", "year": 1990, "by": "Sean Fennessey", "note": "No. 6 — James Bond III's all-Black indie: a succubus (Cynthia Bond) preys on a preacher's son. Shot by Ernest Dickerson, with Samuel L. Jackson and Kadeem Hardison." },
-        { "title": "Witches in the Woods", "year": 2019, "by": "Chris Ryan", "note": "No. 5 — teens stranded in a Jeep on a haunted mountainside; Chris singles out an inventive 360-degree interior shot. On Showtime." },
-        { "title": "Rabid", "year": 1977, "by": "Sean Fennessey", "note": "No. 5 — early Cronenberg outbreak movie with Marilyn Chambers; on Kanopy and the Criterion Channel. COVID-brain viewing." },
-        { "title": "Stake Land", "year": 2010, "by": "Chris Ryan", "note": "Moved up to pair with 'Rabid' — Jim Mickle's road movie across a vampire-ravaged America. 'The Walking Dead, but good'; a fucked-up 'Goonies.'" },
-        { "title": "Tales from the Darkside: The Movie", "year": 1990, "by": "Sean Fennessey", "note": "No. 4 — Romero-lineage horror anthology; a stacked cast (Buscemi, Julianne Moore, Christian Slater) and a nasty transformation. Free on Pluto TV." },
-        { "title": "Southbound", "year": 2015, "by": "Chris Ryan", "note": "No. 3 — interlocking anthology on a cursed Texas highway; segments by Radio Silence, Roxanne Benjamin and David Bruckner." },
-        { "title": "The Ghost Ship", "year": 1943, "by": "Sean Fennessey", "note": "No. 3 — Val Lewton production directed by Mark Robson; claustrophobic shipboard dread. On Vudu." },
-        { "title": "Pod", "year": 2015, "by": "Chris Ryan", "note": "No. 2 — micro-budget siblings-vs-basement-alien creeper from Mickey Keating, produced by and featuring Larry Fessenden. On Shudder." },
-        { "title": "REC", "year": 2007, "by": "Sean Fennessey", "note": "No. 2 — the Spanish found-footage landmark Alex Ross Perry named the genre's best. Seek the subtitled cut." },
-        { "title": "Hell House LLC", "year": 2015, "by": "Chris Ryan", "note": "No. 1 — found-footage crew stages a haunted house in an abandoned upstate hotel; a whole trilogy Chris never knew existed. On Shudder." },
-        { "title": "Let's Scare Jessica to Death", "year": 1971, "by": "Sean Fennessey", "note": "No. 1 (a 'cheat' pick) — gateway to the Criterion Channel's '70s social-paranoia horror wave." }
+        {
+          "title": "The Houses October Built",
+          "year": 2014,
+          "by": "Chris Ryan",
+          "note": "No. 10 — found-footage RV trip across Texas hunting an underground haunted house. Chris compared the dread to first seeing 'Texas Chain Saw.'"
+        },
+        {
+          "title": "La Llorona",
+          "year": 2019,
+          "by": "Sean Fennessey",
+          "note": "No. 10 — Jayro Bustamante's Guatemalan film folds the folk legend into a general's genocide trial, protest as haunting. On Shudder. Not the Conjuring-universe 'Curse of La Llorona.'"
+        },
+        {
+          "title": "As Above, So Below",
+          "year": 2014,
+          "by": "Chris Ryan",
+          "note": "No. 9 — a treasure hunt gone wrong in the Paris catacombs; a solid C-plus scare on Netflix."
+        },
+        {
+          "title": "Salem's Lot",
+          "year": 1979,
+          "by": "Sean Fennessey",
+          "note": "No. 9 — Tobe Hooper's three-hour Stephen King miniseries; Sean rates the window reveal the scariest moment ever on broadcast TV."
+        },
+        {
+          "title": "Pontypool",
+          "year": 2008,
+          "by": "Chris Ryan",
+          "note": "No. 8 — Canadian one-location horror: a radio DJ works through a language-borne virus. 'It's such a great movie.'"
+        },
+        {
+          "title": "Witchfinder General",
+          "year": 1968,
+          "by": "Sean Fennessey",
+          "note": "No. 8 — Michael Reeves at 25; Vincent Price hangs witches during the English Civil War. Brutal, hard to find, 85 minutes."
+        },
+        {
+          "title": "The Bay",
+          "year": 2012,
+          "by": "Chris Ryan",
+          "note": "No. 7 — Barry Levinson's eco found-footage horror on a July 4th weekend in Chesapeake Bay; a 'JV Cloverfield' with Heather Donahue."
+        },
+        {
+          "title": "Halloween III: Season of the Witch",
+          "year": 1982,
+          "by": "Sean Fennessey",
+          "note": "No. 7 — the Michael-Myers-free anthology entry: Silver Shamrock masks and Tom Atkins. The franchise's original vision."
+        },
+        {
+          "title": "House of the Devil",
+          "year": 2009,
+          "by": "Chris Ryan",
+          "note": "No. 6 — Ti West's slow-burn '80s throwback: a broke babysitter takes a too-good gig at Tom Noonan's house. Early Greta Gerwig."
+        },
+        {
+          "title": "Def by Temptation",
+          "year": 1990,
+          "by": "Sean Fennessey",
+          "note": "No. 6 — James Bond III's all-Black indie: a succubus (Cynthia Bond) preys on a preacher's son. Shot by Ernest Dickerson, with Samuel L. Jackson and Kadeem Hardison."
+        },
+        {
+          "title": "Witches in the Woods",
+          "year": 2019,
+          "by": "Chris Ryan",
+          "note": "No. 5 — teens stranded in a Jeep on a haunted mountainside; Chris singles out an inventive 360-degree interior shot. On Showtime."
+        },
+        {
+          "title": "Rabid",
+          "year": 1977,
+          "by": "Sean Fennessey",
+          "note": "No. 5 — early Cronenberg outbreak movie with Marilyn Chambers; on Kanopy and the Criterion Channel. COVID-brain viewing."
+        },
+        {
+          "title": "Stake Land",
+          "year": 2010,
+          "by": "Chris Ryan",
+          "note": "Moved up to pair with 'Rabid' — Jim Mickle's road movie across a vampire-ravaged America. 'The Walking Dead, but good'; a fucked-up 'Goonies.'"
+        },
+        {
+          "title": "Tales from the Darkside: The Movie",
+          "year": 1990,
+          "by": "Sean Fennessey",
+          "note": "No. 4 — Romero-lineage horror anthology; a stacked cast (Buscemi, Julianne Moore, Christian Slater) and a nasty transformation. Free on Pluto TV."
+        },
+        {
+          "title": "Southbound",
+          "year": 2015,
+          "by": "Chris Ryan",
+          "note": "No. 3 — interlocking anthology on a cursed Texas highway; segments by Radio Silence, Roxanne Benjamin and David Bruckner."
+        },
+        {
+          "title": "The Ghost Ship",
+          "year": 1943,
+          "by": "Sean Fennessey",
+          "note": "No. 3 — Val Lewton production directed by Mark Robson; claustrophobic shipboard dread. On Vudu."
+        },
+        {
+          "title": "Pod",
+          "year": 2015,
+          "by": "Chris Ryan",
+          "note": "No. 2 — micro-budget siblings-vs-basement-alien creeper from Mickey Keating, produced by and featuring Larry Fessenden. On Shudder."
+        },
+        {
+          "title": "REC",
+          "year": 2007,
+          "by": "Sean Fennessey",
+          "note": "No. 2 — the Spanish found-footage landmark Alex Ross Perry named the genre's best. Seek the subtitled cut."
+        },
+        {
+          "title": "Hell House LLC",
+          "year": 2015,
+          "by": "Chris Ryan",
+          "note": "No. 1 — found-footage crew stages a haunted house in an abandoned upstate hotel; a whole trilogy Chris never knew existed. On Shudder."
+        },
+        {
+          "title": "Let's Scare Jessica to Death",
+          "year": 1971,
+          "by": "Sean Fennessey",
+          "note": "No. 1 (a 'cheat' pick) — gateway to the Criterion Channel's '70s social-paranoia horror wave."
+        }
       ]
     }
   ],
   "referenced": [
     {
       "group": "The 2020 genre check-in",
-      "films": ["Midsommar", "Candyman", "The Invisible Man", "Relic", "Blood Quantum", "The Beach House", "Hereditary", "The Lodge", "The Rental", "Thunder Road", "The Endless", "Cannibal Holocaust", "Get Out", "The Strangers"]
+      "films": [
+        "Midsommar",
+        "Candyman",
+        "The Invisible Man",
+        "Relic",
+        "Blood Quantum",
+        "The Beach House",
+        "Hereditary",
+        "The Lodge",
+        "The Rental",
+        "Thunder Road",
+        "The Endless",
+        "Cannibal Holocaust",
+        "Get Out",
+        "The Strangers"
+      ]
     },
     {
       "group": "Touchstones and comparisons",
-      "films": ["The Descent", "The Blair Witch Project", "The Texas Chain Saw Massacre", "Nocturnal Animals", "The Curse of La Llorona", "The Conjuring", "What We Do in the Shadows", "Cloverfield", "Jaws", "Halloween", "Halloween II", "A Nightmare on Elm Street", "New Nightmare", "Friday the 13th", "Friday the 13th Part 2", "Doctor Sleep", "The Sacrament", "The Innkeepers", "Dinner in America", "Run", "Vampire in Brooklyn", "Juice", "The Ritual", "Creepshow", "Creepshow 2", "An American Werewolf in London", "Cold in July", "Ghost Ship", "Citizen Kane", "The Magnificent Ambersons", "Mank", "I Walked with a Zombie", "The Leopard Man", "Cat People", "The Seventh Victim", "Silver Bullet", "The Dead Zone", "Pulp Fiction", "The Crazies", "Invasion of the Body Snatchers", "The Hills Have Eyes", "Ganja & Hess", "Contagion", "Shivers", "The Brood", "The Wicker Man", "Once Upon a Time in Hollywood", "Poltergeist", "School Daze", "Baby Blue Marine", "Bang the Drum Slowly", "The New Mutants", "The Godfather", "Goodfellas", "Palm Springs"]
+      "films": [
+        "The Descent",
+        "The Blair Witch Project",
+        "The Texas Chain Saw Massacre",
+        "Nocturnal Animals",
+        "The Curse of La Llorona",
+        "The Conjuring",
+        "What We Do in the Shadows",
+        "Cloverfield",
+        "Jaws",
+        "Halloween",
+        "Halloween II",
+        "A Nightmare on Elm Street",
+        "New Nightmare",
+        "Friday the 13th",
+        "Friday the 13th Part 2",
+        "Doctor Sleep",
+        "The Sacrament",
+        "The Innkeepers",
+        "Dinner in America",
+        "Run",
+        "Vampire in Brooklyn",
+        "Juice",
+        "The Ritual",
+        "Creepshow",
+        "Creepshow 2",
+        "An American Werewolf in London",
+        "Cold in July",
+        "Ghost Ship",
+        "Citizen Kane",
+        "The Magnificent Ambersons",
+        "Mank",
+        "I Walked with a Zombie",
+        "The Leopard Man",
+        "Cat People",
+        "The Seventh Victim",
+        "Silver Bullet",
+        "The Dead Zone",
+        "Pulp Fiction",
+        "The Crazies",
+        "Invasion of the Body Snatchers",
+        "The Hills Have Eyes",
+        "Ganja & Hess",
+        "Contagion",
+        "Shivers",
+        "The Brood",
+        "The Wicker Man",
+        "Once Upon a Time in Hollywood",
+        "Poltergeist",
+        "School Daze",
+        "Baby Blue Marine",
+        "Bang the Drum Slowly",
+        "The New Mutants",
+        "The Godfather",
+        "Goodfellas",
+        "Palm Springs"
+      ]
     }
   ],
   "excluded": {
-    "TV": ["Wolf Hall", "The Stand", "Castle Rock", "The Haunting of Bly Manor", "You're the Worst", "Homicide: Life on the Street", "Euphoria", "Below Deck Mediterranean", "Borgen", "The X-Files", "Millennium", "The Twilight Zone", "Tales from the Darkside (series)"],
-    "Podcasts": ["The Rewatchables", "Halloween Unmasked", "The Bill Simmons Podcast", "The Watch"],
-    "Ads": ["Tremfya", "Netflix FIFA World Cup", "FanDuel", "Carvana", "Boar's Head", "TalkAboutPD"]
-  }
+    "TV": [
+      "Wolf Hall",
+      "The Stand",
+      "Castle Rock",
+      "The Haunting of Bly Manor",
+      "You're the Worst",
+      "Homicide: Life on the Street",
+      "Euphoria",
+      "Below Deck Mediterranean",
+      "Borgen",
+      "The X-Files",
+      "Millennium",
+      "The Twilight Zone",
+      "Tales from the Darkside (series)"
+    ],
+    "Podcasts": [
+      "The Rewatchables",
+      "Halloween Unmasked",
+      "The Bill Simmons Podcast",
+      "The Watch"
+    ],
+    "Ads": [
+      "Tremfya",
+      "Netflix FIFA World Cup",
+      "FanDuel",
+      "Carvana",
+      "Boar's Head",
+      "TalkAboutPD"
+    ]
+  },
+  "tmdb": {
+    "Host": {
+      "id": 723072,
+      "poster": "/h7dZpJDORYs5c56dydbrLFkEXpE.jpg",
+      "title": "Host",
+      "year": 2020
+    },
+    "Possessor": {
+      "id": 435615,
+      "poster": "/xC9GZeJZ3NagdkGg9nLQx0aPG6J.jpg",
+      "title": "Possessor",
+      "year": 2020
+    },
+    "The Wolf of Snow Hollow": {
+      "id": 652004,
+      "poster": "/nXeTSXR5ryFwxrlpmD9hhXJTAuc.jpg",
+      "title": "The Wolf of Snow Hollow",
+      "year": 2020
+    },
+    "Bad Hair": {
+      "id": 597605,
+      "poster": "/geUpSLHPYtyLKkYYtc5jv6Q1k8K.jpg",
+      "title": "Bad Hair",
+      "year": 2020
+    },
+    "Synchronic": {
+      "id": 549294,
+      "poster": "/wgm4gdJwb7iSYX0uBsRAZmHQmPm.jpg",
+      "title": "Synchronic",
+      "year": 2020
+    },
+    "The Dark and the Wicked": {
+      "id": 680593,
+      "poster": "/4DB9VFVTp0IQEWFEIf9f3f2z3t5.jpg",
+      "title": "The Dark and the Wicked",
+      "year": 2020
+    },
+    "Hubie Halloween": {
+      "id": 617505,
+      "poster": "/dbhC6qRydXyRmpUdcl9bL9rARya.jpg",
+      "title": "Hubie Halloween",
+      "year": 2020
+    },
+    "The Houses October Built": {
+      "id": 293572,
+      "poster": "/yGTHvZE1ggog8w06kqg1HyTANjT.jpg",
+      "title": "The Houses October Built",
+      "year": 2014
+    },
+    "La Llorona": {
+      "id": 617708,
+      "poster": "/n2O3cSuxSKlnCiEXI2CB5auXA2G.jpg",
+      "title": "La llorona",
+      "year": 2019
+    },
+    "As Above, So Below": {
+      "id": 256274,
+      "poster": "/oJZSajKLJkoTOzSZQN2ZwRnPwHZ.jpg",
+      "title": "As Above, So Below",
+      "year": 2014
+    },
+    "Salem's Lot": null,
+    "Pontypool": {
+      "id": 23963,
+      "poster": "/4wWMvurzg1AoArX57pqsPWwhps2.jpg",
+      "title": "Pontypool",
+      "year": 2009
+    },
+    "Witchfinder General": {
+      "id": 31965,
+      "poster": "/5QuF8YbNtOpLbcTlEFSAokUv5sp.jpg",
+      "title": "Witchfinder General",
+      "year": 1968
+    },
+    "The Bay": {
+      "id": 123105,
+      "poster": "/fnmYgr4AOOE09zKa7omPW1FWT8K.jpg",
+      "title": "The Bay",
+      "year": 2012
+    },
+    "Halloween III: Season of the Witch": {
+      "id": 10676,
+      "poster": "/WABfdeaThFYXCySGIOvRNv2sSW.jpg",
+      "title": "Halloween III: Season of the Witch",
+      "year": 1982
+    },
+    "House of the Devil": {
+      "id": 25983,
+      "poster": "/4abKUbc9IbsndbaY1hacN1iPM0Y.jpg",
+      "title": "The House of the Devil",
+      "year": 2009
+    },
+    "Def by Temptation": {
+      "id": 71853,
+      "poster": "/cC96OjOeYXmBF6RuePlxA709tkz.jpg",
+      "title": "Def by Temptation",
+      "year": 1990
+    },
+    "Witches in the Woods": {
+      "id": 614204,
+      "poster": "/cYlHTdKFnhjNsJ0jvHMsJCIFG0l.jpg",
+      "title": "Witches in the Woods",
+      "year": 2019
+    },
+    "Rabid": {
+      "id": 29437,
+      "poster": "/gIsuIWnvDozlQP4ya6OZEXqDecj.jpg",
+      "title": "Rabid",
+      "year": 1977
+    },
+    "Stake Land": {
+      "id": 52015,
+      "poster": "/t1xEEYHO9ey8gxiIhDwNkOR39kD.jpg",
+      "title": "Stake Land",
+      "year": 2010
+    },
+    "Tales from the Darkside: The Movie": {
+      "id": 20701,
+      "poster": "/5q8WK4gW45Knxhpb29IVOCbbfI7.jpg",
+      "title": "Tales from the Darkside: The Movie",
+      "year": 1990
+    },
+    "Southbound": {
+      "id": 354251,
+      "poster": "/ehXtB1jlMx8FBlsX9JLhSQkvlZp.jpg",
+      "title": "Southbound",
+      "year": 2015
+    },
+    "The Ghost Ship": {
+      "id": 40765,
+      "poster": "/ix6GofmJIfZYUk3uw9OK0JrpXeB.jpg",
+      "title": "The Ghost Ship",
+      "year": 1943
+    },
+    "Pod": {
+      "id": 323366,
+      "poster": "/bL3wnFJ9mbsEsYyFC5bHhuJCft9.jpg",
+      "title": "Pod",
+      "year": 2015
+    },
+    "REC": {
+      "id": 8329,
+      "poster": "/hgyJR4sgMsee6xMFM3xYiG6cDCh.jpg",
+      "title": "[REC]",
+      "year": 2007
+    },
+    "Hell House LLC": {
+      "id": 359246,
+      "poster": "/xUSCQEbbAy3Lv6r00RfXtdxhRDX.jpg",
+      "title": "Hell House LLC",
+      "year": 2015
+    },
+    "Let's Scare Jessica to Death": {
+      "id": 16154,
+      "poster": "/vR8H0KSUYptRjheMjysyidpbPSP.jpg",
+      "title": "Let's Scare Jessica to Death",
+      "year": 1971
+    },
+    "Midsommar": {
+      "id": 530385,
+      "poster": "/7LEI8ulZzO5gy9Ww2NVCrKmHeDZ.jpg",
+      "title": "Midsommar",
+      "year": 2019
+    },
+    "Candyman": {
+      "id": 565028,
+      "poster": "/dqoshZPLNsXlC1qtz5n34raUyrE.jpg",
+      "title": "Candyman",
+      "year": 2021
+    },
+    "The Invisible Man": {
+      "id": 570670,
+      "poster": "/5EufsDwXdY2CVttYOk2WtYhgKpa.jpg",
+      "title": "The Invisible Man",
+      "year": 2020
+    },
+    "Relic": {
+      "id": 539181,
+      "poster": "/3wZ0gxLqsPleneFSTZILmM3BE8Q.jpg",
+      "title": "Relic",
+      "year": 2020
+    },
+    "Blood Quantum": {
+      "id": 592230,
+      "poster": "/pQnfrys3nyOpUxktxK2CBnm7Rv8.jpg",
+      "title": "Blood Quantum",
+      "year": 2019
+    },
+    "The Beach House": {
+      "id": 632304,
+      "poster": "/wyMjZJNAsvfnW8OS4JWh6TdKWzk.jpg",
+      "title": "The Beach House",
+      "year": 2020
+    },
+    "Hereditary": {
+      "id": 493922,
+      "poster": "/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
+      "title": "Hereditary",
+      "year": 2018
+    },
+    "The Lodge": {
+      "id": 474764,
+      "poster": "/yake2myhbW7c6dKbmwYDy1i40bm.jpg",
+      "title": "The Lodge",
+      "year": 2020
+    },
+    "The Rental": {
+      "id": 587496,
+      "poster": "/3ynPnBXQVT2Y0s19fDIPlWKUlxH.jpg",
+      "title": "The Rental",
+      "year": 2020
+    },
+    "Thunder Road": {
+      "id": 502422,
+      "poster": "/ynljTdiGVUCJJ6THSZi22SBoQAR.jpg",
+      "title": "Thunder Road",
+      "year": 2018
+    },
+    "The Endless": {
+      "id": 430231,
+      "poster": "/uVHPBTLb6Sj1Eso9HzyBAOMRheM.jpg",
+      "title": "The Endless",
+      "year": 2017
+    },
+    "Cannibal Holocaust": {
+      "id": 8689,
+      "poster": "/otxZzMh53TsN7yYFqSZ3rwH1yMd.jpg",
+      "title": "Cannibal Holocaust",
+      "year": 1980
+    },
+    "Get Out": {
+      "id": 419430,
+      "poster": "/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+      "title": "Get Out",
+      "year": 2017
+    },
+    "The Strangers": {
+      "id": 10665,
+      "poster": "/gwsg4qFmLOvlhwXj4OZuxfFUdP0.jpg",
+      "title": "The Strangers",
+      "year": 2008
+    },
+    "The Descent": {
+      "id": 9392,
+      "poster": "/mxFPI4KYBk5ri9cPteIS8jiDFgj.jpg",
+      "title": "The Descent",
+      "year": 2005
+    },
+    "The Blair Witch Project": {
+      "id": 2667,
+      "poster": "/9050VGrYjYrEjpOvDZVAngLbg1f.jpg",
+      "title": "The Blair Witch Project",
+      "year": 1999
+    },
+    "The Texas Chain Saw Massacre": {
+      "id": 30497,
+      "poster": "/mpgkRPH1GNkMCgdPk2OMyHzAks7.jpg",
+      "title": "The Texas Chain Saw Massacre",
+      "year": 1974
+    },
+    "Nocturnal Animals": {
+      "id": 340666,
+      "poster": "/mdLDgQBD0va09npSQX5Zgo2evXM.jpg",
+      "title": "Nocturnal Animals",
+      "year": 2016
+    },
+    "The Curse of La Llorona": {
+      "id": 480414,
+      "poster": "/hETrPpoKs6BwoilK64YJ7Z5GcRT.jpg",
+      "title": "The Curse of La Llorona",
+      "year": 2019
+    },
+    "The Conjuring": {
+      "id": 138843,
+      "poster": "/wVYREutTvI2tmxr6ujrHT704wGF.jpg",
+      "title": "The Conjuring",
+      "year": 2013
+    },
+    "What We Do in the Shadows": {
+      "id": 246741,
+      "poster": "/a2rD3i3DBMeYbA34rBv6z3B9S3a.jpg",
+      "title": "What We Do in the Shadows",
+      "year": 2014
+    },
+    "Cloverfield": {
+      "id": 7191,
+      "poster": "/qIegUGJqyMMCRjkKV1s7A9MqdJ8.jpg",
+      "title": "Cloverfield",
+      "year": 2008
+    },
+    "Jaws": {
+      "id": 578,
+      "poster": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+      "title": "Jaws",
+      "year": 1975
+    },
+    "Halloween": {
+      "id": 948,
+      "poster": "/wijlZ3HaYMvlDTPqJoTCWKFkCPU.jpg",
+      "title": "Halloween",
+      "year": 1978
+    },
+    "Halloween II": {
+      "id": 11281,
+      "poster": "/3nX5HHGgOKaVMxXwMLT9DHO1Ne6.jpg",
+      "title": "Halloween II",
+      "year": 1981
+    },
+    "A Nightmare on Elm Street": {
+      "id": 377,
+      "poster": "/wGTpGGRMZmyFCcrY2YoxVTIBlli.jpg",
+      "title": "A Nightmare on Elm Street",
+      "year": 1984
+    },
+    "New Nightmare": {
+      "id": 11596,
+      "poster": "/q5BWxfL1x34nyYSvA3Qo5odleGW.jpg",
+      "title": "Wes Craven's New Nightmare",
+      "year": 1994
+    },
+    "Friday the 13th": {
+      "id": 4488,
+      "poster": "/uGGpnWHOmWTARVN9wbC1nPxNgps.jpg",
+      "title": "Friday the 13th",
+      "year": 1980
+    },
+    "Friday the 13th Part 2": {
+      "id": 9725,
+      "poster": "/92rGctBMTv4uaSlIBVnhz01kRWL.jpg",
+      "title": "Friday the 13th Part 2",
+      "year": 1981
+    },
+    "Doctor Sleep": {
+      "id": 501170,
+      "poster": "/p69QzIBbN06aTYqRRiCOY1emNBh.jpg",
+      "title": "Doctor Sleep",
+      "year": 2019
+    },
+    "The Sacrament": {
+      "id": 211067,
+      "poster": "/thdioQOYqqusDUfT6trgwMIoNaQ.jpg",
+      "title": "The Sacrament",
+      "year": 2014
+    },
+    "The Innkeepers": {
+      "id": 58428,
+      "poster": "/aC9XHtf0Opw2IJDVjSkL8eO71An.jpg",
+      "title": "The Innkeepers",
+      "year": 2012
+    },
+    "Dinner in America": {
+      "id": 653664,
+      "poster": "/t63UhnHaWQGcuE3pViuW3LSjBJj.jpg",
+      "title": "Dinner in America",
+      "year": 2022
+    },
+    "Run": {
+      "id": 546121,
+      "poster": "/ilHG4EayOVoYeKqslspY3pR4wzC.jpg",
+      "title": "Run",
+      "year": 2020
+    },
+    "Vampire in Brooklyn": {
+      "id": 12158,
+      "poster": "/fodPA5x3REtOwColG17CucreZqM.jpg",
+      "title": "Vampire in Brooklyn",
+      "year": 1995
+    },
+    "Juice": {
+      "id": 16136,
+      "poster": "/hfXFPMhNjLnCugBHMN0nrtKW7Ra.jpg",
+      "title": "Juice",
+      "year": 1992
+    },
+    "The Ritual": {
+      "id": 433808,
+      "poster": "/kJoFXZPTDwCy5ekrNV1JygBXvnD.jpg",
+      "title": "The Ritual",
+      "year": 2017
+    },
+    "Creepshow": {
+      "id": 16281,
+      "poster": "/4SoyTCEpsgLjX6yAyMsx3AsAyRQ.jpg",
+      "title": "Creepshow",
+      "year": 1982
+    },
+    "Creepshow 2": {
+      "id": 16288,
+      "poster": "/bbanIymLuTYmQGis9nlCkFlT1eg.jpg",
+      "title": "Creepshow 2",
+      "year": 1987
+    },
+    "An American Werewolf in London": {
+      "id": 814,
+      "poster": "/hVEqUASJmCQaolkKFEySCHZ8uKG.jpg",
+      "title": "An American Werewolf in London",
+      "year": 1981
+    },
+    "Cold in July": {
+      "id": 244509,
+      "poster": "/gzHS4ehNU6wapLt9UpA1rNnljiO.jpg",
+      "title": "Cold in July",
+      "year": 2014
+    },
+    "Ghost Ship": {
+      "id": 9645,
+      "poster": "/n9OjV2LxF3xprnh03KZqyK85G1u.jpg",
+      "title": "Ghost Ship",
+      "year": 2002
+    },
+    "Citizen Kane": {
+      "id": 15,
+      "poster": "/sav0jxhqiH0bPr2vZFU0Kjt2nZL.jpg",
+      "title": "Citizen Kane",
+      "year": 1941
+    },
+    "The Magnificent Ambersons": {
+      "id": 965,
+      "poster": "/g5EosvM0delNPkgBDGYYZvJl46n.jpg",
+      "title": "The Magnificent Ambersons",
+      "year": 1942
+    },
+    "Mank": {
+      "id": 614560,
+      "poster": "/4yzTcAtvzyZLLto4z04xobUK9el.jpg",
+      "title": "Mank",
+      "year": 2020
+    },
+    "I Walked with a Zombie": {
+      "id": 27130,
+      "poster": "/uoyBR8XNxPQRojujtczfG1qJezY.jpg",
+      "title": "I Walked with a Zombie",
+      "year": 1943
+    },
+    "The Leopard Man": {
+      "id": 28438,
+      "poster": "/aqgX4T8tnOXQjoZcQ1pHR9MnnyL.jpg",
+      "title": "The Leopard Man",
+      "year": 1943
+    },
+    "Cat People": {
+      "id": 25508,
+      "poster": "/xbe5w7MXOdqsu0ZZRiHHAh6oQlc.jpg",
+      "title": "Cat People",
+      "year": 1942
+    },
+    "The Seventh Victim": {
+      "id": 20945,
+      "poster": "/cvck16EWDqWK6x4p78N8KyJyJNJ.jpg",
+      "title": "The Seventh Victim",
+      "year": 1943
+    },
+    "Silver Bullet": {
+      "id": 17898,
+      "poster": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
+      "title": "Silver Bullet",
+      "year": 1985
+    },
+    "The Dead Zone": {
+      "id": 11336,
+      "poster": "/9yTVaeS8eIkOpbwIycVFm7EQrgF.jpg",
+      "title": "The Dead Zone",
+      "year": 1983
+    },
+    "Pulp Fiction": {
+      "id": 680,
+      "poster": "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+      "title": "Pulp Fiction",
+      "year": 1994
+    },
+    "The Crazies": {
+      "id": 29425,
+      "poster": "/xSNgBJL9WKMHwl42gZXeRsQXFa1.jpg",
+      "title": "The Crazies",
+      "year": 1973
+    },
+    "Invasion of the Body Snatchers": {
+      "id": 11850,
+      "poster": "/dIjwNLwbs3ySlBNmNf6EE0cFIY8.jpg",
+      "title": "Invasion of the Body Snatchers",
+      "year": 1978
+    },
+    "The Hills Have Eyes": {
+      "id": 12262,
+      "poster": "/1G2DBIEkoS0JdCiOFIeR3mD8ROE.jpg",
+      "title": "The Hills Have Eyes",
+      "year": 1977
+    },
+    "Ganja & Hess": {
+      "id": 83096,
+      "poster": "/iRfFNBin9RgsOapel5Ejqlj5wFc.jpg",
+      "title": "Ganja & Hess",
+      "year": 1973
+    },
+    "Contagion": {
+      "id": 39538,
+      "poster": "/2xYil8iO3uaNncmTTMxKbwV3MP.jpg",
+      "title": "Contagion",
+      "year": 2011
+    },
+    "Shivers": {
+      "id": 27429,
+      "poster": "/5RUS0Amu2i1AljRz1P74XsTJlmy.jpg",
+      "title": "Shivers",
+      "year": 1975
+    },
+    "The Brood": {
+      "id": 28942,
+      "poster": "/zSEt4QXRI4Gypd9xvzvucOmPNl5.jpg",
+      "title": "The Brood",
+      "year": 1979
+    },
+    "The Wicker Man": {
+      "id": 16307,
+      "poster": "/wwtrXRL8SiOWxhwLEvw7iBgYh0g.jpg",
+      "title": "The Wicker Man",
+      "year": 1973
+    },
+    "Once Upon a Time in Hollywood": {
+      "id": 466272,
+      "poster": "/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
+      "title": "Once Upon a Time in... Hollywood",
+      "year": 2019
+    },
+    "Poltergeist": {
+      "id": 609,
+      "poster": "/4eMN3GANH5GG4kXdHkrTZEUuQ9M.jpg",
+      "title": "Poltergeist",
+      "year": 1982
+    },
+    "School Daze": {
+      "id": 36739,
+      "poster": "/vnfjKHcmah7ReMxLNF18JMXFgSZ.jpg",
+      "title": "School Daze",
+      "year": 1988
+    },
+    "Baby Blue Marine": {
+      "id": 83864,
+      "poster": "/2l0xzqizttza3TgwhkE7gWxFi2a.jpg",
+      "title": "Baby Blue Marine",
+      "year": 1976
+    },
+    "Bang the Drum Slowly": {
+      "id": 42459,
+      "poster": "/2MojRzTHI2UMmhEANYZZCsMPHr.jpg",
+      "title": "Bang the Drum Slowly",
+      "year": 1973
+    },
+    "The New Mutants": {
+      "id": 340102,
+      "poster": "/xiDGcXJTvu1lazFRYip6g1eLt9c.jpg",
+      "title": "The New Mutants",
+      "year": 2020
+    },
+    "The Godfather": {
+      "id": 238,
+      "poster": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "title": "The Godfather",
+      "year": 1972
+    },
+    "Goodfellas": {
+      "id": 769,
+      "poster": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+      "title": "GoodFellas",
+      "year": 1990
+    },
+    "Palm Springs": {
+      "id": 587792,
+      "poster": "/gnAfqiV7yO3Jq9IntTmwkcaICqc.jpg",
+      "title": "Palm Springs",
+      "year": 2020
+    }
+  },
+  "tmdbOverrides": {
+    "Synchronic": 549294,
+    "La Llorona": 617708,
+    "Salem's Lot": null,
+    "Pontypool": 23963,
+    "House of the Devil": 25983,
+    "Candyman": 565028,
+    "The Invisible Man": 570670,
+    "Relic": 539181,
+    "Blood Quantum": 592230,
+    "The Beach House": 632304,
+    "Hereditary": 493922,
+    "The Lodge": 474764,
+    "Thunder Road": 502422,
+    "The Endless": 430231,
+    "Get Out": 419430,
+    "The Strangers": 10665,
+    "The Descent": 9392,
+    "Nocturnal Animals": 340666,
+    "Jaws": 578,
+    "Halloween": 948,
+    "Halloween II": 11281,
+    "A Nightmare on Elm Street": 377,
+    "New Nightmare": 11596,
+    "Friday the 13th": 4488,
+    "Doctor Sleep": 501170,
+    "The Sacrament": 211067,
+    "Run": 546121,
+    "Juice": 16136,
+    "The Ritual": 433808,
+    "Creepshow": 16281,
+    "An American Werewolf in London": 814,
+    "Ghost Ship": 9645,
+    "Citizen Kane": 15,
+    "The Magnificent Ambersons": 965,
+    "Cat People": 25508,
+    "Silver Bullet": 17898,
+    "The Dead Zone": 11336,
+    "The Crazies": 29425,
+    "Invasion of the Body Snatchers": 11850,
+    "The Hills Have Eyes": 12262,
+    "Contagion": 39538,
+    "Shivers": 27429,
+    "The Wicker Man": 16307,
+    "Poltergeist": 609,
+    "School Daze": 36739,
+    "Bang the Drum Slowly": 42459,
+    "The Godfather": 238,
+    "Palm Springs": 587792
+  },
+  "spotifyEpisodeId": "04ZN7scD92mPuskXFzofoK"
 }

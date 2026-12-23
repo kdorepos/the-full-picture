@@ -91,7 +91,7 @@
       "guest": "Lance Oppenheim",
       "films": [
         {
-          "title": "Sperm World",
+          "title": "Spermworld",
           "year": 2024,
           "note": "Oppenheim doc; Chris Hansen filmed a Cameo congratulating him on it, the spark for the project."
         },
@@ -251,7 +251,8 @@
       "group": "In passing",
       "films": [
         "Borat",
-        "Maddie's Secret"
+        "Maddie's Secret",
+        "Dune: Part Three"
       ]
     }
   ],
@@ -358,7 +359,12 @@
       "title": "Primetime",
       "year": 2026
     },
-    "Sperm World": null,
+    "Spermworld": {
+      "id": 1177076,
+      "poster": "/2KMLMNPcAMccaUbTDQxryqbvvYW.jpg",
+      "title": "SPERMWORLD",
+      "year": 2024
+    },
     "Some Kind of Heaven": {
       "id": 638741,
       "poster": "/4L0OAHeo2B413QKK5HRiWMzdKUy.jpg",
@@ -575,13 +581,29 @@
       "title": "The Odyssey",
       "year": 2026
     },
-    "Borat": null,
+    "Borat": {
+      "id": 496,
+      "poster": "/7g9kBHMN2KTr5KUf8aen187Mdn.jpg",
+      "title": "Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan",
+      "year": 2006
+    },
     "Maddie's Secret": {
       "id": 1517868,
       "poster": "/vADal7sH7E9xFr4w2k4V3EPSzF6.jpg",
       "title": "Maddie's Secret",
       "year": 2026
+    },
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
     }
   },
-  "spotifyEpisodeId": "6WHtE1DINVfs6p3uI4hN1M"
+  "spotifyEpisodeId": "6WHtE1DINVfs6p3uI4hN1M",
+  "tmdbOverrides": {
+    "Spermworld": 1177076,
+    "Borat": 496,
+    "Dune: Part Three": 1170608
+  }
 }

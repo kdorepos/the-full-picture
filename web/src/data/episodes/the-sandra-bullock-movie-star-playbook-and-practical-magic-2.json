@@ -223,7 +223,7 @@
       "films": [
         "The Witches of Eastwick",
         "The Craft",
-        "Sisterhood of the Traveling Pants",
+        "The Sisterhood of the Traveling Pants",
         "The Devil Wears Prada",
         "The Devil Wears Prada 2",
         "Saving Mr. Banks",
@@ -241,8 +241,8 @@
         "Verity",
         "Resident Evil",
         "Dune",
-        "Dinger",
-        "Prime Time",
+        "Digger",
+        "Primetime",
         "X-Men"
       ]
     },
@@ -300,7 +300,12 @@
     "The Cat in the Hat": 1117898,
     "Ocean's 8": 402900,
     "Blade": null,
-    "Prime Time": null
+    "River": 1520592,
+    "Woman Unknown": 1511780,
+    "Oasis: Supersonic": 412924,
+    "The Sisterhood of the Traveling Pants": 9779,
+    "Digger": 1248832,
+    "Primetime": 1375441
   },
   "tmdb": {
     "I Play Rocky": {
@@ -315,7 +320,12 @@
       "title": "Your Mother",
       "year": null
     },
-    "Woman Unknown": null,
+    "Woman Unknown": {
+      "id": 1511780,
+      "poster": "/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
+      "title": "Woman Unknown",
+      "year": 2027
+    },
     "Possible Love": {
       "id": 1483525,
       "poster": "/1ERGPNiKtnEcsvJS1ywsmqmcIDO.jpg",
@@ -522,10 +532,10 @@
       "year": 2025
     },
     "River": {
-      "id": 1756340,
-      "poster": null,
+      "id": 1520592,
+      "poster": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
       "title": "River",
-      "year": 2026
+      "year": 2027
     },
     "Love of Your Life": {
       "id": 1381078,
@@ -545,7 +555,12 @@
       "title": "Shut Up and Play the Hits",
       "year": 2012
     },
-    "Oasis: Supersonic": null,
+    "Oasis: Supersonic": {
+      "id": 412924,
+      "poster": "/gMHLEKTB22J212To1gSnundcIhH.jpg",
+      "title": "Supersonic",
+      "year": 2016
+    },
     "Creation Stories": {
       "id": 624793,
       "poster": "/2qjWOHYUjJhw5qe86Qk790vaegf.jpg",
@@ -564,7 +579,12 @@
       "title": "The Craft",
       "year": 1996
     },
-    "Sisterhood of the Traveling Pants": null,
+    "The Sisterhood of the Traveling Pants": {
+      "id": 9779,
+      "poster": "/wNshlUT6IZEz2AF3iZrlb2mX0pR.jpg",
+      "title": "The Sisterhood of the Traveling Pants",
+      "year": 2005
+    },
     "The Devil Wears Prada": {
       "id": 350,
       "poster": "/8912AsVuS7Sj915apArUFbv6F9L.jpg",
@@ -637,8 +657,18 @@
       "title": "Dune",
       "year": 2021
     },
-    "Dinger": null,
-    "Prime Time": null,
+    "Digger": {
+      "id": 1248832,
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "title": "Digger",
+      "year": 2026
+    },
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "title": "Primetime",
+      "year": 2026
+    },
     "X-Men": {
       "id": 36657,
       "poster": "/bRDAc4GogyS9ci3ow7UnInOcriN.jpg",

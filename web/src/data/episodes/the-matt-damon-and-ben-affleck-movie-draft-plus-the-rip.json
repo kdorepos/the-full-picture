@@ -226,6 +226,13 @@
         "Side Effects",
         "Unsane"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "The Odyssey",
+        "Project Hail Mary"
+      ]
     }
   ],
   "excluded": {
@@ -243,7 +250,10 @@
     ]
   },
   "tmdbOverrides": {
-    "The Uprising": 977942
+    "The Uprising": 977942,
+    "Super Mario Bros. Galaxy": 1226863,
+    "The Odyssey": 1368337,
+    "Project Hail Mary": 687163
   },
   "tmdb": {
     "Armageddon": {
@@ -540,7 +550,12 @@
       "title": "The Bride!",
       "year": 2026
     },
-    "Super Mario Bros. Galaxy": null,
+    "Super Mario Bros. Galaxy": {
+      "id": 1226863,
+      "poster": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+      "title": "The Super Mario Galaxy Movie",
+      "year": 2026
+    },
     "Scream 7": {
       "id": 1159559,
       "poster": "/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
@@ -654,6 +669,18 @@
       "poster": "/wdaUssQhZDOgegkJZx7NfY75HRX.jpg",
       "title": "Unsane",
       "year": 2018
+    },
+    "The Odyssey": {
+      "id": 1368337,
+      "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "title": "The Odyssey",
+      "year": 2026
+    },
+    "Project Hail Mary": {
+      "id": 687163,
+      "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "title": "Project Hail Mary",
+      "year": 2026
     }
   }
 }

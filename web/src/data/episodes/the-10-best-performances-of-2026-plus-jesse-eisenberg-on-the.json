@@ -66,10 +66,10 @@
           "note": "No. 7. Antonio Banderas as a Bourdain-world chef; sincerity with an outer shell of frustration. A potential hack part he transforms."
         },
         {
-          "title": "Prime Time",
+          "title": "Primetime",
           "year": 2026,
           "by": "Amanda Dobbins",
-          "note": "No. 6. Merritt Weaver, grounded evil and the most normal person in the film, opposite Pattinson; 'I can make this work.'"
+          "note": "No. 6. Merritt Wever, grounded evil and the most normal person in the film, opposite Pattinson; 'I can make this work.'"
         },
         {
           "title": "Is God Is",
@@ -84,10 +84,10 @@
           "note": "No. 5. Edward Norton, the suspiciously open, vulnerable one of four; the fireman speech plus a sly house-tour seduction."
         },
         {
-          "title": "Mirrors No. 3",
+          "title": "Miroirs No. 3",
           "year": 2025,
           "by": "Sean Fennessey",
-          "note": "No. 5. Paula Beer and Barbara Allen in Christian Petzold's quiet two-hander; Allen especially."
+          "note": "No. 5. Paula Beer and Barbara Auer in Christian Petzold's quiet two-hander; Auer especially."
         },
         {
           "title": "Disclosure Day",
@@ -126,7 +126,7 @@
           "note": "No. 2. Elizabeth Debicki as Karen Crosby, anchoring the Tarantino-scripted, Fincher film; a sly attempted romance."
         },
         {
-          "title": "Prime Time",
+          "title": "Primetime",
           "year": 2026,
           "by": "Amanda Dobbins",
           "note": "No. 1. Robert Pattinson across all of 2026: Prime Time (her favorite), The Odyssey, The Drama, and Dune Part Three. Charisma plus weirdness, a true movie star."
@@ -276,7 +276,7 @@
       "group": "On Obama's 2026 list",
       "films": [
         "Club Kid",
-        "Wild Horse 9",
+        "Wild Horse Nine",
         "Once Upon a Time in Harlem",
         "You Can See Everything",
         "Elsinore",
@@ -284,7 +284,8 @@
         "Project Hail Mary",
         "The Odyssey",
         "The Mandalorian and Grogu",
-        "The Christopher's Blue Heron"
+        "The Christophers",
+        "Blue Heron"
       ]
     },
     {
@@ -350,7 +351,7 @@
         "Pillion",
         "Marty Supreme",
         "Bitter Christmas",
-        "Mosquito Ball"
+        "The Mosquito Bowl"
       ]
     }
   ],
@@ -387,7 +388,13 @@
   "tmdbOverrides": {
     "Nova": null,
     "Ghost Rider": 1738010,
-    "Safe": 32646
+    "Safe": 32646,
+    "Primetime": 1375441,
+    "The Christophers": 1400357,
+    "Blue Heron": 1184941,
+    "Miroirs No. 3": 1178602,
+    "Wild Horse Nine": 891621,
+    "The Mosquito Bowl": 1458300
   },
   "tmdb": {
     "The Drama": {
@@ -438,11 +445,11 @@
       "title": "Tony",
       "year": 2026
     },
-    "Prime Time": {
-      "id": 761380,
-      "poster": "/pUenA1PMOQLuq5CGlxBNSwOgI1N.jpg",
-      "title": "Prime time",
-      "year": null
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "title": "Primetime",
+      "year": 2026
     },
     "Is God Is": {
       "id": 1380316,
@@ -456,7 +463,12 @@
       "title": "The Invite",
       "year": 2026
     },
-    "Mirrors No. 3": null,
+    "Miroirs No. 3": {
+      "id": 1178602,
+      "poster": "/eGIcN5rKzULEQAOQuNImOe2hK64.jpg",
+      "title": "Miroirs No. 3",
+      "year": 2025
+    },
     "Disclosure Day": {
       "id": 1275779,
       "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
@@ -601,7 +613,12 @@
       "title": "Club Kid",
       "year": 2026
     },
-    "Wild Horse 9": null,
+    "Wild Horse Nine": {
+      "id": 891621,
+      "poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "title": "Wild Horse Nine",
+      "year": 2026
+    },
     "Once Upon a Time in Harlem": {
       "id": 1596300,
       "poster": "/ghtVQdCwRJCJzP9Q2AeapDJcdcm.jpg",
@@ -644,7 +661,6 @@
       "title": "The Mandalorian and Grogu",
       "year": 2026
     },
-    "The Christopher's Blue Heron": null,
     "Artificial": {
       "id": 1492198,
       "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
@@ -940,7 +956,24 @@
       "title": "Bitter Christmas",
       "year": 2026
     },
-    "Mosquito Ball": null
+    "The Mosquito Bowl": {
+      "id": 1458300,
+      "poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "title": "The Mosquito Bowl",
+      "year": 2026
+    },
+    "The Christophers": {
+      "id": 1400357,
+      "poster": "/s6oUrGMNl8hVh7fn0O8oF2rHwrM.jpg",
+      "title": "The Christophers",
+      "year": 2026
+    },
+    "Blue Heron": {
+      "id": 1184941,
+      "poster": "/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
+      "title": "Blue Heron",
+      "year": 2026
+    }
   },
   "spotifyEpisodeId": "7eBIbKuRCJ2KgEyuaRj795"
 }

@@ -78,7 +78,7 @@
       "group": "Movie news",
       "films": [
         "Jack of Spades",
-        "The Adventures of Cliff Booth",
+        "The Further Mis-Adventures of Cliff Booth",
         "The Odyssey",
         "The Tragedy of Macbeth",
         "The Ballad of Buster Scruggs"
@@ -260,7 +260,12 @@
       "title": "Jack of Spades",
       "year": null
     },
-    "The Adventures of Cliff Booth": null,
+    "The Further Mis-Adventures of Cliff Booth": {
+      "id": 1457866,
+      "poster": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026
+    },
     "The Odyssey": {
       "id": 1368337,
       "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
@@ -363,7 +368,12 @@
       "title": "The Ox-Bow Incident",
       "year": 1943
     },
-    "The Only Living Pickpocket": null,
+    "The Only Living Pickpocket": {
+      "id": 1458099,
+      "poster": "/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+      "title": "The Only Living Pickpocket in New York",
+      "year": 2026
+    },
     "The Land Before Time": {
       "id": 12144,
       "poster": "/7phV1ETZnQrLsEeuk4hNeceEl25.jpg",
@@ -383,5 +393,9 @@
       "year": 2026
     }
   },
-  "spotifyEpisodeId": "0vI056DtWPbss9EU9XBEWc"
+  "spotifyEpisodeId": "0vI056DtWPbss9EU9XBEWc",
+  "tmdbOverrides": {
+    "The Further Mis-Adventures of Cliff Booth": 1457866,
+    "The Only Living Pickpocket": 1458099
+  }
 }

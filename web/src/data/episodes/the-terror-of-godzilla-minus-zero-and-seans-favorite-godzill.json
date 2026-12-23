@@ -214,7 +214,7 @@
       "films": [
         "Wild Horse Nine",
         "Wildwood",
-        "Ramayana",
+        "Ramayana: Rise of a Legend",
         "Drummer Boy",
         "Nuremberg",
         "Hershey"
@@ -282,7 +282,7 @@
   },
   "tmdbOverrides": {
     "King Kong": 244,
-    "Ramayana": null
+    "Ramayana: Rise of a Legend": 656908
   },
   "tmdb": {
     "Supergirl": {
@@ -501,7 +501,12 @@
       "title": "Wildwood",
       "year": 2026
     },
-    "Ramayana": null,
+    "Ramayana: Rise of a Legend": {
+      "id": 656908,
+      "poster": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "title": "Ramayana: Rise of a Legend",
+      "year": 2026
+    },
     "Drummer Boy": {
       "id": 1697911,
       "poster": "/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",

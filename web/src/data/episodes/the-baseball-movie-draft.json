@@ -294,7 +294,9 @@
     "Bang the Drum Slowly": 42459,
     "The Scout": 35233,
     "Knuckleball": 111174,
-    "War of the Worlds": 74
+    "War of the Worlds": 74,
+    "Sugar": 17003,
+    "National Lampoon's Barely Legal": 15276
   },
   "tmdb": {
     "Bull Durham": {
@@ -381,7 +383,12 @@
       "title": "Everybody Wants Some!!",
       "year": 2016
     },
-    "Sugar": null,
+    "Sugar": {
+      "id": 17003,
+      "poster": "/ldiKnTAt8pBB3rY6HQI4QZt6r7n.jpg",
+      "title": "Sugar",
+      "year": 2008
+    },
     "Rookie of the Year": {
       "id": 21845,
       "poster": "/9If8XnhBdEbQ2Q0ggAQC92CptjU.jpg",
@@ -738,12 +745,17 @@
       "title": "Beethoven's 4th",
       "year": 2001
     },
-    "National Lampoon's Barely Legal": null,
+    "National Lampoon's Barely Legal": {
+      "id": 15276,
+      "poster": "/kvVGouqEuc3dqeUEyzzC2m6QRM4.jpg",
+      "title": "Barely Legal",
+      "year": 2003
+    },
     "Top Gun": {
       "id": 744,
       "poster": "/xUuHj3CgmZQ9P2cMaqQs4J0d4Zc.jpg",
       "title": "Top Gun",
-      "year": 1886
+      "year": 1986
     },
     "Cars": {
       "id": 920,

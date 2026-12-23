@@ -63,7 +63,7 @@
           "note": "Ken Russell restoration out this weekend; saved for the annual horror episode."
         },
         {
-          "title": "Whale Fall",
+          "title": "Whalefall",
           "year": 2026,
           "note": "Out this weekend, covered Monday."
         },
@@ -237,7 +237,12 @@
     ]
   },
   "tmdb": {
-    "The Chronicles of Narnia: The Magician's Nephew": null,
+    "The Chronicles of Narnia: The Magician's Nephew": {
+      "id": 1147572,
+      "poster": "/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "title": "Narnia: The Magician's Nephew",
+      "year": 2027
+    },
     "Barbie": {
       "id": 346698,
       "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
@@ -286,11 +291,11 @@
       "title": "The Devils",
       "year": 1971
     },
-    "Whale Fall": {
-      "id": 1635011,
-      "poster": null,
-      "title": "Whale Fall",
-      "year": null
+    "Whalefall": {
+      "id": 1255833,
+      "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "title": "Whalefall",
+      "year": 2026
     },
     "Sense and Sensibility": {
       "id": 1503762,
@@ -481,5 +486,9 @@
       "year": 2012
     }
   },
-  "spotifyEpisodeId": "0XwqS45hKQpYzHXuPCesLf"
+  "spotifyEpisodeId": "0XwqS45hKQpYzHXuPCesLf",
+  "tmdbOverrides": {
+    "Whalefall": 1255833,
+    "The Chronicles of Narnia: The Magician's Nephew": 1147572
+  }
 }

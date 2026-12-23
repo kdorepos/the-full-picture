@@ -3,7 +3,10 @@
   "title": "The ‘Barbie’ Freak-Out, Oscar Nominations Mailbag, and ‘The Zone of Interest’",
   "show": "The Big Picture",
   "network": "The Ringer",
-  "hosts": ["Sean Fennessey", "Amanda Dobbins"],
+  "hosts": [
+    "Sean Fennessey",
+    "Amanda Dobbins"
+  ],
   "published": "2024-01-26",
   "runtimeMin": 119,
   "format": "Sean and Amanda open on the Barbie Oscar-snub discourse — an all-time Amanda Hillary Clinton rant included — then run a long nominations mailbag with producer Bobby Wagner, detour into the greatest Best Picture lineups ever, file a Sundance dispatch, and close with a spoiler-heavy talk about The Zone of Interest.",
@@ -13,13 +16,41 @@
       "heading": "The ‘Barbie’ Freak-Out",
       "note": "the snub discourse, after the nominations",
       "films": [
-        { "title": "Barbie", "year": 2023, "note": "Eight nominations, but Gerwig missed director and Robbie missed actress — the snub that drove the week's discourse. Amanda's No. 2 of the year; she reads it as a Dark Knight-style moment where a beloved movie gets left out and the Academy eventually changes its rules." },
-        { "title": "The Dark Knight", "year": 2008, "note": "The comp: a big movie's Best Picture snub that reshaped how the Academy nominates. Poetic, they note, that this is the year Nolan finally gets his makeup call." },
-        { "title": "Oppenheimer", "year": 2023, "note": "The presumptive front-runner — 'Oppenheimer all the way down,' the way Succession swept TV." },
-        { "title": "Spider-Man: Across the Spider-Verse", "year": 2023, "note": "Sean's No. 2 of the year and a movie he had in his own Best Picture slate; an achievement he sees but doesn't respond to the way Amanda responds to Barbie." },
-        { "title": "Anatomy of a Fall", "year": 2023, "note": "Justine Triet nominated for director — a historic, contemporary, in-your-face film that's become the modern Academy's taste. The Sandra Hüller fancams, Amanda jokes, were all made by her." },
-        { "title": "Maestro", "year": 2023, "note": "A movie they admire with complicated feelings, now getting dinged harder than it deserves. Sean still rates the molar scene one of the year's best." },
-        { "title": "Poor Things", "year": 2023, "note": "The kind of nominee people now reserve January and February to catch up on." }
+        {
+          "title": "Barbie",
+          "year": 2023,
+          "note": "Eight nominations, but Gerwig missed director and Robbie missed actress — the snub that drove the week's discourse. Amanda's No. 2 of the year; she reads it as a Dark Knight-style moment where a beloved movie gets left out and the Academy eventually changes its rules."
+        },
+        {
+          "title": "The Dark Knight",
+          "year": 2008,
+          "note": "The comp: a big movie's Best Picture snub that reshaped how the Academy nominates. Poetic, they note, that this is the year Nolan finally gets his makeup call."
+        },
+        {
+          "title": "Oppenheimer",
+          "year": 2023,
+          "note": "The presumptive front-runner — 'Oppenheimer all the way down,' the way Succession swept TV."
+        },
+        {
+          "title": "Spider-Man: Across the Spider-Verse",
+          "year": 2023,
+          "note": "Sean's No. 2 of the year and a movie he had in his own Best Picture slate; an achievement he sees but doesn't respond to the way Amanda responds to Barbie."
+        },
+        {
+          "title": "Anatomy of a Fall",
+          "year": 2023,
+          "note": "Justine Triet nominated for director — a historic, contemporary, in-your-face film that's become the modern Academy's taste. The Sandra Hüller fancams, Amanda jokes, were all made by her."
+        },
+        {
+          "title": "Maestro",
+          "year": 2023,
+          "note": "A movie they admire with complicated feelings, now getting dinged harder than it deserves. Sean still rates the molar scene one of the year's best."
+        },
+        {
+          "title": "Poor Things",
+          "year": 2023,
+          "note": "The kind of nominee people now reserve January and February to catch up on."
+        }
       ]
     },
     {
@@ -27,25 +58,101 @@
       "heading": "The Oscar Nominations Mailbag",
       "note": "listener questions, with producer Bobby Wagner",
       "films": [
-        { "title": "Parasite", "year": 2019, "note": "The last genuinely shocking win — Bong's director upset, then Best Picture. Also the crux of the international-feature question: if it can win both, why does the category still exist?" },
-        { "title": "Moonlight", "year": 2016, "note": "The other memorable surprise, over La La Land — and a small company (A24) that changed Hollywood." },
-        { "title": "La La Land", "year": 2016, "note": "The behemoth that got upset — the template for a surprise that sticks." },
-        { "title": "The Iron Claw", "year": 2023, "note": "The most-asked question in the bag: how did it get zero nominations? Sean's answer — a mid-December release, no festival premiere, and A24 betting on Past Lives and Zone of Interest instead. A 'middle movie' that never got the Rain Man path through the system." },
-        { "title": "Rain Man", "year": 1988, "note": "The middle movie that became a blockbuster because the industry celebrated it — the arc Iron Claw never got to take." },
-        { "title": "The Taste of Things", "year": 2023, "note": "France picked it over Anatomy of a Fall for international feature on a 4–3 vote — an old-guard, classically composed choice, the subject of a Variety piece Amanda cites." },
-        { "title": "American Symphony", "year": 2023, "note": "Cited as Obama's 'snub' — one song nomination for the Jon Batiste documentary." },
-        { "title": "Babette's Feast", "year": 1987, "note": "The reference point for the stately, elegant tradition The Taste of Things belongs to." },
-        { "title": "Saltburn", "year": 2023, "note": "The Academy-ratio question's exhibit A — Kevin Porter's two-star review comparing 1.37:1 to early-2000s TV shooting widescreen to look important. Also, they argue, boxier framing that plays better on Instagram." },
-        { "title": "Asteroid City", "year": 2023, "note": "Named in the Academy-ratio-aissance question." },
-        { "title": "The Grand Budapest Hotel", "year": 2014, "note": "The post-Budapest trend: Academy ratio as a signal a movie is 'not like the other girls.'" },
-        { "title": "Ida", "year": 2013, "note": "Sean's counter-argument — a small, confined film the boxy format actually serves." },
-        { "title": "American Honey", "year": 2016, "note": "Another case where the ratio fits a smaller, more intimate story." },
-        { "title": "Elephant", "year": 2003, "note": "Gus Van Sant's school-shooting film — the kind of confined subject that earns the format." },
-        { "title": "Nyad", "year": 2023, "note": "The Netflix-campaigning question — Annette Bening's nod as evidence of a very good awards team, not of an easier-to-stream advantage." },
-        { "title": "Mission: Impossible - Dead Reckoning Part One", "year": 2023, "note": "The stunts-recognition question — Sean only just learned the franchise had never been nominated, not even in sound. A launchpad for a long tangent about the NFL and NBA rules committees." },
-        { "title": "Guardians of the Galaxy", "year": 2014, "note": "Amanda's route to a Bradley Cooper Oscar: bring back Rocket Raccoon. Then remembers Gunn is at DC now." },
-        { "title": "Beauty and the Beast", "year": 1991, "note": "The animated Best Picture precedent, and the kind of undeniable classic that could crack a Big Five category again." },
-        { "title": "Guillermo del Toro's Pinocchio", "year": 2022, "note": "Sean liked it, but not the animated feature that will finally break through to the big categories." }
+        {
+          "title": "Parasite",
+          "year": 2019,
+          "note": "The last genuinely shocking win — Bong's director upset, then Best Picture. Also the crux of the international-feature question: if it can win both, why does the category still exist?"
+        },
+        {
+          "title": "Moonlight",
+          "year": 2016,
+          "note": "The other memorable surprise, over La La Land — and a small company (A24) that changed Hollywood."
+        },
+        {
+          "title": "La La Land",
+          "year": 2016,
+          "note": "The behemoth that got upset — the template for a surprise that sticks."
+        },
+        {
+          "title": "The Iron Claw",
+          "year": 2023,
+          "note": "The most-asked question in the bag: how did it get zero nominations? Sean's answer — a mid-December release, no festival premiere, and A24 betting on Past Lives and Zone of Interest instead. A 'middle movie' that never got the Rain Man path through the system."
+        },
+        {
+          "title": "Rain Man",
+          "year": 1988,
+          "note": "The middle movie that became a blockbuster because the industry celebrated it — the arc Iron Claw never got to take."
+        },
+        {
+          "title": "The Taste of Things",
+          "year": 2023,
+          "note": "France picked it over Anatomy of a Fall for international feature on a 4–3 vote — an old-guard, classically composed choice, the subject of a Variety piece Amanda cites."
+        },
+        {
+          "title": "American Symphony",
+          "year": 2023,
+          "note": "Cited as Obama's 'snub' — one song nomination for the Jon Batiste documentary."
+        },
+        {
+          "title": "Babette's Feast",
+          "year": 1987,
+          "note": "The reference point for the stately, elegant tradition The Taste of Things belongs to."
+        },
+        {
+          "title": "Saltburn",
+          "year": 2023,
+          "note": "The Academy-ratio question's exhibit A — Kevin Porter's two-star review comparing 1.37:1 to early-2000s TV shooting widescreen to look important. Also, they argue, boxier framing that plays better on Instagram."
+        },
+        {
+          "title": "Asteroid City",
+          "year": 2023,
+          "note": "Named in the Academy-ratio-aissance question."
+        },
+        {
+          "title": "The Grand Budapest Hotel",
+          "year": 2014,
+          "note": "The post-Budapest trend: Academy ratio as a signal a movie is 'not like the other girls.'"
+        },
+        {
+          "title": "Ida",
+          "year": 2013,
+          "note": "Sean's counter-argument — a small, confined film the boxy format actually serves."
+        },
+        {
+          "title": "American Honey",
+          "year": 2016,
+          "note": "Another case where the ratio fits a smaller, more intimate story."
+        },
+        {
+          "title": "Elephant",
+          "year": 2003,
+          "note": "Gus Van Sant's school-shooting film — the kind of confined subject that earns the format."
+        },
+        {
+          "title": "Nyad",
+          "year": 2023,
+          "note": "The Netflix-campaigning question — Annette Bening's nod as evidence of a very good awards team, not of an easier-to-stream advantage."
+        },
+        {
+          "title": "Mission: Impossible - Dead Reckoning Part One",
+          "year": 2023,
+          "note": "The stunts-recognition question — Sean only just learned the franchise had never been nominated, not even in sound. A launchpad for a long tangent about the NFL and NBA rules committees."
+        },
+        {
+          "title": "Guardians of the Galaxy",
+          "year": 2014,
+          "note": "Amanda's route to a Bradley Cooper Oscar: bring back Rocket Raccoon. Then remembers Gunn is at DC now."
+        },
+        {
+          "title": "Beauty and the Beast",
+          "year": 1991,
+          "note": "The animated Best Picture precedent, and the kind of undeniable classic that could crack a Big Five category again."
+        },
+        {
+          "title": "Guillermo del Toro's Pinocchio",
+          "year": 2022,
+          "note": "Sean liked it, but not the animated feature that will finally break through to the big categories."
+        }
       ]
     },
     {
@@ -53,82 +160,346 @@
       "heading": "The Greatest Best Picture Lineups",
       "note": "Grace's question, answered at length",
       "films": [
-        { "title": "The Godfather Part II", "year": 1974, "note": "Sean's 1975 ceremony (films of 1974) — the run he argues has to come first." },
-        { "title": "Chinatown", "year": 1974 },
-        { "title": "The Conversation", "year": 1974 },
-        { "title": "Lenny", "year": 1974 },
-        { "title": "The Towering Inferno", "year": 1974 },
-        { "title": "One Flew Over the Cuckoo's Nest", "year": 1975, "note": "The 1976 ceremony (films of 1975) — 'this is the one everyone points to.' Sean's teenage proof the Oscars were cool." },
-        { "title": "Barry Lyndon", "year": 1975 },
-        { "title": "Dog Day Afternoon", "year": 1975 },
-        { "title": "Jaws", "year": 1975 },
-        { "title": "Nashville", "year": 1975 },
-        { "title": "Rocky", "year": 1976, "note": "The 1977 ceremony — Rocky over the rest, back when it was only five nominees." },
-        { "title": "All the President's Men", "year": 1976 },
-        { "title": "Bound for Glory", "year": 1976 },
-        { "title": "Network", "year": 1976 },
-        { "title": "Taxi Driver", "year": 1976 },
-        { "title": "In the Heat of the Night", "year": 1967, "note": "The 1968 ceremony — the year of Pictures at a Revolution." },
-        { "title": "Bonnie and Clyde", "year": 1967 },
-        { "title": "Doctor Dolittle", "year": 1967, "note": "The 'why not' of the bunch." },
-        { "title": "The Graduate", "year": 1967 },
-        { "title": "Guess Who's Coming to Dinner", "year": 1967 },
-        { "title": "Forrest Gump", "year": 1994, "note": "The 1995 ceremony — the 'weak one,' though only in hindsight; Sean's about to do a live Forrest Gump Rewatchables." },
-        { "title": "Four Weddings and a Funeral", "year": 1994, "note": "Amanda calls it a forever movie; Sean is not so sure." },
-        { "title": "Pulp Fiction", "year": 1994, "note": "A forever movie, no argument." },
-        { "title": "Quiz Show", "year": 1994, "note": "The one that's fallen away — a pre-Sorkin 'humans talking in rooms' movie Sean always liked." },
-        { "title": "The Shawshank Redemption", "year": 1994, "note": "The other forever movie of the year." },
-        { "title": "Gone with the Wind", "year": 1939, "note": "Winner of 1939, which Sean calls arguably the single best movie year ever — only the 12th time they gave out the awards." },
-        { "title": "Dark Victory", "year": 1939, "note": "The Bette Davis film — 'an excellent movie.'" },
-        { "title": "Goodbye, Mr. Chips", "year": 1939, "note": "'Which is okay.'" },
-        { "title": "Love Affair", "year": 1939, "note": "Leo McCarey's 'phenomenal film.'" },
-        { "title": "Mr. Smith Goes to Washington", "year": 1939 },
-        { "title": "Ninotchka", "year": 1939 },
-        { "title": "Of Mice and Men", "year": 1939, "note": "Lewis Milestone's adaptation — 'really good.'" },
-        { "title": "Stagecoach", "year": 1939, "note": "Introduced the world to John Wayne via John Ford." },
-        { "title": "The Wizard of Oz", "year": 1939 },
-        { "title": "Wuthering Heights", "year": 1939, "note": "William Wyler's film." },
-        { "title": "How Green Was My Valley", "year": 1941, "note": "The 1942 ceremony — famously beat Citizen Kane." },
-        { "title": "Citizen Kane", "year": 1941, "note": "Nominated, and defeated." },
-        { "title": "Blossoms in the Dust", "year": 1941 },
-        { "title": "Here Comes Mr. Jordan", "year": 1941 },
-        { "title": "Hold Back the Dawn", "year": 1941 },
-        { "title": "The Little Foxes", "year": 1941 },
-        { "title": "The Maltese Falcon", "year": 1941 },
-        { "title": "One Foot in Heaven", "year": 1941 },
-        { "title": "Sergeant York", "year": 1941 },
-        { "title": "Suspicion", "year": 1941, "note": "Alfred Hitchcock's film." },
-        { "title": "The Silence of the Lambs", "year": 1991, "note": "The 1992 ceremony — the last big sweep of the top categories." },
-        { "title": "Bugsy", "year": 1991, "note": "'Weird movie. I like it.' Sean's Warren Beatty era." },
-        { "title": "JFK", "year": 1991, "note": "'Masterful.'" },
-        { "title": "The Prince of Tides", "year": 1991, "note": "Sean's underrated pick — the Pat Conroy novel; Conroy was a family friend who wrote it in their shared Atlanta garage." },
-        { "title": "Schindler's List", "year": 1993, "note": "The 1994 lineup Sean rates just under the Pulp Fiction year." },
-        { "title": "The Fugitive", "year": 1993 },
-        { "title": "In the Name of the Father", "year": 1993 },
-        { "title": "The Piano", "year": 1993 },
-        { "title": "The Remains of the Day", "year": 1993 },
-        { "title": "Braveheart", "year": 1995, "note": "The 1996 winner — not Sean's favorite year, but Amanda defends Sense and Sensibility as a masterpiece." },
-        { "title": "Apollo 13", "year": 1995 },
-        { "title": "Babe", "year": 1995, "note": "'Which everyone loves.'" },
-        { "title": "Il Postino", "year": 1995, "note": "'Not so much.'" },
-        { "title": "Sense and Sensibility", "year": 1995, "note": "Amanda's hill to die on." },
-        { "title": "No Country for Old Men", "year": 2007, "note": "The 2008 lineup — 'very, very good.'" },
-        { "title": "Atonement", "year": 2007, "note": "Amanda loves it; Sean thinks it a noble effort at an impossible adaptation." },
-        { "title": "Juno", "year": 2007, "note": "Sean's holdout — insists it doesn't hold up; Bobby, born-adjacent to its release, disagrees." },
-        { "title": "Michael Clayton", "year": 2007 },
-        { "title": "There Will Be Blood", "year": 2007 },
-        { "title": "The Shape of Water", "year": 2017, "note": "The 2018 winner — 'a great year.'" },
-        { "title": "Call Me by Your Name", "year": 2017 },
-        { "title": "Darkest Hour", "year": 2017 },
-        { "title": "Dunkirk", "year": 2017 },
-        { "title": "Get Out", "year": 2017 },
-        { "title": "Lady Bird", "year": 2017 },
-        { "title": "Phantom Thread", "year": 2017 },
-        { "title": "The Post", "year": 2017 },
-        { "title": "Three Billboards Outside Ebbing, Missouri", "year": 2017 },
-        { "title": "Ford v Ferrari", "year": 2019, "note": "Bobby's grievance — glossed over in the 2019 talk despite Sean's two hours in James Mangold's office." },
-        { "title": "Jojo Rabbit", "year": 2019, "note": "The dent in an otherwise strong 2019." },
-        { "title": "Joker", "year": 2019, "note": "Sean likes it, but isn't sure it had to be a Best Picture nominee." }
+        {
+          "title": "The Godfather Part II",
+          "year": 1974,
+          "note": "Sean's 1975 ceremony (films of 1974) — the run he argues has to come first."
+        },
+        {
+          "title": "Chinatown",
+          "year": 1974
+        },
+        {
+          "title": "The Conversation",
+          "year": 1974
+        },
+        {
+          "title": "Lenny",
+          "year": 1974
+        },
+        {
+          "title": "The Towering Inferno",
+          "year": 1974
+        },
+        {
+          "title": "One Flew Over the Cuckoo's Nest",
+          "year": 1975,
+          "note": "The 1976 ceremony (films of 1975) — 'this is the one everyone points to.' Sean's teenage proof the Oscars were cool."
+        },
+        {
+          "title": "Barry Lyndon",
+          "year": 1975
+        },
+        {
+          "title": "Dog Day Afternoon",
+          "year": 1975
+        },
+        {
+          "title": "Jaws",
+          "year": 1975
+        },
+        {
+          "title": "Nashville",
+          "year": 1975
+        },
+        {
+          "title": "Rocky",
+          "year": 1976,
+          "note": "The 1977 ceremony — Rocky over the rest, back when it was only five nominees."
+        },
+        {
+          "title": "All the President's Men",
+          "year": 1976
+        },
+        {
+          "title": "Bound for Glory",
+          "year": 1976
+        },
+        {
+          "title": "Network",
+          "year": 1976
+        },
+        {
+          "title": "Taxi Driver",
+          "year": 1976
+        },
+        {
+          "title": "In the Heat of the Night",
+          "year": 1967,
+          "note": "The 1968 ceremony — the year of Pictures at a Revolution."
+        },
+        {
+          "title": "Bonnie and Clyde",
+          "year": 1967
+        },
+        {
+          "title": "Doctor Dolittle",
+          "year": 1967,
+          "note": "The 'why not' of the bunch."
+        },
+        {
+          "title": "The Graduate",
+          "year": 1967
+        },
+        {
+          "title": "Guess Who's Coming to Dinner",
+          "year": 1967
+        },
+        {
+          "title": "Forrest Gump",
+          "year": 1994,
+          "note": "The 1995 ceremony — the 'weak one,' though only in hindsight; Sean's about to do a live Forrest Gump Rewatchables."
+        },
+        {
+          "title": "Four Weddings and a Funeral",
+          "year": 1994,
+          "note": "Amanda calls it a forever movie; Sean is not so sure."
+        },
+        {
+          "title": "Pulp Fiction",
+          "year": 1994,
+          "note": "A forever movie, no argument."
+        },
+        {
+          "title": "Quiz Show",
+          "year": 1994,
+          "note": "The one that's fallen away — a pre-Sorkin 'humans talking in rooms' movie Sean always liked."
+        },
+        {
+          "title": "The Shawshank Redemption",
+          "year": 1994,
+          "note": "The other forever movie of the year."
+        },
+        {
+          "title": "Gone with the Wind",
+          "year": 1939,
+          "note": "Winner of 1939, which Sean calls arguably the single best movie year ever — only the 12th time they gave out the awards."
+        },
+        {
+          "title": "Dark Victory",
+          "year": 1939,
+          "note": "The Bette Davis film — 'an excellent movie.'"
+        },
+        {
+          "title": "Goodbye, Mr. Chips",
+          "year": 1939,
+          "note": "'Which is okay.'"
+        },
+        {
+          "title": "Love Affair",
+          "year": 1939,
+          "note": "Leo McCarey's 'phenomenal film.'"
+        },
+        {
+          "title": "Mr. Smith Goes to Washington",
+          "year": 1939
+        },
+        {
+          "title": "Ninotchka",
+          "year": 1939
+        },
+        {
+          "title": "Of Mice and Men",
+          "year": 1939,
+          "note": "Lewis Milestone's adaptation — 'really good.'"
+        },
+        {
+          "title": "Stagecoach",
+          "year": 1939,
+          "note": "Introduced the world to John Wayne via John Ford."
+        },
+        {
+          "title": "The Wizard of Oz",
+          "year": 1939
+        },
+        {
+          "title": "Wuthering Heights",
+          "year": 1939,
+          "note": "William Wyler's film."
+        },
+        {
+          "title": "How Green Was My Valley",
+          "year": 1941,
+          "note": "The 1942 ceremony — famously beat Citizen Kane."
+        },
+        {
+          "title": "Citizen Kane",
+          "year": 1941,
+          "note": "Nominated, and defeated."
+        },
+        {
+          "title": "Blossoms in the Dust",
+          "year": 1941
+        },
+        {
+          "title": "Here Comes Mr. Jordan",
+          "year": 1941
+        },
+        {
+          "title": "Hold Back the Dawn",
+          "year": 1941
+        },
+        {
+          "title": "The Little Foxes",
+          "year": 1941
+        },
+        {
+          "title": "The Maltese Falcon",
+          "year": 1941
+        },
+        {
+          "title": "One Foot in Heaven",
+          "year": 1941
+        },
+        {
+          "title": "Sergeant York",
+          "year": 1941
+        },
+        {
+          "title": "Suspicion",
+          "year": 1941,
+          "note": "Alfred Hitchcock's film."
+        },
+        {
+          "title": "The Silence of the Lambs",
+          "year": 1991,
+          "note": "The 1992 ceremony — the last big sweep of the top categories."
+        },
+        {
+          "title": "Bugsy",
+          "year": 1991,
+          "note": "'Weird movie. I like it.' Sean's Warren Beatty era."
+        },
+        {
+          "title": "JFK",
+          "year": 1991,
+          "note": "'Masterful.'"
+        },
+        {
+          "title": "The Prince of Tides",
+          "year": 1991,
+          "note": "Sean's underrated pick — the Pat Conroy novel; Conroy was a family friend who wrote it in their shared Atlanta garage."
+        },
+        {
+          "title": "Schindler's List",
+          "year": 1993,
+          "note": "The 1994 lineup Sean rates just under the Pulp Fiction year."
+        },
+        {
+          "title": "The Fugitive",
+          "year": 1993
+        },
+        {
+          "title": "In the Name of the Father",
+          "year": 1993
+        },
+        {
+          "title": "The Piano",
+          "year": 1993
+        },
+        {
+          "title": "The Remains of the Day",
+          "year": 1993
+        },
+        {
+          "title": "Braveheart",
+          "year": 1995,
+          "note": "The 1996 winner — not Sean's favorite year, but Amanda defends Sense and Sensibility as a masterpiece."
+        },
+        {
+          "title": "Apollo 13",
+          "year": 1995
+        },
+        {
+          "title": "Babe",
+          "year": 1995,
+          "note": "'Which everyone loves.'"
+        },
+        {
+          "title": "Il Postino",
+          "year": 1995,
+          "note": "'Not so much.'"
+        },
+        {
+          "title": "Sense and Sensibility",
+          "year": 1995,
+          "note": "Amanda's hill to die on."
+        },
+        {
+          "title": "No Country for Old Men",
+          "year": 2007,
+          "note": "The 2008 lineup — 'very, very good.'"
+        },
+        {
+          "title": "Atonement",
+          "year": 2007,
+          "note": "Amanda loves it; Sean thinks it a noble effort at an impossible adaptation."
+        },
+        {
+          "title": "Juno",
+          "year": 2007,
+          "note": "Sean's holdout — insists it doesn't hold up; Bobby, born-adjacent to its release, disagrees."
+        },
+        {
+          "title": "Michael Clayton",
+          "year": 2007
+        },
+        {
+          "title": "There Will Be Blood",
+          "year": 2007
+        },
+        {
+          "title": "The Shape of Water",
+          "year": 2017,
+          "note": "The 2018 winner — 'a great year.'"
+        },
+        {
+          "title": "Call Me by Your Name",
+          "year": 2017
+        },
+        {
+          "title": "Darkest Hour",
+          "year": 2017
+        },
+        {
+          "title": "Dunkirk",
+          "year": 2017
+        },
+        {
+          "title": "Get Out",
+          "year": 2017
+        },
+        {
+          "title": "Lady Bird",
+          "year": 2017
+        },
+        {
+          "title": "Phantom Thread",
+          "year": 2017
+        },
+        {
+          "title": "The Post",
+          "year": 2017
+        },
+        {
+          "title": "Three Billboards Outside Ebbing, Missouri",
+          "year": 2017
+        },
+        {
+          "title": "Ford v Ferrari",
+          "year": 2019,
+          "note": "Bobby's grievance — glossed over in the 2019 talk despite Sean's two hours in James Mangold's office."
+        },
+        {
+          "title": "Jojo Rabbit",
+          "year": 2019,
+          "note": "The dent in an otherwise strong 2019."
+        },
+        {
+          "title": "Joker",
+          "year": 2019,
+          "note": "Sean likes it, but isn't sure it had to be a Best Picture nominee."
+        }
       ]
     },
     {
@@ -136,26 +507,106 @@
       "heading": "The Debut, Breakthrough, and Swap Ballots",
       "note": "hypothetical categories, and one acting nominee swapped per category",
       "films": [
-        { "title": "Past Lives", "year": 2023, "note": "Both hosts' No. 1 debut — Celine Song. Also the source of a breakthrough (Teo Yoo) and a should-have-been nominee (Greta Lee)." },
-        { "title": "Talk to Me", "year": 2022, "note": "The Philippou brothers on Amanda's debut ballot." },
-        { "title": "They Cloned Tyrone", "year": 2023, "note": "Juel Taylor — Amanda's 'good one.'" },
-        { "title": "Rye Lane", "year": 2023, "note": "Raine Allen-Miller — on both debut ballots." },
-        { "title": "Creed III", "year": 2023, "note": "Michael B. Jordan's directing debut — released too early and, after the Jonathan Majors story, near memory-holed; Sean thought Jordan a better director than performer here." },
-        { "title": "American Fiction", "year": 2023, "note": "Cord Jefferson's debut — five nominations, and a face Sean would love to see at the podium." },
-        { "title": "Earth Mama", "year": 2023, "note": "Savannah Leaf — on the long list." },
-        { "title": "Fair Play", "year": 2023, "note": "Chloe Domont's debut." },
-        { "title": "Bottoms", "year": 2023, "note": "Marshawn Lynch as a breakthrough." },
-        { "title": "Are You There God? It's Me, Margaret.", "year": 2023, "note": "Abby Ryder Fortson as a breakthrough." },
-        { "title": "Pacific Rim Uprising", "year": 2018, "note": "Dredged up to test whether Cailee Spaeny counts as a 'debut' — she doesn't break through here." },
-        { "title": "Pacific Rim", "year": 2013, "note": "The original, for the record." },
-        { "title": "A Thousand and One", "year": 2023, "note": "Amanda's swap: Teyana Taylor in for Annette Bening — one of her favorite movies of the year." },
-        { "title": "Blackberry", "year": 2023, "note": "Glenn Howerton for supporting actor — a bigness both hosts would take over Mark Ruffalo in Poor Things." },
-        { "title": "All of Us Strangers", "year": 2023, "note": "Amanda's supporting swap — Jamie Bell in Ruffalo's place." },
-        { "title": "Rustin", "year": 2023, "note": "The Colman Domingo debate — a by-the-numbers biopic role, though his nomination is historic; Sean would swap Andrew Scott in." },
-        { "title": "May December", "year": 2023, "note": "Sean's supporting-actress swap — Rachel McAdams over Emily Blunt; and a shame about what happened to the film's awards run." },
-        { "title": "Killers of the Flower Moon", "year": 2023, "note": "Lily Gladstone's actress campaign hangs over the swap talk; Sean would put Julianne Moore in over America Ferrera." },
-        { "title": "The Devil Wears Prada", "year": 2006, "note": "What Emily Blunt should have been nominated for, per Amanda." },
-        { "title": "Mary Poppins Returns", "year": 2018, "note": "Blunt was 'actually very good in that,' they decide." }
+        {
+          "title": "Past Lives",
+          "year": 2023,
+          "note": "Both hosts' No. 1 debut — Celine Song. Also the source of a breakthrough (Teo Yoo) and a should-have-been nominee (Greta Lee)."
+        },
+        {
+          "title": "Talk to Me",
+          "year": 2022,
+          "note": "The Philippou brothers on Amanda's debut ballot."
+        },
+        {
+          "title": "They Cloned Tyrone",
+          "year": 2023,
+          "note": "Juel Taylor — Amanda's 'good one.'"
+        },
+        {
+          "title": "Rye Lane",
+          "year": 2023,
+          "note": "Raine Allen-Miller — on both debut ballots."
+        },
+        {
+          "title": "Creed III",
+          "year": 2023,
+          "note": "Michael B. Jordan's directing debut — released too early and, after the Jonathan Majors story, near memory-holed; Sean thought Jordan a better director than performer here."
+        },
+        {
+          "title": "American Fiction",
+          "year": 2023,
+          "note": "Cord Jefferson's debut — five nominations, and a face Sean would love to see at the podium."
+        },
+        {
+          "title": "Earth Mama",
+          "year": 2023,
+          "note": "Savannah Leaf — on the long list."
+        },
+        {
+          "title": "Fair Play",
+          "year": 2023,
+          "note": "Chloe Domont's debut."
+        },
+        {
+          "title": "Bottoms",
+          "year": 2023,
+          "note": "Marshawn Lynch as a breakthrough."
+        },
+        {
+          "title": "Are You There God? It's Me, Margaret.",
+          "year": 2023,
+          "note": "Abby Ryder Fortson as a breakthrough."
+        },
+        {
+          "title": "Pacific Rim Uprising",
+          "year": 2018,
+          "note": "Dredged up to test whether Cailee Spaeny counts as a 'debut' — she doesn't break through here."
+        },
+        {
+          "title": "Pacific Rim",
+          "year": 2013,
+          "note": "The original, for the record."
+        },
+        {
+          "title": "A Thousand and One",
+          "year": 2023,
+          "note": "Amanda's swap: Teyana Taylor in for Annette Bening — one of her favorite movies of the year."
+        },
+        {
+          "title": "Blackberry",
+          "year": 2023,
+          "note": "Glenn Howerton for supporting actor — a bigness both hosts would take over Mark Ruffalo in Poor Things."
+        },
+        {
+          "title": "All of Us Strangers",
+          "year": 2023,
+          "note": "Amanda's supporting swap — Jamie Bell in Ruffalo's place."
+        },
+        {
+          "title": "Rustin",
+          "year": 2023,
+          "note": "The Colman Domingo debate — a by-the-numbers biopic role, though his nomination is historic; Sean would swap Andrew Scott in."
+        },
+        {
+          "title": "May December",
+          "year": 2023,
+          "note": "Sean's supporting-actress swap — Rachel McAdams over Emily Blunt; and a shame about what happened to the film's awards run."
+        },
+        {
+          "title": "Killers of the Flower Moon",
+          "year": 2023,
+          "note": "Lily Gladstone's actress campaign hangs over the swap talk; Sean would put Julianne Moore in over America Ferrera."
+        },
+        {
+          "title": "The Devil Wears Prada",
+          "year": 2006,
+          "note": "What Emily Blunt should have been nominated for, per Amanda."
+        },
+        {
+          "title": "Mary Poppins Returns",
+          "year": 2018,
+          "note": "Blunt was 'actually very good in that,' they decide."
+        }
       ]
     },
     {
@@ -163,19 +614,71 @@
       "heading": "Sundance 2024 Dispatch",
       "note": "Sean's virtual-festival picks",
       "films": [
-        { "title": "Presence", "year": 2024, "note": "Steven Soderbergh's ghost story told from the perspective of the spectral being — sold to Neon. Sean will watch anything Soderbergh releases." },
-        { "title": "I Saw the TV Glow", "year": 2024, "note": "Jane Schoenbrunn's follow-up, about trans identity and the culture we consume — seemingly the most acclaimed film of the festival." },
-        { "title": "We're All Going to the World's Fair", "year": 2021, "note": "Schoenbrunn's earlier film, a huge hit, the reason to be excited for the new one." },
-        { "title": "The Outrun", "year": 2024, "note": "Saoirse Ronan; pundits telling people to 'lock in' Best Actress on January 25th, which Sean finds funny." },
-        { "title": "Will & Harper", "year": 2024, "note": "The Will Ferrell documentary — a cross-country trip with his friend Harper, who came out as trans. A long, loud standing ovation." },
-        { "title": "Super/Man: The Christopher Reeve Story", "year": 2024, "note": "Unacquired, but 'what it says on the label' — a Ringer colleague found it powerful." },
-        { "title": "In a Violent Nature", "year": 2024, "note": "Sean's favorite — slow-cinema horror following a resurrected slasher through the woods, with amazing kills. He watched it Sunday at noon, crushing a bag of pretzels. Likely a Shudder release." },
-        { "title": "Devo", "year": 2024, "note": "Chris Smith's documentary on the band." },
-        { "title": "Girls State", "year": 2024, "note": "The inversion of Boys State — young women building a mock government." },
-        { "title": "Boys State", "year": 2020, "note": "The Jesse Moss and Amanda McBaine documentary this one answers to." },
-        { "title": "The Remarkable Life of Ibelin", "year": 2024, "note": "Benjamin Ree's documentary about a Dutch boy with a degenerative disease who lived a full second life inside World of Warcraft — reconstructed from the game's chat logs. Sean: 'I've never seen anything like this.' Netflix, later this year." },
-        { "title": "Good One", "year": 2024, "note": "India Donaldson's film — a 17-year-old on an annual hike with her father and his best friend; all very normal until a quiet, powerful turn." },
-        { "title": "A Real Pain", "year": 2024, "note": "Jesse Eisenberg's second directorial feature — two cousins (Kieran Culkin, Eisenberg) on a heritage trip to Poland. Sean pitches it as a strange double feature with The Zone of Interest." }
+        {
+          "title": "Presence",
+          "year": 2024,
+          "note": "Steven Soderbergh's ghost story told from the perspective of the spectral being — sold to Neon. Sean will watch anything Soderbergh releases."
+        },
+        {
+          "title": "I Saw the TV Glow",
+          "year": 2024,
+          "note": "Jane Schoenbrun's follow-up, about trans identity and the culture we consume — seemingly the most acclaimed film of the festival."
+        },
+        {
+          "title": "We're All Going to the World's Fair",
+          "year": 2021,
+          "note": "Schoenbrun's earlier film, a huge hit, the reason to be excited for the new one."
+        },
+        {
+          "title": "The Outrun",
+          "year": 2024,
+          "note": "Saoirse Ronan; pundits telling people to 'lock in' Best Actress on January 25th, which Sean finds funny."
+        },
+        {
+          "title": "Will & Harper",
+          "year": 2024,
+          "note": "The Will Ferrell documentary — a cross-country trip with his friend Harper, who came out as trans. A long, loud standing ovation."
+        },
+        {
+          "title": "Super/Man: The Christopher Reeve Story",
+          "year": 2024,
+          "note": "Unacquired, but 'what it says on the label' — a Ringer colleague found it powerful."
+        },
+        {
+          "title": "In a Violent Nature",
+          "year": 2024,
+          "note": "Sean's favorite — slow-cinema horror following a resurrected slasher through the woods, with amazing kills. He watched it Sunday at noon, crushing a bag of pretzels. Likely a Shudder release."
+        },
+        {
+          "title": "Devo",
+          "year": 2024,
+          "note": "Chris Smith's documentary on the band."
+        },
+        {
+          "title": "Girls State",
+          "year": 2024,
+          "note": "The inversion of Boys State — young women building a mock government."
+        },
+        {
+          "title": "Boys State",
+          "year": 2020,
+          "note": "The Jesse Moss and Amanda McBaine documentary this one answers to."
+        },
+        {
+          "title": "The Remarkable Life of Ibelin",
+          "year": 2024,
+          "note": "Benjamin Ree's documentary about a Dutch boy with a degenerative disease who lived a full second life inside World of Warcraft — reconstructed from the game's chat logs. Sean: 'I've never seen anything like this.' Netflix, later this year."
+        },
+        {
+          "title": "Good One",
+          "year": 2024,
+          "note": "India Donaldson's film — a 17-year-old on an annual hike with her father and his best friend; all very normal until a quiet, powerful turn."
+        },
+        {
+          "title": "A Real Pain",
+          "year": 2024,
+          "note": "Jesse Eisenberg's second directorial feature — two cousins (Kieran Culkin, Eisenberg) on a heritage trip to Poland. Sean pitches it as a strange double feature with The Zone of Interest."
+        }
       ]
     },
     {
@@ -183,29 +686,965 @@
       "heading": "‘The Zone of Interest’",
       "note": "spoiler-heavy — saved for the end",
       "films": [
-        { "title": "The Zone of Interest", "year": 2023, "note": "Jonathan Glazer's Auschwitz commandant film, from the Martin Amis novel, with Christian Friedel and Sandra Hüller — a Big Brother-style surveillance grid of the Höss family's happy home, the horror always just over the wall in sound and smoke. Sean's Parasite-style inflection point for what the Academy is now; both agree it wins international feature and should win sound. A hard movie to love, astonishing to watch." },
-        { "title": "Birth", "year": 2004, "note": "The Glazer film Sean and Amanda light up over — 'so, so good' — hoping his rumored next project lives up to it." },
-        { "title": "Killers of the Flower Moon", "year": 2023, "note": "The coda comparison — Scorsese tries to portray the horror until he can't; Glazer doesn't even try, cutting instead to present-day Auschwitz as a cleaned, glass-cased museum." },
-        { "title": "A Real Pain", "year": 2024, "note": "The unexpected match — Sean had just seen its cage of shoes at Sundance, the same museumified image Zone ends on." },
-        { "title": "Seabiscuit", "year": 2003, "note": "The warning to newcomers dutifully checking off a nominee: 'This is not Seabiscuit.'" },
-        { "title": "1917", "year": 2019, "note": "The anti-comp — 'there's no thrill ride to this devastation'; the film is fixed cameras and dread, not a war spectacle." }
+        {
+          "title": "The Zone of Interest",
+          "year": 2023,
+          "note": "Jonathan Glazer's Auschwitz commandant film, from the Martin Amis novel, with Christian Friedel and Sandra Hüller — a Big Brother-style surveillance grid of the Höss family's happy home, the horror always just over the wall in sound and smoke. Sean's Parasite-style inflection point for what the Academy is now; both agree it wins international feature and should win sound. A hard movie to love, astonishing to watch."
+        },
+        {
+          "title": "Birth",
+          "year": 2004,
+          "note": "The Glazer film Sean and Amanda light up over — 'so, so good' — hoping his rumored next project lives up to it."
+        },
+        {
+          "title": "Killers of the Flower Moon",
+          "year": 2023,
+          "note": "The coda comparison — Scorsese tries to portray the horror until he can't; Glazer doesn't even try, cutting instead to present-day Auschwitz as a cleaned, glass-cased museum."
+        },
+        {
+          "title": "A Real Pain",
+          "year": 2024,
+          "note": "The unexpected match — Sean had just seen its cage of shoes at Sundance, the same museumified image Zone ends on."
+        },
+        {
+          "title": "Seabiscuit",
+          "year": 2003,
+          "note": "The warning to newcomers dutifully checking off a nominee: 'This is not Seabiscuit.'"
+        },
+        {
+          "title": "1917",
+          "year": 2019,
+          "note": "The anti-comp — 'there's no thrill ride to this devastation'; the film is fixed cameras and dread, not a war spectacle."
+        }
       ]
     }
   ],
   "referenced": [
     {
       "group": "Knox's movie education (the opening chatter)",
-      "films": ["Singin' in the Rain", "Babylon", "Wonka", "Mary Poppins"]
+      "films": [
+        "Singin' in the Rain",
+        "Babylon",
+        "Wonka",
+        "Mary Poppins"
+      ]
     },
     {
       "group": "Name-checked in passing",
-      "films": ["The Creator", "The Holdovers"]
+      "films": [
+        "The Creator",
+        "The Holdovers"
+      ]
     }
   ],
   "excluded": {
-    "TV": ["Succession", "Big Brother", "ER", "The West Wing", "Full Circle", "Monsieur Spade", "Nuremberg"],
-    "Books": ["Rodham", "Pictures at a Revolution", "Sophie's Choice", "Mother Night"],
-    "Video games": ["World of Warcraft"],
-    "Ads": ["Tremfya", "Stick the Landing"]
-  }
+    "TV": [
+      "Succession",
+      "Big Brother",
+      "ER",
+      "The West Wing",
+      "Full Circle",
+      "Monsieur Spade",
+      "Nuremberg"
+    ],
+    "Books": [
+      "Rodham",
+      "Pictures at a Revolution",
+      "Sophie's Choice",
+      "Mother Night"
+    ],
+    "Video games": [
+      "World of Warcraft"
+    ],
+    "Ads": [
+      "Tremfya",
+      "Stick the Landing"
+    ]
+  },
+  "tmdb": {
+    "Barbie": {
+      "id": 346698,
+      "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "title": "Barbie",
+      "year": 2023
+    },
+    "The Dark Knight": {
+      "id": 155,
+      "poster": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "title": "The Dark Knight",
+      "year": 2008
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
+    },
+    "Spider-Man: Across the Spider-Verse": {
+      "id": 569094,
+      "poster": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023
+    },
+    "Anatomy of a Fall": {
+      "id": 915935,
+      "poster": "/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg",
+      "title": "Anatomy of a Fall",
+      "year": 2023
+    },
+    "Maestro": {
+      "id": 523607,
+      "poster": "/kxj7rMco6RNYsVcNwuGAIlfWu64.jpg",
+      "title": "Maestro",
+      "year": 2023
+    },
+    "Poor Things": {
+      "id": 792307,
+      "poster": "/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+      "title": "Poor Things",
+      "year": 2023
+    },
+    "Parasite": {
+      "id": 496243,
+      "poster": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+      "title": "Parasite",
+      "year": 2019
+    },
+    "Moonlight": {
+      "id": 376867,
+      "poster": "/qLnfEmPrDjJfPyyddLJPkXmshkp.jpg",
+      "title": "Moonlight",
+      "year": 2016
+    },
+    "La La Land": {
+      "id": 313369,
+      "poster": "/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+      "title": "La La Land",
+      "year": 2016
+    },
+    "The Iron Claw": {
+      "id": 850165,
+      "poster": "/sHGDxhb3nlFb0oI0AhKpbw7dczy.jpg",
+      "title": "The Iron Claw",
+      "year": 2023
+    },
+    "Rain Man": {
+      "id": 380,
+      "poster": "/iTNHwO896WKkaoPtpMMS74d8VNi.jpg",
+      "title": "Rain Man",
+      "year": 1988
+    },
+    "The Taste of Things": {
+      "id": 964960,
+      "poster": "/pYwK6rg0pmxDxzdtECABUsf49Eu.jpg",
+      "title": "The Taste of Things",
+      "year": 2023
+    },
+    "American Symphony": {
+      "id": 1171816,
+      "poster": "/skfO62LOEg805x9fMYeEDQRorXP.jpg",
+      "title": "American Symphony",
+      "year": 2023
+    },
+    "Babette's Feast": {
+      "id": 11832,
+      "poster": "/3ibptSbnAHd0SUBnOKapNZQBpCl.jpg",
+      "title": "Babette's Feast",
+      "year": 1987
+    },
+    "Saltburn": {
+      "id": 930564,
+      "poster": "/zGTfMwG112BC66mpaveVxoWPOaB.jpg",
+      "title": "Saltburn",
+      "year": 2023
+    },
+    "Asteroid City": {
+      "id": 747188,
+      "poster": "/hfo7pvL9Fys7rocfL4VOzw9qDEQ.jpg",
+      "title": "Asteroid City",
+      "year": 2023
+    },
+    "The Grand Budapest Hotel": {
+      "id": 120467,
+      "poster": "/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+      "title": "The Grand Budapest Hotel",
+      "year": 2014
+    },
+    "Ida": {
+      "id": 209274,
+      "poster": "/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg",
+      "title": "Ida",
+      "year": 2013
+    },
+    "American Honey": {
+      "id": 340485,
+      "poster": "/41SVO0AElBAl7zks9dFhJ0OjHni.jpg",
+      "title": "American Honey",
+      "year": 2016
+    },
+    "Elephant": {
+      "id": 1807,
+      "poster": "/1a4VU9z2hxEvugHMK7VsobB9xTX.jpg",
+      "title": "Elephant",
+      "year": 2003
+    },
+    "Nyad": {
+      "id": 895549,
+      "poster": "/ydSqUhKFvg5cZ5OwImmf3K1R6SS.jpg",
+      "title": "NYAD",
+      "year": 2023
+    },
+    "Mission: Impossible - Dead Reckoning Part One": {
+      "id": 575264,
+      "poster": "/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
+      "title": "Mission: Impossible - Dead Reckoning Part One",
+      "year": 2023
+    },
+    "Guardians of the Galaxy": {
+      "id": 118340,
+      "poster": "/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+      "title": "Guardians of the Galaxy",
+      "year": 2014
+    },
+    "Beauty and the Beast": {
+      "id": 10020,
+      "poster": "/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+      "title": "Beauty and the Beast",
+      "year": 1991
+    },
+    "Guillermo del Toro's Pinocchio": {
+      "id": 555604,
+      "poster": "/vx1u0uwxdlhV2MUzj4VlcMB0N6m.jpg",
+      "title": "Guillermo del Toro's Pinocchio",
+      "year": 2022
+    },
+    "The Godfather Part II": {
+      "id": 240,
+      "poster": "/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+      "title": "The Godfather Part II",
+      "year": 1974
+    },
+    "Chinatown": {
+      "id": 829,
+      "poster": "/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg",
+      "title": "Chinatown",
+      "year": 1974
+    },
+    "The Conversation": {
+      "id": 592,
+      "poster": "/dHqVBwcv1SGymOpUueRoKzcmdes.jpg",
+      "title": "The Conversation",
+      "year": 1974
+    },
+    "Lenny": {
+      "id": 27094,
+      "poster": "/Avhk4pGdz3YQrzqLU65icjnE6vn.jpg",
+      "title": "Lenny",
+      "year": 1974
+    },
+    "The Towering Inferno": {
+      "id": 5919,
+      "poster": "/mFM1GbrRrT3DWUFFo8koSITFnYe.jpg",
+      "title": "The Towering Inferno",
+      "year": 1974
+    },
+    "One Flew Over the Cuckoo's Nest": {
+      "id": 510,
+      "poster": "/am75OoJrAkhtWQDrVYCSXUyHWd5.jpg",
+      "title": "One Flew Over the Cuckoo's Nest",
+      "year": 1975
+    },
+    "Barry Lyndon": {
+      "id": 3175,
+      "poster": "/gZFoY1aL5x7AlfCbLPp3ysAmHt6.jpg",
+      "title": "Barry Lyndon",
+      "year": 1975
+    },
+    "Dog Day Afternoon": {
+      "id": 968,
+      "poster": "/mavrhr0ig2aCRR8d48yaxtD5aMQ.jpg",
+      "title": "Dog Day Afternoon",
+      "year": 1975
+    },
+    "Jaws": {
+      "id": 578,
+      "poster": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+      "title": "Jaws",
+      "year": 1975
+    },
+    "Nashville": {
+      "id": 3121,
+      "poster": "/twl4ovyjb8muFKvZmcCDzPR0hy1.jpg",
+      "title": "Nashville",
+      "year": 1975
+    },
+    "Rocky": {
+      "id": 1366,
+      "poster": "/raayaQ9WTUGolsYHPWc2bGonu58.jpg",
+      "title": "Rocky",
+      "year": 1976
+    },
+    "All the President's Men": {
+      "id": 891,
+      "poster": "/pCe6lfLxt1B58zPD4lgQrlnDS2j.jpg",
+      "title": "All the President's Men",
+      "year": 1976
+    },
+    "Bound for Glory": {
+      "id": 42232,
+      "poster": "/wMSR2CSPruCPkZDEQ5xjv5xqc05.jpg",
+      "title": "Bound for Glory",
+      "year": 1976
+    },
+    "Network": {
+      "id": 10774,
+      "poster": "/qZomlHsaALUtkFeMDwdYmwS2Pbo.jpg",
+      "title": "Network",
+      "year": 1976
+    },
+    "Taxi Driver": {
+      "id": 103,
+      "poster": "/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+      "title": "Taxi Driver",
+      "year": 1976
+    },
+    "In the Heat of the Night": {
+      "id": 10633,
+      "poster": "/qFpfALhprXmOAbA5upTNupZw8rq.jpg",
+      "title": "In the Heat of the Night",
+      "year": 1967
+    },
+    "Bonnie and Clyde": {
+      "id": 475,
+      "poster": "/sCSQFK9kMsprT4jgWqgw82dT6WI.jpg",
+      "title": "Bonnie and Clyde",
+      "year": 1967
+    },
+    "Doctor Dolittle": {
+      "id": 16081,
+      "poster": "/rViuZo27U8wcZHGuRliv9LfmhjV.jpg",
+      "title": "Doctor Dolittle",
+      "year": 1967
+    },
+    "The Graduate": {
+      "id": 37247,
+      "poster": "/8XaDpF0COV1MLsDirJMnxmYc1Wp.jpg",
+      "title": "The Graduate",
+      "year": 1967
+    },
+    "Guess Who's Coming to Dinner": {
+      "id": 1879,
+      "poster": "/fkHeYWahNbhxhuLefaAg553lYo5.jpg",
+      "title": "Guess Who's Coming to Dinner",
+      "year": 1967
+    },
+    "Forrest Gump": {
+      "id": 13,
+      "poster": "/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+      "title": "Forrest Gump",
+      "year": 1994
+    },
+    "Four Weddings and a Funeral": {
+      "id": 712,
+      "poster": "/qa72G2VS0bpxms6yo0tI9vsHm2e.jpg",
+      "title": "Four Weddings and a Funeral",
+      "year": 1994
+    },
+    "Pulp Fiction": {
+      "id": 680,
+      "poster": "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+      "title": "Pulp Fiction",
+      "year": 1994
+    },
+    "Quiz Show": {
+      "id": 11450,
+      "poster": "/yoGJo1h3Hl2exXPVcG9UXWDENtX.jpg",
+      "title": "Quiz Show",
+      "year": 1994
+    },
+    "The Shawshank Redemption": {
+      "id": 278,
+      "poster": "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+      "title": "The Shawshank Redemption",
+      "year": 1994
+    },
+    "Gone with the Wind": {
+      "id": 770,
+      "poster": "/lNz2Ow0wGCAvzckW7EOjE03KcYv.jpg",
+      "title": "Gone with the Wind",
+      "year": 1939
+    },
+    "Dark Victory": {
+      "id": 27972,
+      "poster": "/fbbzkhKJAxaA6lpHbcJqQIBaI1d.jpg",
+      "title": "Dark Victory",
+      "year": 1939
+    },
+    "Goodbye, Mr. Chips": {
+      "id": 42852,
+      "poster": "/1M8yXsSglaW3CdUSX7uAxurwLtp.jpg",
+      "title": "Goodbye, Mr. Chips",
+      "year": 1939
+    },
+    "Love Affair": {
+      "id": 43739,
+      "poster": "/2bKxlYgwKRQidS8S9DSPjpITPlv.jpg",
+      "title": "Love Affair",
+      "year": 1939
+    },
+    "Mr. Smith Goes to Washington": {
+      "id": 3083,
+      "poster": "/70V8v7VBarYjEGkHBeLYICqtqLk.jpg",
+      "title": "Mr. Smith Goes to Washington",
+      "year": 1939
+    },
+    "Ninotchka": {
+      "id": 1859,
+      "poster": "/v4MkgNqZyodYwBDNbZ64MF9tVEL.jpg",
+      "title": "Ninotchka",
+      "year": 1939
+    },
+    "Of Mice and Men": {
+      "id": 51802,
+      "poster": "/ihgGS9K8pCYdgb9SpanxoKcJ0Al.jpg",
+      "title": "Of Mice and Men",
+      "year": 1939
+    },
+    "Stagecoach": {
+      "id": 995,
+      "poster": "/zgMnfnwWZ3nkx4t0bUDEKtW24O8.jpg",
+      "title": "Stagecoach",
+      "year": 1939
+    },
+    "The Wizard of Oz": {
+      "id": 630,
+      "poster": "/uCC3j4pV9eOZwzDUWp2ilbcTf1f.jpg",
+      "title": "The Wizard of Oz",
+      "year": 1939
+    },
+    "Wuthering Heights": {
+      "id": 3084,
+      "poster": "/pwHdSzXwlUFAcYGcFutKcPcX2OW.jpg",
+      "title": "Wuthering Heights",
+      "year": 1939
+    },
+    "How Green Was My Valley": {
+      "id": 43266,
+      "poster": "/8N7OmxBqjRVUrqergUduGgr6exy.jpg",
+      "title": "How Green Was My Valley",
+      "year": 1941
+    },
+    "Citizen Kane": {
+      "id": 15,
+      "poster": "/sav0jxhqiH0bPr2vZFU0Kjt2nZL.jpg",
+      "title": "Citizen Kane",
+      "year": 1941
+    },
+    "Blossoms in the Dust": {
+      "id": 84087,
+      "poster": "/qKfQuCvpHpmyywk0hgqtbHyHfN2.jpg",
+      "title": "Blossoms in the Dust",
+      "year": 1941
+    },
+    "Here Comes Mr. Jordan": {
+      "id": 38914,
+      "poster": "/k6gmIV3hTSCG2JBh2zPMLogZ5y3.jpg",
+      "title": "Here Comes Mr. Jordan",
+      "year": 1941
+    },
+    "Hold Back the Dawn": {
+      "id": 51395,
+      "poster": "/wYfLVAvGZcikP3KI3gTNsrLX3W2.jpg",
+      "title": "Hold Back the Dawn",
+      "year": 1941
+    },
+    "The Little Foxes": {
+      "id": 43802,
+      "poster": "/ynawR42jT8ueNWO0ZSBoclr4WoC.jpg",
+      "title": "The Little Foxes",
+      "year": 1941
+    },
+    "The Maltese Falcon": {
+      "id": 963,
+      "poster": "/bf4o6Uzw5wqLjdKwRuiDrN1xyvl.jpg",
+      "title": "The Maltese Falcon",
+      "year": 1941
+    },
+    "One Foot in Heaven": {
+      "id": 84086,
+      "poster": "/vsQkW4kgaJME7emvrZfIpCkAT6P.jpg",
+      "title": "One Foot in Heaven",
+      "year": 1941
+    },
+    "Sergeant York": {
+      "id": 16442,
+      "poster": "/54LTgyRHSixyeeFhLtCFj0SMAQ3.jpg",
+      "title": "Sergeant York",
+      "year": 1941
+    },
+    "Suspicion": {
+      "id": 11462,
+      "poster": "/clWNlzlbyaEoIK63lcFjqBmXoQz.jpg",
+      "title": "Suspicion",
+      "year": 1941
+    },
+    "The Silence of the Lambs": {
+      "id": 274,
+      "poster": "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+      "title": "The Silence of the Lambs",
+      "year": 1991
+    },
+    "Bugsy": {
+      "id": 10337,
+      "poster": "/hSGncpMByW8zx2aOSXdZB0e70yA.jpg",
+      "title": "Bugsy",
+      "year": 1991
+    },
+    "JFK": {
+      "id": 820,
+      "poster": "/r0VWVTYlqdRCK5ZoOdNnHdqM2gt.jpg",
+      "title": "JFK",
+      "year": 1991
+    },
+    "The Prince of Tides": {
+      "id": 10333,
+      "poster": "/1AyeW3YlwfhRwLDeUCW686obceb.jpg",
+      "title": "The Prince of Tides",
+      "year": 1991
+    },
+    "Schindler's List": {
+      "id": 424,
+      "poster": "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+      "title": "Schindler's List",
+      "year": 1993
+    },
+    "The Fugitive": {
+      "id": 5503,
+      "poster": "/b3rEtLKyOnF89mcK75GXDXdmOEf.jpg",
+      "title": "The Fugitive",
+      "year": 1993
+    },
+    "In the Name of the Father": {
+      "id": 7984,
+      "poster": "/5HaQacOMOjA2wX1XnwnDd2VaXCf.jpg",
+      "title": "In the Name of the Father",
+      "year": 1993
+    },
+    "The Piano": {
+      "id": 713,
+      "poster": "/rx8RKXn8OtuS6lqloYsjyrGOUp4.jpg",
+      "title": "The Piano",
+      "year": 1993
+    },
+    "The Remains of the Day": {
+      "id": 1245,
+      "poster": "/uDGDtqSvuch324WnM7Ukdp1bCAQ.jpg",
+      "title": "The Remains of the Day",
+      "year": 1993
+    },
+    "Braveheart": {
+      "id": 197,
+      "poster": "/or1gBugydmjToAEq7OZY0owwFk.jpg",
+      "title": "Braveheart",
+      "year": 1995
+    },
+    "Apollo 13": {
+      "id": 568,
+      "poster": "/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
+      "title": "Apollo 13",
+      "year": 1995
+    },
+    "Babe": {
+      "id": 9598,
+      "poster": "/zKuQMtnbVTz9DsOnOJmlW71v4qH.jpg",
+      "title": "Babe",
+      "year": 1995
+    },
+    "Il Postino": {
+      "id": 11010,
+      "poster": "/cUaCpjVDefYShKyLmkcDsiPaBHn.jpg",
+      "title": "The Postman",
+      "year": 1994
+    },
+    "Sense and Sensibility": {
+      "id": 4584,
+      "poster": "/cBK2yL3HqhFvIVd7lLtazWlRZPR.jpg",
+      "title": "Sense and Sensibility",
+      "year": 1995
+    },
+    "No Country for Old Men": {
+      "id": 6977,
+      "poster": "/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+      "title": "No Country for Old Men",
+      "year": 2007
+    },
+    "Atonement": {
+      "id": 4347,
+      "poster": "/hMRIyBjPzxaSXWM06se3OcNjIQa.jpg",
+      "title": "Atonement",
+      "year": 2007
+    },
+    "Juno": {
+      "id": 7326,
+      "poster": "/jNIn2tVhpvFD6P9IojldI3mNYcn.jpg",
+      "title": "Juno",
+      "year": 2007
+    },
+    "Michael Clayton": {
+      "id": 4566,
+      "poster": "/hhkW4yVIGo8Bee3UITKvqOvhNMG.jpg",
+      "title": "Michael Clayton",
+      "year": 2007
+    },
+    "There Will Be Blood": {
+      "id": 7345,
+      "poster": "/fa0RDkAlCec0STeMNAhPaF89q6U.jpg",
+      "title": "There Will Be Blood",
+      "year": 2007
+    },
+    "The Shape of Water": {
+      "id": 399055,
+      "poster": "/9zfwPffUXpBrEP26yp0q1ckXDcj.jpg",
+      "title": "The Shape of Water",
+      "year": 2017
+    },
+    "Call Me by Your Name": {
+      "id": 398818,
+      "poster": "/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
+      "title": "Call Me by Your Name",
+      "year": 2017
+    },
+    "Darkest Hour": {
+      "id": 399404,
+      "poster": "/xa6G3aKlysQeVg9wOb0dRcIGlWu.jpg",
+      "title": "Darkest Hour",
+      "year": 2017
+    },
+    "Dunkirk": {
+      "id": 374720,
+      "poster": "/b4Oe15CGLL61Ped0RAS9JpqdmCt.jpg",
+      "title": "Dunkirk",
+      "year": 2017
+    },
+    "Get Out": {
+      "id": 419430,
+      "poster": "/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+      "title": "Get Out",
+      "year": 2017
+    },
+    "Lady Bird": {
+      "id": 391713,
+      "poster": "/gl66K7zRdtNYGrxyS2YDUP5ASZd.jpg",
+      "title": "Lady Bird",
+      "year": 2017
+    },
+    "Phantom Thread": {
+      "id": 400617,
+      "poster": "/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg",
+      "title": "Phantom Thread",
+      "year": 2017
+    },
+    "The Post": {
+      "id": 446354,
+      "poster": "/h4XG3g6uMMPIBPjAoQhC2QIMdkl.jpg",
+      "title": "The Post",
+      "year": 2017
+    },
+    "Three Billboards Outside Ebbing, Missouri": {
+      "id": 359940,
+      "poster": "/bRYLt8fV82tdVoDppSFTZIcJiLN.jpg",
+      "title": "Three Billboards Outside Ebbing, Missouri",
+      "year": 2017
+    },
+    "Ford v Ferrari": {
+      "id": 359724,
+      "poster": "/dR1Ju50iudrOh3YgfwkAU1g2HZe.jpg",
+      "title": "Ford v Ferrari",
+      "year": 2019
+    },
+    "Jojo Rabbit": {
+      "id": 515001,
+      "poster": "/1mqL7VG4Ix8wmxwypmCA1HTHBky.jpg",
+      "title": "Jojo Rabbit",
+      "year": 2019
+    },
+    "Joker": {
+      "id": 475557,
+      "poster": "/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+      "title": "Joker",
+      "year": 2019
+    },
+    "Past Lives": {
+      "id": 666277,
+      "poster": "/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg",
+      "title": "Past Lives",
+      "year": 2023
+    },
+    "Talk to Me": {
+      "id": 1118584,
+      "poster": "/9t7gUKSxXjvQpgHdC7VUhJ1BTBK.jpg",
+      "title": "Talk to Me",
+      "year": 2022
+    },
+    "They Cloned Tyrone": {
+      "id": 736769,
+      "poster": "/hnzXoDaK346U4ByfvQenu2DZnTg.jpg",
+      "title": "They Cloned Tyrone",
+      "year": 2023
+    },
+    "Rye Lane": {
+      "id": 1049638,
+      "poster": "/int5eEKNc8g0V5i3XYaPeaC6paD.jpg",
+      "title": "Rye Lane",
+      "year": 2023
+    },
+    "Creed III": {
+      "id": 677179,
+      "poster": "/cvsXj3I9Q2iyyIo95AecSd1tad7.jpg",
+      "title": "Creed III",
+      "year": 2023
+    },
+    "American Fiction": {
+      "id": 1056360,
+      "poster": "/57MFWGHarg9jid7yfDTka4RmcMU.jpg",
+      "title": "American Fiction",
+      "year": 2023
+    },
+    "Earth Mama": {
+      "id": 980537,
+      "poster": "/pA20kQaKxPvUbPeXyyc6ENJEEuN.jpg",
+      "title": "Earth Mama",
+      "year": 2023
+    },
+    "Fair Play": {
+      "id": 910571,
+      "poster": "/btExhxzdUZoQagLaYyXgT4KgT2e.jpg",
+      "title": "Fair Play",
+      "year": 2023
+    },
+    "Bottoms": {
+      "id": 814776,
+      "poster": "/jeyTQrNEpyE1LZIgVlswYh3sc34.jpg",
+      "title": "Bottoms",
+      "year": 2023
+    },
+    "Are You There God? It's Me, Margaret.": {
+      "id": 555285,
+      "poster": "/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
+      "title": "Are You There God? It's Me, Margaret.",
+      "year": 2023
+    },
+    "Pacific Rim Uprising": {
+      "id": 268896,
+      "poster": "/nFWhttU8PM50t25NPdy7PE7rv3G.jpg",
+      "title": "Pacific Rim: Uprising",
+      "year": 2018
+    },
+    "Pacific Rim": {
+      "id": 68726,
+      "poster": "/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
+      "title": "Pacific Rim",
+      "year": 2013
+    },
+    "A Thousand and One": {
+      "id": 855263,
+      "poster": "/yW97MlBddOeiw17zUSf2iWvOmkr.jpg",
+      "title": "A Thousand and One",
+      "year": 2023
+    },
+    "Blackberry": {
+      "id": 1016084,
+      "poster": "/nQSvHZDuMlrZdm7ooMo8gb4CXhW.jpg",
+      "title": "BlackBerry",
+      "year": 2023
+    },
+    "All of Us Strangers": {
+      "id": 994108,
+      "poster": "/aviJMFZSnnCAsCVyJGaPNx4Ef3i.jpg",
+      "title": "All of Us Strangers",
+      "year": 2023
+    },
+    "Rustin": {
+      "id": 898713,
+      "poster": "/lCawCmTJhKT7c2ZOzLBTXDIR8JS.jpg",
+      "title": "Rustin",
+      "year": 2023
+    },
+    "May December": {
+      "id": 839369,
+      "poster": "/zhV7B610l7hjlri4ywikJ18ONuq.jpg",
+      "title": "May December",
+      "year": 2023
+    },
+    "Killers of the Flower Moon": {
+      "id": 466420,
+      "poster": "/dB6Krk806zeqd0YNp2ngQ9zXteH.jpg",
+      "title": "Killers of the Flower Moon",
+      "year": 2023
+    },
+    "The Devil Wears Prada": {
+      "id": 350,
+      "poster": "/8912AsVuS7Sj915apArUFbv6F9L.jpg",
+      "title": "The Devil Wears Prada",
+      "year": 2006
+    },
+    "Mary Poppins Returns": {
+      "id": 400650,
+      "poster": "/uTVGku4LibMGyKgQvjBtv3OYfAX.jpg",
+      "title": "Mary Poppins Returns",
+      "year": 2018
+    },
+    "Presence": {
+      "id": 1140535,
+      "poster": "/xZIGHoHj0DF0zdibwa66cRWHdHO.jpg",
+      "title": "Presence",
+      "year": 2025
+    },
+    "I Saw the TV Glow": {
+      "id": 858017,
+      "poster": "/hS4GYkYpN1rfl4GIxyc02sCyfAj.jpg",
+      "title": "I Saw the TV Glow",
+      "year": 2024
+    },
+    "We're All Going to the World's Fair": {
+      "id": 776501,
+      "poster": "/fXn4Nz1WCTEmzAFvwgEZoPHvptR.jpg",
+      "title": "We're All Going to the World's Fair",
+      "year": 2022
+    },
+    "The Outrun": {
+      "id": 785542,
+      "poster": "/zfRR2CkbvYrLuOPQFm8vBaENyMy.jpg",
+      "title": "The Outrun",
+      "year": 2024
+    },
+    "Will & Harper": {
+      "id": 1214506,
+      "poster": "/1xbYcoEb9gqezNnLgjWcZI5Hlsl.jpg",
+      "title": "Will & Harper",
+      "year": 2024
+    },
+    "Super/Man: The Christopher Reeve Story": {
+      "id": 1128559,
+      "poster": "/73WchlI0Hj4HQd0T2KOztKquOek.jpg",
+      "title": "Super/Man: The Christopher Reeve Story",
+      "year": 2024
+    },
+    "In a Violent Nature": {
+      "id": 1214509,
+      "poster": "/hPfWHgq07nXbeldwEGxWB4JqwtE.jpg",
+      "title": "In a Violent Nature",
+      "year": 2024
+    },
+    "Devo": {
+      "id": 1214554,
+      "poster": "/6aO7f1J5kr8SlSqHnHpYawzHPAS.jpg",
+      "title": "DEVO",
+      "year": 2024
+    },
+    "Girls State": {
+      "id": 986355,
+      "poster": "/hD1oCssH4GMGrzUljlVpydQFbGx.jpg",
+      "title": "Girls State",
+      "year": 2024
+    },
+    "Boys State": {
+      "id": 653723,
+      "poster": "/cuvt3ImM3wQdijib7OeIH48uRfQ.jpg",
+      "title": "Boys State",
+      "year": 2020
+    },
+    "The Remarkable Life of Ibelin": {
+      "id": 1167027,
+      "poster": "/73vRLcc0syVTMXmXyztUWaPJiK3.jpg",
+      "title": "The Remarkable Life of Ibelin",
+      "year": 2024
+    },
+    "Good One": {
+      "id": 1122618,
+      "poster": "/yesxQtWrG5vCrNsnG3TrXiOfpOZ.jpg",
+      "title": "Good One",
+      "year": 2024
+    },
+    "A Real Pain": {
+      "id": 1013850,
+      "poster": "/67xRIXm5TxXRT4nV2V4AEJ9yq2d.jpg",
+      "title": "A Real Pain",
+      "year": 2024
+    },
+    "The Zone of Interest": {
+      "id": 467244,
+      "poster": "/hUu9zyZmDd8VZegKi1iK1Vk0RYS.jpg",
+      "title": "The Zone of Interest",
+      "year": 2023
+    },
+    "Birth": {
+      "id": 10740,
+      "poster": "/z70iQ61WqhxETAz8ar2oD8pkIM.jpg",
+      "title": "Birth",
+      "year": 2004
+    },
+    "Seabiscuit": {
+      "id": 4464,
+      "poster": "/5m7NfZvxYsSm2YBCJ2VPQf8ziKr.jpg",
+      "title": "Seabiscuit",
+      "year": 2003
+    },
+    "1917": {
+      "id": 530915,
+      "poster": "/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
+      "title": "1917",
+      "year": 2019
+    },
+    "Singin' in the Rain": {
+      "id": 872,
+      "poster": "/jDNkVrNtVeTdctYdUUgEHNl7VnM.jpg",
+      "title": "Singin' in the Rain",
+      "year": 1952
+    },
+    "Babylon": {
+      "id": 615777,
+      "poster": "/wjOHjWCUE0YzDiEzKv8AfqHj3ir.jpg",
+      "title": "Babylon",
+      "year": 2022
+    },
+    "Wonka": {
+      "id": 787699,
+      "poster": "/qhb1qOilapbapxWQn9jtRCMwXJF.jpg",
+      "title": "Wonka",
+      "year": 2023
+    },
+    "Mary Poppins": {
+      "id": 433,
+      "poster": "/o4Wsby4ydIXhWmtmfvb451D5Np1.jpg",
+      "title": "Mary Poppins",
+      "year": 1964
+    },
+    "The Creator": {
+      "id": 670292,
+      "poster": "/3dSivDtOuyxLDxPH4v2tcNG1fP7.jpg",
+      "title": "The Creator",
+      "year": 2023
+    },
+    "The Holdovers": {
+      "id": 840430,
+      "poster": "/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+      "title": "The Holdovers",
+      "year": 2023
+    }
+  },
+  "tmdbOverrides": {
+    "Maestro": 523607,
+    "Taxi Driver": 103,
+    "Il Postino": 11010,
+    "Past Lives": 666277,
+    "Presence": 1140535,
+    "We're All Going to the World's Fair": 776501,
+    "Seabiscuit": 4464,
+    "Singin' in the Rain": 872,
+    "Babylon": 615777,
+    "Mary Poppins": 433,
+    "The Creator": 670292
+  },
+  "spotifyEpisodeId": "4ah3XA0Wphes6upSN2DVgq"
 }

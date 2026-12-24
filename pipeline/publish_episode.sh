@@ -22,8 +22,8 @@
 #     is wrapper code, not an agent action, so no injectable component ever holds merge rights.
 # Build/enrich failures FAIL LOUD (alert a human, abort) — no autonomous self-editing of a bad state.
 #
-# ponytail: no git-worktree isolation — the wrapper owns the working tree while it runs; don't run it
-# concurrently with interactive git work. Add a worktree per episode if you ever need concurrency.
+# Live publishing requires clean, current main and locks out other cooperating publishers.
+# Do not edit the same checkout during a publish: scope checks fail closed and preserve edits.
 set -uo pipefail
 export PATH="$HOME/.local/bin:$HOME/.local/node20/bin:$PATH"
 BF="$HOME/backfill"
@@ -48,14 +48,19 @@ tx="out/$slug/transcript.txt"
 [ -f "$tx" ] || { echo "no transcript: $tx"; exit 1; }
 json="web/src/data/episodes/$slug.json"
 
-source pipeline/editorial_model.sh
-tfp_editorial_configure || exit 1
-
 fail() {  # loud + human alert, then abort — a bad episode is blocked, never patched autonomously.
   echo "$(date -u +%FT%TZ) publish FAILED [$1] $slug: $2"
   [ "$dry_run" = no ] && [ -x "$BF/alert.sh" ] && "$BF/alert.sh" "publish:$slug" "Publish FAILED ($1): $slug" "$2" || true
   exit 1
 }
+
+if [[ "$dry_run" == no ]]; then
+  source pipeline/publish_git.sh || fail git "cannot load git publication gates"
+  publish_git_preflight
+fi
+
+source pipeline/editorial_model.sh
+tfp_editorial_configure || exit 1
 
 # Run a sandboxed agent with retries: a transient error in a long (multi-minute) generation must not
 # strand an episode (with the watcher's dedup, a failed publish won't auto-retry). $1=phase, stdin=
@@ -234,16 +239,15 @@ fi
 
 # --- Phase 5: git branch -> PR -> (merge) (trusted shell; the merge is wrapper code, not an agent) ---
 branch="feat/episode-$slug"
-git checkout -b "$branch"                 || fail git "checkout -b failed"
-git add -A
-git commit -q -F - <<EOF || fail git "commit failed"
+publish_git_commit <<EOF
 $slug: $TITLE
 
 Auto-published episode ($post_films films, $DATE). Extracted + reviewed by
 the configured editorial backend ($tfp_editorial_backend); enriched/built/merged by the trusted publish wrapper.
 EOF
-git push -u origin "$branch"              || fail git "push failed"
-url=$(gh pr create --fill)                || fail git "pr create failed"
+# Push the verified commit object, not a mutable local branch reference.
+git push origin "$publish_commit:refs/heads/$branch" || fail git "push failed"
+url=$(gh pr create --fill --head "$branch" --base main) || fail git "pr create failed"
 echo "PR: $url"
 if [ "$merge" = yes ]; then
   gh pr merge "$url" --merge --delete-branch || fail git "merge failed"

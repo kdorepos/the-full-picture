@@ -133,3 +133,18 @@ smoke test alone does not establish extraction quality. To roll back the
 provider switch, remove the backend line or set it to `claude` while a valid
 Claude credential is still available. The same watcher and publication checks
 stay in place for both providers.
+
+### Live publication scope
+
+The live publisher requires a clean working tree and index on `main`, matching
+the fetched `origin/main`. It uses Linux's `flock` to serialize live publishers.
+After extraction, enrichment and build/tests, the only permitted change is
+`web/src/data/episodes/<slug>.json`. The staged and committed scope are checked
+before pushing the verified commit. Ignored runtime artifacts (including
+`out/` and `.env`) do not block publication.
+
+A scope failure alerts the operator and preserves local work; it never stashes,
+resets, cleans or publishes it. Inspect `git status` and review/reconcile any
+unexpected changes separately before retrying. Do not edit the live checkout
+during publication; the lock coordinates publishers, not unrelated Git users.
+Isolated `--dry-run` behavior is unchanged.

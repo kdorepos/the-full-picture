@@ -50,3 +50,33 @@ test('the finale reveals comparable pageview totals and the six post-credit link
   await expect(page.locator('.sources').last().getByText('How we counted')).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test('the third chair preserves ties and reranks guests for each episode selection', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/wrapped/2026#guests');
+  const chapter = page.locator('#guests');
+  await expect(page.locator('.contents a[href="#guests"]')).toHaveAttribute('aria-current', 'location');
+  await expect(page.locator('.wrapped section .rubric')).toHaveText([/^01/, /^02/, /^03/, /^04/, /^05/, /^06/]);
+  await expect(chapter.locator('.chair use').first()).toHaveCSS('animation-name', 'none');
+
+  const guests = chapter.locator('.guest-list:visible li');
+  await expect(guests.locator('span')).toHaveText(['#1', '#2', '#3', '#3', '#5', '#5', '#5', '#8', '#9', '#9', '#9', '#9']);
+  await expect(guests.locator('b')).toHaveText(['35', '7', '6', '6', '5', '5', '5', '3', '2', '2', '2', '2']);
+  await expect(guests.first().locator('a')).toHaveAttribute('href', '/host/chris-ryan');
+
+  await chapter.getByRole('button', { name: 'With both hosts' }).click();
+  await expect(guests).toHaveCount(11);
+  await expect(guests.first().locator('b')).toHaveText('25');
+  await chapter.getByRole('button', { name: 'No drafts' }).press('Enter');
+  await expect(guests).toHaveCount(10);
+  await expect(guests.first().locator('b')).toHaveText('22');
+  await expect(guests.nth(2)).toContainText('Tracy Letts');
+  await chapter.getByRole('button', { name: 'All episodes' }).click();
+  await expect(guests).toHaveCount(12);
+  await expect(chapter.locator('aside img')).toHaveCount(2);
+  await expect(page.locator('#site .copy')).toContainText('45,594 pageviews');
+  await expect(page.locator('#site .copy a').first()).toHaveAttribute('href', '/ep/the-diane-keaton-hall-of-fame');
+  await expect(page.locator('#site .copy a').last()).toHaveAttribute('href', /the-invite-is/);
+  await expect(page.locator('#site a[href^="/movie/"]')).toHaveCount(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

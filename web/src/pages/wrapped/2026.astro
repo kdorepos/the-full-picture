@@ -1,8 +1,10 @@
 ---
+import DirectorsChair from '../../components/DirectorsChair.astro';
+import { hostSlug } from '../../lib/hostIndex.js';
 import Base from '../../layouts/Base.astro';
 import Projector from '../../components/Projector.astro';
 import { mentionIndex } from '../../lib/mentionIndex.js';
-import { runtimeSeconds, films, pageviews } from '../../data/wrapped-2026.json';
+import { runtimeSeconds, films, pageviews, returningGuests } from '../../data/wrapped-2026.json';
 
 // Frozen January 1 snapshot. Use the archive for links and titles, the RSS feed
 // for exact seconds, and production Vercel totals for July–December (UTC).
@@ -13,8 +15,9 @@ const clock = (seconds: number) => [Math.floor(seconds / 3600), Math.floor(secon
 const releases = Object.entries(runtimeSeconds).map(([date, seconds]) => {
   const { title, slug } = archive.episodes.find((ep) => ep.date === date);
   const shortDate = new Date(date).toLocaleDateString('en-US', { timeZone: 'UTC', day: 'numeric', month: 'short' });
-  return { title, url: '/ep/' + slug, seconds, shortDate, time: clock(seconds) };
+  return { date, title, url: '/ep/' + slug, seconds, shortDate, time: clock(seconds) };
 });
+const firstAfterLaunch = releases.findIndex(ep => ep.date >= '2026-07-08');
 const longest = releases.reduce((a,b) => a.seconds > b.seconds ? a : b);
 const total = (rows: typeof releases) => clock(rows.reduce((sum, ep) => sum + ep.seconds, 0));
 const drafts = releases.filter((ep) => /draft/i.test(ep.title));
@@ -23,6 +26,21 @@ const lineup = films.map(({id, episodes, months}) => {
   const rank = films.findIndex((film) => film.episodes === episodes) + 1;
   return { title, poster: 'https://image.tmdb.org/t/p/w342' + poster, episodes, months, rank, url: '/movie/' + id };
 });
+// All one-off guests fall below the cutoff in each view. Preserve every tie at tenth.
+const guestViews = ([
+  { key:'all', label:'All episodes', note:'Four guests tied for ninth. All four made the cut.' },
+  { key:'both', label:'With both hosts', note:'Chris joined Sean and Amanda on 25 episodes. On nine of those, he was their only credited guest.' },
+  { key:'noDrafts', label:'No drafts', note:'Chris made all 13 drafts. Take them away and he still leads with 22 episodes.' },
+] as const).map(({key, label, note}) => {
+  const guests = returningGuests.map(g => ({ name:g.name, count:g[key] }))
+    .sort((a,b) => b.count - a.count || a.name.localeCompare(b.name, 'en'));
+  const rows = guests.filter(g => g.count >= guests[9].count)
+    .map(g => ({ ...g, rank:guests.findIndex(other => other.count === g.count) + 1 }));
+  return { label, note, rows };
+});
+const [winner, ...runnersUp] = guestViews[0].rows;
+const nextSix = runnersUp.slice(0, 6).reduce((sum, guest) => sum + guest.count, 0);
+const doubleheader = [489, 2323].map(id => archive.films.find(film => film.id === id));
 const months = Object.entries(pageviews.months);
 const peak = Math.max(...Object.values(pageviews.months));
 const views = months.reduce((sum, [, n]) => sum + n, 0);
@@ -36,8 +54,8 @@ const overlooked = [
   ['2023', 'The Oscar Hangover Mailbag', 'the-oscar-hangover-mailbag-an-unrealistic-2024-preview-and-h'],
 ];
 const title = '2026 Wrapped · The Full Picture';
-const description = 'A year of The Big Picture in 112 episodes. Explore the movies, the auction bids and the surprise finish on The Full Picture.';
-const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
+const description = 'A year of The Big Picture in 112 episodes. Explore the movies, the third chair, the auction bids and the surprise finish on The Full Picture.';
+const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
 ---
 <Base title={title} description={description}>
   <Fragment slot="head">
@@ -114,7 +132,7 @@ const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
           <button type="button" aria-pressed="true">Most mentioned</button>
           <button type="button" aria-pressed="false">In all 12 months</button>
         </div>
-        <p class="film-note" aria-live="polite">Oppenheimer and Project Hail Mary tied for third with 48 episodes each.</p>
+        <p class="list-note" aria-live="polite">Oppenheimer and Project Hail Mary tied for third with 48 episodes each.</p>
         <ul class="posters">
           {lineup.map((film) => (
             <li data-months={film.months} hidden={film.rank > 5}>
@@ -131,8 +149,49 @@ const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
         </ul>
       </section>
 
+      <section id="guests" aria-labelledby="guests-title">
+        <p class="rubric">03 <span>Guest appearances</span></p>
+        <div class="chair-billing">
+          <h2 id="guests-title">The third <em>chair.</em></h2>
+          <DirectorsChair />
+          <div>
+            <p class="copy"><strong>{winner.name}</strong> joined the show for <strong>{winner.count} episodes.</strong> The next six guests combined for {nextSix}.</p>
+            <p>On the <a href="/ep/the-1976-movie-draft">1976 draft</a>, Tracy Letts declared “the fix is in.” By <a href="/ep/the-top-five-football-movies-and-madden-with-mina-kimes-plus">November</a>, he’d dubbed himself “the old chair.” On <a href="/ep/the-2023-movie-draft">New Year’s Eve</a>, Chris called the job “largely ceremonial.”</p>
+          </div>
+        </div>
+        <h3>Top 10 guests by episode count</h3>
+        <div class="filters" role="group" aria-label="Guest rankings" hidden>
+          {guestViews.map(({label}, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'}>{label}</button>)}
+        </div>
+        {guestViews.map(({label, note, rows}, i) => (
+          <div class="guest-list" hidden={i !== 0}>
+            <p class="list-note">{note}</p>
+            <ol aria-label={label} style={`--rows:${Math.ceil(rows.length / 2)}`}>
+              {rows.map(({name, count, rank}) => (
+                <li>
+                  <a href={'/host/' + hostSlug(name)} aria-label={`Rank ${rank}, ${name}, ${count} episodes`}>
+                    <span>#{rank}</span>{name}<b>{count}</b>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
+        <aside aria-labelledby="doubleheader">
+          <div class="double">
+            {doubleheader.map(film => (
+              <a href={'/movie/' + film.id}><img src={'https://image.tmdb.org/t/p/w185' + film.poster} width="86" height="129" loading="lazy" alt={film.title} /></a>
+            ))}
+          </div>
+          <div>
+            <h3 id="doubleheader">A Fenway doubleheader</h3>
+            <p>In January’s <a href="/ep/the-matt-damon-and-ben-affleck-movie-draft-plus-the-rip">Damon and Affleck draft</a>, Chris took <em>Good Will Hunting</em> and Amanda took <em>Field of Dreams</em>. In September’s <a href="/ep/the-baseball-movie-draft">baseball draft</a>, they switched. Amanda used her wild card on <em>Good Will Hunting</em> for a story about missing a Red Sox game.</p>
+          </div>
+        </aside>
+      </section>
+
       <section id="auction" aria-labelledby="auction-title">
-        <p class="rubric">03 <span>The movie auction</span></p>
+        <p class="rubric">04 <span>The movie auction</span></p>
         <div class="bid">
           <div>
             <h2 id="auction-title">Going once.<br />Going <em>twice.</em></h2>
@@ -150,9 +209,9 @@ const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
       </section>
 
       <section id="site" aria-labelledby="site-title">
-        <p class="rubric">04 <span>The Full Picture · July to December</span></p>
+        <p class="rubric">05 <span>The Full Picture · July to December</span></p>
         <h2 id="site-title">The archive opened in July.</h2>
-        <p class="copy">The site recorded <strong>{number(views)} pageviews</strong> by year’s end. The first came on July 8. We logged traffic every day for 177 days straight.</p>
+        <p class="copy">Our first pageview came on July 8, right between the <a href={releases[firstAfterLaunch - 1].url}>Diane Keaton Hall of Fame</a> and <a href={releases[firstAfterLaunch].url}><em>The Invite</em></a>. The show had aired {firstAfterLaunch} episodes and had {releases.length - firstAfterLaunch} to go. By December 31, we’d logged 177 straight days of traffic and <strong>{number(views)} pageviews</strong>.</p>
         <div class="site-grid">
           <figure>
             <figcaption class="small">Site pageviews by month</figcaption>
@@ -168,20 +227,10 @@ const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
             <p>On December 29, the <a href="/ep/the-top-10-underseen-and-underrated-movies-of-2026-plus-brad">Underseen and Underrated</a> episode became the 1,000th entry to get a view. It picked up 776 in three days.</p>
           </div>
         </div>
-        <aside>
-          <div class="double">
-            <a href="/movie/34544"><img src="https://image.tmdb.org/t/p/w185/bkAWEx5g5tvRPjtDQyvIZ7LRxQm.jpg" width="86" height="129" loading="lazy" alt="The A-Team" /></a>
-            <a href={lineup[0].url}><img src={lineup[0].poster} width="86" height="129" loading="lazy" alt="The Odyssey" /></a>
-          </div>
-          <div>
-            <h3>Meanwhile, on the movie pages…</h3>
-            <p><a href="/movie/34544">The A-Team</a> led with <strong>{pageviews.aTeam} views</strong>. <a href={lineup[0].url}>The Odyssey</a> had <strong>{pageviews.odyssey}</strong>. One clue? We used <em>The A-Team</em> as the example in the <a href="https://www.reddit.com/r/TheBigPicture/comments/1v2u3sk/the_full_picture_now_includes_the_shows_entire/">July 21 announcement</a>. It got 118 views in two days.</p>
-          </div>
-        </aside>
       </section>
 
       <section id="finale" aria-labelledby="finale-title">
-        <p class="rubric">05 <span>The photo finish</span></p>
+        <p class="rubric">06 <span>The photo finish</span></p>
         <h2 id="finale-title">One list. Thirteen drafts.</h2>
         <p class="copy">Sean, Amanda and Chris drafted every month, twice in August. Together those episodes ran <strong>{total(drafts)}</strong>. Then along came one December Top Five.</p>
         <div class="ballot" hidden>
@@ -224,6 +273,7 @@ const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
         <summary>How we counted</summary>
         <p><b>The show.</b> Dates and runtimes come from <a href="https://feeds.megaphone.fm/the-big-picture">The Big Picture’s publisher feed</a> for January through December 2026. Playback length can vary with ads. Drafts include November’s <a href="/ep/the-future-of-hollywood-movie-draft">studio draft</a>.</p>
         <p><b>Films.</b> The <a href="https://github.com/kdorepos/the-full-picture/tree/01d20d848ee054f1d25157f314c77a48afa89348/web/src/data/episodes">January 1, 2027 archive snapshot</a> has 10,050 episode–film pairs. Each TMDb movie ID counts once per episode, including passing references and announced projects. “Barbenheimer” counts for both films. We excluded 38 entries without confirmed IDs. The live catalog may change as we make corrections.</p>
+        <p><b>Guests.</b> We counted each name in the publisher’s host and guest credits once per episode, excluding Sean Fennessey and Amanda Dobbins. Interviews count. Producer-only credits don’t. “With both hosts” requires credits for both Sean and Amanda. Tied guests share a rank and appear alphabetically.</p>
         <p><b>The site.</b> Vercel Web Analytics recorded production pageviews from July 1 through December 31, 2026, UTC. The first views were on July 8. We combined known episode URL aliases and retained traffic spikes. Pageviews measure page loads. They can’t tell us how many people listened.</p>
       </details>
     </div>
@@ -308,7 +358,7 @@ const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
   .filters { display:flex; margin-top:2.1rem; gap:1.7rem; border-bottom:var(--rule); }
   .filters button { min-height:44px; background:none; color:var(--muted); padding:.8rem 0; text-transform:inherit; letter-spacing:.09em; border:0; border-bottom:2px solid transparent; }
   .filters button[aria-pressed=true] { border-color:var(--brass); color:var(--gold); }
-  .wrapped .film-note { margin:1rem 0 1.5rem; font-size:.95rem; }
+  .wrapped .list-note { margin:1rem 0 1.5rem; font-size:.95rem; }
   .posters { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:1.75rem 1.15rem; }
   .posters.year-round { grid-template-columns:repeat(4,minmax(0,1fr)); }
   .posters a { display:block; }
@@ -319,6 +369,17 @@ const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
   .posters strong { display:block; margin:.95rem 0 .3rem; font:530 1.16rem/1.23 var(--display); color:var(--ivory); }
   .tally { font-size:.7rem; letter-spacing:.08em; }
   .bid,.site-grid { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:clamp(2.5rem,6vw,5rem); }
+  .chair-billing { display:grid; grid-template-columns:1fr 31%; column-gap:2rem; align-items:center; margin-bottom:2.4rem; }
+  .chair-billing :global(.chair) { grid-column:2; grid-row:1/3; }
+  .chair-billing .copy { margin-bottom:1rem; }
+  #guests .filters { margin-top:0; }
+  .guest-list ol { display:grid; grid-template-rows:repeat(var(--rows),auto); grid-auto-flow:column; grid-auto-columns:1fr; column-gap:clamp(2rem,6vw,5rem); }
+  .guest-list a { display:grid; grid-template-columns:3rem 1fr auto; min-height:48px; align-items:center; border-bottom:1px solid var(--line); color:var(--ivory); }
+  .guest-list span,.guest-list b { font:400 .96rem var(--mono); color:var(--muted); }
+  .guest-list b { color:var(--gold); }
+  .guest-list li:first-child a,.guest-list a:hover,.guest-list a:focus-visible { color:var(--gold); }
+  .guest-list li:first-child a { font-weight:600; }
+  .guest-list a:hover,.guest-list a:focus-visible { border-color:var(--brass); }
   .bid .copy { margin-bottom:1.25rem; }
   .ticket {
     background:var(--gold); color:var(--ink); transform:rotate(-4deg); position:relative; margin:.45rem .9rem;
@@ -343,7 +404,7 @@ const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
   .milestone { border-left:var(--rule); padding-left:clamp(2rem,4vw,3.5rem); }
   .milestone>strong { display:block; font:400 clamp(2.8rem,5vw,4.4rem)/1.4 var(--mono); letter-spacing:-.08em; margin-bottom:.5rem; }
   .milestone>strong span { color:var(--muted); font-size:.6em; letter-spacing:-.07em; }
-  aside { display:flex; gap:2rem; align-items:center; border-block:var(--rule); padding:2rem 0; }
+  aside { display:flex; gap:2rem; align-items:center; border-bottom:var(--rule); padding:2.6rem 0; }
   .double { display:flex; align-items:center; padding-left:.8rem; }
   .double img { display:block; border:var(--rule); }
   .double a:first-child { transform:rotate(-9deg); }
@@ -424,6 +485,13 @@ const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
     .price { font-size:clamp(2.6rem,13vw,4rem); }
     .site-grid { gap:2rem; margin:2.2rem 0 1.7rem; }
     .milestone { border:0; padding:0; }
+    .chair-billing { grid-template-columns:1fr 31%; column-gap:.5rem; row-gap:1rem; }
+    .chair-billing :global(.chair) { grid-row:1; }
+    .chair-billing>div { grid-column:1/-1; }
+    .chair-billing h2 { margin:0; }
+    #guests .filters { justify-content:space-between; gap:.3rem; }
+    .guest-list ol { display:block; }
+    .guest-list a { grid-template-columns:2.4rem 1fr auto; }
     .double { padding:0 .5rem; }
     aside { gap:1.6rem; align-items:flex-start; flex-direction:column; }
     .choices { gap:.75rem; }
@@ -446,17 +514,7 @@ const chapters = ['Show', 'Films', 'Auction', 'Site', 'Finale'];
 <script>
   const root = document.querySelector('.wrapped')!;
   const nav = root.querySelectorAll('.contents a');
-  const overlooked = [
-  ['2018', 'Fantastic Beasts: The Crimes of Grindelwald', 'fantastic-beasts-the-crimes-of-grindelwald-exit-survey-ep-99'],
-  ['2018', 'Steve McQueen on Widows', 'steve-mcqueen-on-widows-and-reinventing-the-heist-movie-inte'],
-  ['2019', 'Are We Headed for a 2020 Oscars Disaster?', 'are-we-headed-for-a-2020-oscars-disaster-plus-how-disney-run'],
-  ['2020', 'Borat Subsequent Moviefilm', 'borat-subsequent-moviefilm-is-the-movie-america-deserves'],
-  ['2020', 'Did Movie Theaters Just Die?', 'emergency-pod-did-movie-theaters-just-die-why-warner-bros-is'],
-  ['2023', 'The Oscar Hangover Mailbag', 'the-oscar-hangover-mailbag-an-unrealistic-2024-preview-and-h'],
-];
-const title = '2026 Wrapped · The Full Picture';
-const description = 'A year of The Big Picture in 112 episodes. Explore the movies, the auction bids and the surprise finish on The Full Picture.';
-const chapters = [...root.querySelectorAll('section')];
+  const chapters = [...root.querySelectorAll('section')];
   let active = -1;
   function markChapter() {
     const current = chapters.filter(el => el.getBoundingClientRect().top <= 100).length - 1;
@@ -497,21 +555,32 @@ const chapters = [...root.querySelectorAll('section')];
   }
   selectEpisode();
 
-  const filters = root.querySelector<HTMLElement>('.filters')!;
+  function bindFilters(id: string, select: (index: number) => void) {
+    const group = root.querySelector<HTMLElement>(id + ' .filters')!;
+    const buttons = group.querySelectorAll('button');
+    group.hidden = false;
+    buttons.forEach((button, index) => button.addEventListener('click', () => {
+      buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+      select(index);
+    }));
+  }
+
+  const lists = root.querySelectorAll<HTMLElement>('.guest-list');
+  bindFilters('#guests', index => {
+    lists.forEach((list, i) => { list.hidden = i !== index; });
+  });
+
   const posters = root.querySelector('.posters')!;
-  const note = root.querySelector('.film-note')!;
+  const note = root.querySelector('#films .list-note')!;
   const defaultNote = note.textContent;
-  const buttons = filters.querySelectorAll('button');
-  filters.hidden = false;
-  buttons.forEach((button, index) => button.addEventListener('click', () => {
+  bindFilters('#films', index => {
     const allYear = index === 1;
-    buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
     posters.classList.toggle('year-round', allYear);
     posters.querySelectorAll('li').forEach((li,i) => {
       li.hidden = allYear ? li.dataset.months !== '12' : i >= 5;
     });
     note.textContent = allYear ? 'Eight films came up every month. The Odyssey sat out May.' : defaultNote;
-  }));
+  });
 
   const ballot = root.querySelector<HTMLElement>('.ballot')!;
   const result = root.querySelector<HTMLElement>('.result')!;
@@ -554,6 +623,6 @@ const chapters = [...root.querySelectorAll('section')];
         reveal.unobserve(target);
       }
     });
-    root.querySelectorAll('.wave, .posters, .ticket, .bars').forEach(el => reveal.observe(el));
+    root.querySelectorAll('.wave, .posters, .chair, .ticket, .bars').forEach(el => reveal.observe(el));
   }
 </script>

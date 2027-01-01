@@ -1,0 +1,45 @@
+<svg class="chair" viewBox="0 0 300 242" aria-hidden="true" fill="none" stroke="var(--brass)" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="chair-glow">
+      <stop stop-color="var(--brass)" stop-opacity=".21"/>
+      <stop offset="1" stop-color="var(--brass)" stop-opacity="0"/>
+    </radialGradient>
+    <path id="glint" d="M0 -12 Q1 -1 9 0 Q1 1 0 12 Q-1 1 -9 0 Q-1 -1 0 -12" fill="var(--gold)" stroke="none"/>
+  </defs>
+  <circle cx="150" cy="117" r="116" fill="url(#chair-glow)" stroke="none"/>
+  <g stroke-opacity=".45">
+    <path d="M50 181 A116 116 0 0 1 250 181 M60 175 A105 105 0 0 1 240 175" stroke-dasharray="1 5"/>
+    <ellipse cx="150" cy="219" rx="122" ry="13"/>
+    <ellipse cx="150" cy="219" rx="100" ry="8"/>
+  </g>
+  <g stroke-linecap="round">
+    <path d="M95 207 204 118 M205 207 96 118 M95 207 77 221 M205 207 223 221" stroke-width="7" stroke="var(--line-lit)"/>
+    <path d="M78 221 218 128 M222 221 82 128 M82 128 93 42 M218 128 207 42 M100 121V98 M200 121V98" stroke-width="9" stroke="var(--brass)"/>
+    <path d="M78 221 218 128 M222 221 82 128 M82 128 93 42 M218 128 207 42" stroke-width="2" stroke="var(--gold)"/>
+    <circle cx="150" cy="173" r="6" fill="var(--ink)" stroke-width="3"/>
+    <path d="M101 118H199L222 128Q150 136 78 128Z" fill="var(--velvet)" stroke-width="3"/>
+    <path d="M100 98 77 104 M200 98 223 104" stroke="var(--gold)" stroke-width="8"/>
+  </g>
+  <path d="M87 46Q150 51 213 46L219 96Q150 101 81 96Z" fill="var(--velvet)" stroke-width="2"/>
+  <path d="M91 51Q150 56 209 51L214 91Q150 96 86 91Z" stroke-dasharray="2 2"/>
+  <text x="150" y="83" text-anchor="middle" stroke="none" fill="var(--gold)" style="font: italic 600 32px var(--display)">CR</text>
+  <path d="M100 73H116 M184 73H200"/>
+  <g class="sparkles">
+    <use href="#glint" x="55" y="77"/>
+    <use href="#glint" x="236" y="48"/>
+    <use href="#glint" x="255" y="135"/>
+  </g>
+</svg>
+
+<style>
+  .chair { width:100%; max-width:19rem; justify-self:center; }
+  @media (prefers-reduced-motion:no-preference) {
+    .chair.play use { animation:twinkle 1.3s backwards; transform-box:fill-box; transform-origin:center; }
+    .chair.play use:nth-child(2) { animation-delay:.25s; }
+    .chair.play use:last-child { animation-delay:.5s; }
+  }
+  @keyframes twinkle {
+    from { opacity:0; transform:scale(0) rotate(-60deg); }
+    55% { transform:scale(1.45) rotate(12deg); }
+  }
+</style>

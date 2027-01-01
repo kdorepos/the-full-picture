@@ -14,6 +14,7 @@ const { title, description } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
+    <slot name="head" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#0a1611" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -44,6 +45,7 @@ const { title, description } = Astro.props;
           <a class="topnav__link" href="/movies">Movies</a>
           <a class="topnav__link" href="/episodes">Episodes</a>
           <a class="topnav__link" href="/hosts">Hosts</a>
+          <a class="topnav__link wrapped-link" href="/wrapped/2026" aria-current={Astro.url.pathname.startsWith('/wrapped/2026') ? 'page' : undefined}><span aria-hidden="true">✦</span> Wrapped</a>
           <div class="search" role="search">
             <input id="site-search" class="search__input" type="search"
                    placeholder="Search films &amp; episodes…" autocomplete="off"

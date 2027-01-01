@@ -170,8 +170,80 @@
       "Dec": 9507
     },
     "topFive": 3128,
-    "drafts": 3110,
-    "aTeam": 220,
-    "odyssey": 6
-  }
+    "drafts": 3110
+  },
+  "returningGuests": [
+    {
+      "name": "Chris Ryan",
+      "all": 35,
+      "both": 25,
+      "noDrafts": 22
+    },
+    {
+      "name": "Adam Nayman",
+      "all": 7,
+      "both": 6,
+      "noDrafts": 6
+    },
+    {
+      "name": "Mallory Rubin",
+      "all": 6,
+      "both": 5,
+      "noDrafts": 3
+    },
+    {
+      "name": "Tracy Letts",
+      "all": 6,
+      "both": 3,
+      "noDrafts": 5
+    },
+    {
+      "name": "Joanna Robinson",
+      "all": 5,
+      "both": 4,
+      "noDrafts": 3
+    },
+    {
+      "name": "Van Lathan",
+      "all": 5,
+      "both": 5,
+      "noDrafts": 3
+    },
+    {
+      "name": "Yasi Salek",
+      "all": 5,
+      "both": 5,
+      "noDrafts": 5
+    },
+    {
+      "name": "Matt Johnson",
+      "all": 3,
+      "both": 2,
+      "noDrafts": 2
+    },
+    {
+      "name": "BenDavid Grabinski",
+      "all": 2,
+      "both": 2,
+      "noDrafts": 2
+    },
+    {
+      "name": "Bill Simmons",
+      "all": 2,
+      "both": 2,
+      "noDrafts": 0
+    },
+    {
+      "name": "Griffin Newman",
+      "all": 2,
+      "both": 1,
+      "noDrafts": 2
+    },
+    {
+      "name": "Rob Mahoney",
+      "all": 2,
+      "both": 2,
+      "noDrafts": 1
+    }
+  ]
 }

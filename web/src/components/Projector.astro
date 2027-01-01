@@ -1,0 +1,126 @@
+---
+// The two cast-metal reels share a hub, spoke pattern and film windings.
+const turns = (n: number) => Array.from({ length: n }, (_, i) => i * 360 / n);
+---
+<svg class="projector" viewBox="0 0 530 482" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="metal" x2="0.85" y2="1">
+      <stop stop-color="var(--brass)"/><stop offset=".27" stop-color="var(--brass-lit)"/>
+      <stop offset=".54" stop-color="var(--brass)"/><stop offset=".78" stop-color="var(--brass-lit)"/>
+      <stop offset="1" stop-color="var(--brass)"/>
+    </linearGradient>
+    <linearGradient id="enamel" x2=".9" y2=".7">
+      <stop stop-color="var(--line-lit)"/><stop offset=".38" stop-color="var(--velvet)"/>
+      <stop offset="1" stop-color="var(--curtain)"/>
+    </linearGradient>
+    <linearGradient id="barrel" x2="0" y2="1">
+      <stop stop-color="var(--ink)"/><stop offset=".22" stop-color="var(--line-lit)"/>
+      <stop offset=".28" stop-color="var(--muted)"/><stop offset=".36" stop-color="var(--velvet)"/>
+      <stop offset=".8" stop-color="var(--ink)"/><stop offset="1" stop-color="var(--line-lit)"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="var(--brass-lit)" stop-opacity="0"/>
+      <stop offset=".55" stop-color="var(--brass-lit)" stop-opacity=".08"/>
+      <stop offset=".91" stop-color="var(--brass-lit)" stop-opacity=".37"/>
+      <stop offset="1" stop-color="var(--ivory)" stop-opacity=".95"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="var(--brass-lit)" stop-opacity=".68"/>
+      <stop offset="1" stop-color="var(--brass)" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4">
+      <path d="M0 4 4 0" stroke="var(--brass)" stroke-width=".7" opacity=".48" />
+    </pattern>
+    <path id="gleam" d="M0 -16 Q1 -1 11 0 Q1 1 0 16 Q-1 1 -11 0 Q-1 -1 0 -16" fill="var(--brass-lit)" />
+    <g id="screw" stroke-width="1">
+      <circle r="4" fill="var(--ink)" /><path d="M-2 2 2 -2"/>
+    </g>
+    <g id="roll">
+      <circle r="107" stroke-width="2" fill="var(--ink)"/>
+      <circle r="102" stroke-width="1"/>
+      <circle r="97" stroke-width="5" stroke-dasharray="2 4" />
+      <circle r="90" fill="var(--curtain)" stroke-width="2"/>
+      {turns(8).map((_,i) => <circle r={37 + i * 6} opacity=".44" stroke-width="1"/>)}
+      {turns(8).map((angle) => (
+        <g transform={`rotate(${angle})`}>
+          <path d="M-20 -88 Q-7 -84 -9 -68 L-12 -33 L12 -33 L9 -68 Q7 -84 20 -88" fill="url(#enamel)" />
+          <path d="M-3 -84 L-5 -39 L5 -39 L3 -84Z" fill="url(#hatch)" stroke-width=".8"/>
+          <circle cy="-19" r="3" fill="var(--brass)"/>
+        </g>
+      ))}
+      <circle r="35" fill="var(--ink)"/>
+      <circle r="30" fill="url(#metal)" stroke-width="1"/>
+      <circle r="24" fill="var(--ink)"/>
+      {turns(6).map((a) => <use href="#screw" transform={`rotate(${a}) translate(0 -18)`}/>)}
+      <circle r="10" fill="url(#enamel)" stroke-width="2"/>
+      <rect x="-4" y="-4" width="8" height="8" fill="var(--brass-lit)" />
+    </g>
+  </defs>
+  <g class="stars">
+    <use href="#gleam" x="37" y="126" /><use href="#gleam" x="318" y="38" />
+    <use href="#gleam" x="493" y="253" /><use href="#gleam" x="77" y="378" />
+    <use href="#gleam" transform="translate(506 91) scale(.53)"/>
+    <use href="#gleam" transform="translate(65 56) scale(.56)"/>
+    <use href="#gleam" transform="translate(12 194) scale(.5)"/>
+  </g>
+  <g stroke="url(#metal)" stroke-width="1.6" stroke-linejoin="round">
+    <!-- Rear plates, film path and reel arms -->
+    <path d="M137 214 95 243V270H349L476 186 M189 56 407 72" stroke-width="4" stroke="var(--brass)" />
+    <path d="M137 214 95 243V270H349L476 186 M189 56 407 72" stroke-dasharray="3 3" stroke="var(--ink)"/>
+    <path d="M164 127 241 255H333L402 138" stroke="var(--brass)" stroke-width="25"/>
+    <path d="M164 127 241 255H333L402 138" stroke="var(--curtain)" stroke-width="21"/>
+    <g transform="translate(172 129)">
+      <use href="#roll" x="9" y="4"/>
+      <g class="spin"><use href="#roll"/></g>
+    </g>
+    <g transform="translate(391 142) scale(.89)">
+      <use href="#roll" x="9" y="4"/>
+      <g class="spin second"><use href="#roll"/></g>
+    </g>
+    <!-- Cast plinth with adjustable feet -->
+    <path d="M195 417 183 445H154V456H454V445H427L414 417Z" fill="url(#enamel)" />
+    <path d="M154 448H454 M211 420 203 443H407L397 420Z" fill="url(#hatch)"/>
+    <path d="M117 456H482 M90 456H107 M491 456H507 M179 462H428" opacity=".62" />
+    <rect x="152" y="238" width="304" height="182" rx="20" fill="url(#hatch)" />
+    <rect x="143" y="238" width="301" height="182" rx="20" fill="url(#enamel)" stroke-width="2"/>
+    <rect x="151" y="246" width="285" height="166" rx="14" fill="var(--ink)"/>
+    <rect x="160" y="255" width="267" height="148" rx="8" fill="url(#enamel)" stroke-width="1"/>
+    <path d="M315 256V402H322V256Z M169 389H305V395H169Z" fill="url(#hatch)" />
+    {Array.from({length:10},(_,i) => <rect x="339" y={274+i*10} width="72" height="4.5" rx="2" fill="var(--ink)" stroke-width=".8"/>)}
+    <path d="M340 383H412 M340 388H412" stroke-width="2"/>
+    {[[171,266],[303,266],[171,379],[303,379],[333,266],[415,266],[333,392],[415,392]].map(([x,y])=><use href="#screw" x={x} y={y}/>)}
+    <circle cx="242" cy="323" r="53" fill="url(#hatch)" />
+    <circle cx="242" cy="323" r="46" fill="var(--curtain)" stroke-width="2"/>
+    <circle cx="242" cy="323" r="39" stroke-dasharray="1 4.1" stroke-width="4"/>
+    <circle cx="242" cy="323" r="32" fill="url(#metal)" />
+    <g transform="translate(242 323)" fill="var(--ink)" stroke="none">
+      {turns(5).map((a)=><circle r="8" cy="-18" transform={`rotate(${a})`} />)}
+      <circle r="5" />
+    </g>
+    <path d="M155 267H126L112 275H67V327H112L126 335H155Z" fill="url(#barrel)"/>
+    <rect x="54" y="267" width="21" height="68" rx="4" fill="url(#barrel)" stroke-width="2"/>
+    <ellipse cx="54" cy="301" rx="6" ry="33" fill="var(--brass-lit)"/>
+    {Array.from({length:6},(_,i)=><path d={`M${86+i*4} 276v50`} />)}
+    <path d="M112 275V327 M126 268V334 M132 268V334 M143 268V334" />
+    <circle cx="160" cy="351" r="12" fill="var(--ink)"/><circle cx="160" cy="351" r="7" fill="url(#metal)" />
+    <circle cx="96" cy="245" r="10" fill="var(--curtain)" /><use href="#screw" x="96" y="245"/>
+  </g>
+  <g class="beam">
+    <path fill="url(#light)" d="M54 271 -660 -5V566L54 331Z"/>
+    <path fill="url(#light)" opacity=".45" d="M54 276 -650 77V150L54 290Z M54 308 -645 421V452L54 322Z"/>
+    <circle cx="54" cy="301" r="83" fill="url(#halo)" />
+    <ellipse cx="53" cy="301" rx="4" ry="29" fill="var(--ivory)" />
+    <g fill="var(--brass-lit)">
+      {Array.from({length:45},(_,i) => <circle cx={30-((i*83)%550)} cy={302 + Math.sin(i*23)*(25+((i*83)%550)*.28)} r={.5+i%3*.42} opacity={.25+i%4*.14}/>)}
+    </g>
+  </g>
+</svg>
+<style>
+  .projector { overflow:visible; width:100%; display:block; }
+  .spin { animation: spool 4.8s cubic-bezier(.28,.15,.35,1) both; }
+  .second { animation-direction:reverse; }
+  .beam { transform-origin:54px 301px; animation: light-up 1.25s .25s ease-out both; }
+  .stars { animation: rise 1s .45s both; }
+  @keyframes spool { to { transform:rotate(405deg); } }
+  @keyframes light-up { from { opacity:0; transform:scaleY(.04); } 42% {opacity:.85} 50% {opacity:.5} to { opacity:1; transform:scaleY(1); } }
+</style>

@@ -118,12 +118,21 @@ em { font-style: italic; }
 .search__y { font-family: var(--mono); font-size: 0.7rem; color: var(--faint); }
 .search__sub { font-family: var(--mono); font-size: 0.66rem; color: var(--faint); flex: none; white-space: nowrap; }
 .search__empty { padding: 0.7rem; color: var(--muted); font-size: 0.85rem; }
-@media (max-width: 640px) {
-  .topnav { width: 100%; margin-left: 0; flex-wrap: wrap; }
-  .topnav__link { padding-top: 0.8rem; padding-bottom: 0.8rem; }
+.wrapped-link { color: var(--brass-lit); border-color: var(--brass); }
+@media (max-width: 940px) {
+  .topnav { width: 100%; margin-left: 0; flex-wrap: wrap; gap: 0.65rem; }
+  .topnav__link { min-height: 44px; padding-top: 0.8rem; padding-bottom: 0.8rem; }
   .search { flex: 1 1 100%; }           /* full-width row below the nav links, not squeezed beside them */
   .search__input { width: 100%; min-height: 2.75rem; }   /* 44px tap target */
   .search__results { width: 100%; }
+}
+
+@media (min-width: 681px) and (max-width: 940px) {
+  .topnav .search { flex: 1; }
+}
+@media (max-width: 515px) {
+  .topnav { gap: 0.4rem; }
+  .topnav__link { flex: auto; text-align: center; padding-inline: 0.18rem; letter-spacing: 0.075em; font-size: clamp(0.57rem, 2.7vw, 0.71rem); }
 }
 
 /* ---------- Hero: the catalog cover ---------- */

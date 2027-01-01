@@ -234,6 +234,12 @@
         "The Rip",
         "Wolfs"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "The Odyssey"
+      ]
     }
   ],
   "excluded": {
@@ -258,7 +264,8 @@
     "Wuthering Heights": 25095,
     "Léon: The Professional": 101,
     "The Baby of Mâcon": 5051,
-    "The Lovers on the Bridge": 2767
+    "The Lovers on the Bridge": 2767,
+    "The Odyssey": 1368337
   },
   "tmdb": {
     "Deadpool 2": {
@@ -614,6 +621,12 @@
       "poster": "/vOX1Zng472PC2KnS0B9nRfM8aaZ.jpg",
       "title": "Wolfs",
       "year": 2024
+    },
+    "The Odyssey": {
+      "id": 1368337,
+      "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "title": "The Odyssey",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "4zHwwEqBZAdNsQ8BSoUDtc"

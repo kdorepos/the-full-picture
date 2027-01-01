@@ -212,7 +212,8 @@
     {
       "group": "In passing",
       "films": [
-        "Sinners"
+        "Sinners",
+        "Hamnet"
       ]
     }
   ],
@@ -612,10 +613,17 @@
       "poster": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
       "title": "Sinners",
       "year": 2025
+    },
+    "Hamnet": {
+      "id": 858024,
+      "poster": "/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+      "title": "Hamnet",
+      "year": 2025
     }
   },
   "tmdbOverrides": {
     "Sheep Detectives": 1301421,
-    "Sinners": 1233413
+    "Sinners": 1233413,
+    "Hamnet": 858024
   }
 }

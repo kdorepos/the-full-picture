@@ -194,6 +194,12 @@
         "Train Dreams",
         "The Secret Agent"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Digger"
+      ]
     }
   ],
   "excluded": {
@@ -220,7 +226,8 @@
   },
   "tmdbOverrides": {
     "Destination Moon": 25392,
-    "Werwulf": 1421903
+    "Werwulf": 1421903,
+    "Digger": 1248832
   },
   "tmdb": {
     "Project Hail Mary": {
@@ -618,6 +625,12 @@
       "poster": "/iLE2YOmeboeTDC7GlOp1dzh1VFo.jpg",
       "title": "The Secret Agent",
       "year": 2025
+    },
+    "Digger": {
+      "id": 1248832,
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "title": "Digger",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "6p0EBj4y9VkLfNOcwFUJbP"

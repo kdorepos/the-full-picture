@@ -218,7 +218,8 @@
         "No Other Choice",
         "Spider-Man",
         "It Was Just an Accident",
-        "Sentimental Value"
+        "Sentimental Value",
+        "Weapons"
       ]
     },
     {
@@ -235,6 +236,12 @@
         "Insidious",
         "John Wick",
         "The Babadook"
+      ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "The Social Network"
       ]
     }
   ],
@@ -606,6 +613,18 @@
       "poster": "/qt3fqapeo94TfvMyld8P7gkpXLz.jpg",
       "title": "The Babadook",
       "year": 2014
+    },
+    "Weapons": {
+      "id": 1078605,
+      "poster": "/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
+      "title": "Weapons",
+      "year": 2025
+    },
+    "The Social Network": {
+      "id": 37799,
+      "poster": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+      "title": "The Social Network",
+      "year": 2010
     }
   },
   "spotifyEpisodeId": "6X3d48M0EaifonVmHNKUnR",
@@ -616,6 +635,8 @@
     "The Further Mis-Adventures of Cliff Booth": 1457866,
     "Backrooms": 1083381,
     "Godzilla Minus Zero": 1381071,
-    "Soft & Quiet": 934131
+    "Soft & Quiet": 934131,
+    "Weapons": 1078605,
+    "The Social Network": 37799
   }
 }

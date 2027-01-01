@@ -155,7 +155,8 @@
         "The Super Mario Bros. Movie",
         "Melania",
         "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-        "Michael"
+        "Michael",
+        "Avengers: Doomsday"
       ]
     }
   ],
@@ -163,7 +164,8 @@
     "The In-Laws": 19827,
     "The Town That Dreaded Sundown": 48197,
     "Funny Games": 8461,
-    "A Cry in the Dark": 35119
+    "A Cry in the Dark": 35119,
+    "Avengers: Doomsday": 1003596
   },
   "excluded": {
     "TV": [
@@ -684,6 +686,12 @@
       "id": 936075,
       "poster": "/zm0KAbOjlt9eR5y7vDiL2dEOwMl.jpg",
       "title": "Michael",
+      "year": 2026
+    },
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "title": "Avengers: Doomsday",
       "year": 2026
     }
   },

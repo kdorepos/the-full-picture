@@ -261,7 +261,10 @@
         "This Is 40",
         "Project Hail Mary",
         "Materialists",
-        "Dreamcatcher"
+        "Dreamcatcher",
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "The Invite"
       ]
     },
     {
@@ -303,7 +306,10 @@
   },
   "tmdbOverrides": {
     "9 to 5": 19494,
-    "The Duellists": 19067
+    "The Duellists": 19067,
+    "Dune: Part Three": 1170608,
+    "Avengers: Doomsday": 1003596,
+    "The Invite": 950028
   },
   "tmdb": {
     "9 to 5": {
@@ -652,6 +658,24 @@
       "id": 1316092,
       "poster": "/3YBce6dTh1D5oCMITXk2S5QhPt.jpg",
       "title": "\"Wuthering Heights\"",
+      "year": 2026
+    },
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
+    },
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "title": "Avengers: Doomsday",
+      "year": 2026
+    },
+    "The Invite": {
+      "id": 950028,
+      "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "title": "The Invite",
       "year": 2026
     }
   },

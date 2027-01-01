@@ -209,7 +209,14 @@
         "Back to the Future Part II",
         "Days of Thunder",
         "Downton Abbey: The Grand Finale",
-        "Oppenheimer"
+        "Oppenheimer",
+        "Digger"
+      ]
+    },
+    {
+      "group": "Barbenheimer comparison",
+      "films": [
+        "Barbie"
       ]
     }
   ],
@@ -747,13 +754,27 @@
       "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
       "title": "Oppenheimer",
       "year": 2023
+    },
+    "Barbie": {
+      "id": 346698,
+      "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "title": "Barbie",
+      "year": 2023
+    },
+    "Digger": {
+      "id": 1248832,
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "title": "Digger",
+      "year": 2026
     }
   },
   "tmdbOverrides": {
     "Starfighter": 1417668,
     "The Fantastic Four: First Steps": 617126,
     "Primetime": 1375441,
-    "The Further Mis-Adventures of Cliff Booth": 1457866
+    "The Further Mis-Adventures of Cliff Booth": 1457866,
+    "Barbie": 346698,
+    "Digger": 1248832
   },
   "spotifyEpisodeId": "0Gj0ydp6xRExgB8cTbWQy2"
 }

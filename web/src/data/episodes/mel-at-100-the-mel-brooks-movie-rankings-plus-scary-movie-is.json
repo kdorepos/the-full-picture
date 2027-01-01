@@ -177,6 +177,12 @@
         "Home Alone",
         "Reality Bites"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Disclosure Day"
+      ]
     }
   ],
   "tmdbOverrides": {
@@ -184,7 +190,8 @@
     "The Fly": 9426,
     "Scream": 4232,
     "Robin Hood": 11886,
-    "Halloween": 424139
+    "Halloween": 424139,
+    "Disclosure Day": 1275779
   },
   "excluded": {
     "TV": [
@@ -599,6 +606,12 @@
       "poster": "/qGDhodtpkpxkrFqokenGNJlzt6w.jpg",
       "title": "Reality Bites",
       "year": 1994
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "4TrWGNhlMOYJX1VAvm8XNm"

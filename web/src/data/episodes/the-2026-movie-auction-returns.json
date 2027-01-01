@@ -303,7 +303,10 @@
       "group": "In passing",
       "films": [
         "One Battle After Another",
-        "Sinners"
+        "Sinners",
+        "Weapons",
+        "The Invite",
+        "Supergirl"
       ]
     }
   ],
@@ -321,7 +324,10 @@
     "Three Billboards": 359940,
     "The Fantastic Four: First Steps": 617126,
     "One Battle After Another": 1054867,
-    "Sinners": 1233413
+    "Sinners": 1233413,
+    "Weapons": 1078605,
+    "The Invite": 950028,
+    "Supergirl": 1081003
   },
   "excluded": {
     "TV": [
@@ -971,6 +977,24 @@
       "poster": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
       "title": "Sinners",
       "year": 2025
+    },
+    "Weapons": {
+      "id": 1078605,
+      "poster": "/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
+      "title": "Weapons",
+      "year": 2025
+    },
+    "The Invite": {
+      "id": 950028,
+      "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "title": "The Invite",
+      "year": 2026
+    },
+    "Supergirl": {
+      "id": 1081003,
+      "poster": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+      "title": "Supergirl",
+      "year": 2026
     }
   }
 }

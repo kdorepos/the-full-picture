@@ -98,12 +98,12 @@
         },
         {
           "title": "Miami Vice '85",
-          "year": 2026,
+          "year": 2028,
           "note": "Michael B. Jordan splitting the top line with Austin Butler."
         },
         {
           "title": "The Thomas Crown Affair",
-          "year": 2026,
+          "year": 2027,
           "note": "On Michael B. Jordan's slate."
         },
         {
@@ -129,9 +129,150 @@
       ]
     },
     {
-      "kind": "discussion",
+      "kind": "draft",
       "heading": "The Future of Hollywood Movie Draft",
-      "note": "Nine categories (actor, actress, and director each over and under 40, plus producer, franchise, and studio lot), with a die deciding each GM's backer. Sean draws shareholders, Amanda a loss-leader tech company, CR a benefactor. Sean's board: Pattinson, Scarlett Johansson, Aaron Pierre, Zendaya, Nolan, Cain Parsons, Kevin Feige, Batman, Warner Bros. Amanda's: DiCaprio, Kirsten Dunst, Chalamet, Emma Stone, Coogler, Lance Oppenheim, Amy Pascal, Bond, Sony. CR's: Ryan Gosling, Amanda Seyfried, Michael B. Jordan, Florence Pugh, Villeneuve, Curry Barker, Emma Thomas, X-Men, Pinewood. The films below are the résumés cited for the picks.",
+      "draftOf": "a Hollywood studio",
+      "categories": [
+        "Actor over 40",
+        "Actress over 40",
+        "Actor under 40",
+        "Actress under 40",
+        "Director over 40",
+        "Director under 40",
+        "Producer",
+        "Franchise",
+        "Studio lot"
+      ],
+      "teams": [
+        {
+          "host": "Chris Ryan",
+          "picks": [
+            {
+              "title": "Ryan Gosling",
+              "category": "Actor over 40"
+            },
+            {
+              "title": "Amanda Seyfried",
+              "category": "Actress over 40"
+            },
+            {
+              "title": "Michael B. Jordan",
+              "category": "Actor under 40"
+            },
+            {
+              "title": "Florence Pugh",
+              "category": "Actress under 40"
+            },
+            {
+              "title": "Denis Villeneuve",
+              "category": "Director over 40"
+            },
+            {
+              "title": "Curry Barker",
+              "category": "Director under 40"
+            },
+            {
+              "title": "Emma Thomas",
+              "category": "Producer"
+            },
+            {
+              "title": "X-Men",
+              "category": "Franchise"
+            },
+            {
+              "title": "Pinewood Studios",
+              "category": "Studio lot"
+            }
+          ]
+        },
+        {
+          "host": "Amanda Dobbins",
+          "picks": [
+            {
+              "title": "Leonardo DiCaprio",
+              "category": "Actor over 40"
+            },
+            {
+              "title": "Kirsten Dunst",
+              "category": "Actress over 40"
+            },
+            {
+              "title": "Timothée Chalamet",
+              "category": "Actor under 40"
+            },
+            {
+              "title": "Emma Stone",
+              "category": "Actress under 40"
+            },
+            {
+              "title": "Ryan Coogler",
+              "category": "Director over 40"
+            },
+            {
+              "title": "Lance Oppenheim",
+              "category": "Director under 40"
+            },
+            {
+              "title": "Amy Pascal",
+              "category": "Producer"
+            },
+            {
+              "title": "James Bond",
+              "category": "Franchise"
+            },
+            {
+              "title": "Sony",
+              "category": "Studio lot"
+            }
+          ]
+        },
+        {
+          "host": "Sean Fennessey",
+          "picks": [
+            {
+              "title": "Robert Pattinson",
+              "category": "Actor over 40"
+            },
+            {
+              "title": "Scarlett Johansson",
+              "category": "Actress over 40"
+            },
+            {
+              "title": "Aaron Pierre",
+              "category": "Actor under 40"
+            },
+            {
+              "title": "Zendaya",
+              "category": "Actress under 40"
+            },
+            {
+              "title": "Christopher Nolan",
+              "category": "Director over 40"
+            },
+            {
+              "title": "Kane Parsons",
+              "category": "Director under 40"
+            },
+            {
+              "title": "Kevin Feige",
+              "category": "Producer"
+            },
+            {
+              "title": "Batman",
+              "category": "Franchise"
+            },
+            {
+              "title": "Warner Bros.",
+              "category": "Studio lot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "discussion",
+      "heading": "The films behind the picks",
+      "note": "Sean answers to shareholders, Amanda to a tech company and Chris to a private backer.",
       "films": [
         {
           "title": "Marty Supreme",
@@ -299,7 +440,9 @@
         "21 Jump Street",
         "The Exorcist III",
         "Love of Your Life",
-        "Primetime"
+        "Primetime",
+        "Paper Tiger",
+        "The Social Reckoning"
       ]
     }
   ],
@@ -326,7 +469,9 @@
     "Miami Vice '85": 1467853,
     "Minecraft 2": 1461519,
     "The Exorcist: Martyrs": 1297467,
-    "Primetime": 1375441
+    "Primetime": 1375441,
+    "Paper Tiger": 1381273,
+    "The Social Reckoning": 1281331
   },
   "tmdb": {
     "Top Gun: Maverick": {
@@ -675,6 +820,18 @@
       "id": 1375441,
       "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
       "title": "Primetime",
+      "year": 2026
+    },
+    "Paper Tiger": {
+      "id": 1381273,
+      "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "title": "Paper Tiger",
+      "year": 2026
+    },
+    "The Social Reckoning": {
+      "id": 1281331,
+      "poster": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+      "title": "The Social Reckoning",
       "year": 2026
     }
   }

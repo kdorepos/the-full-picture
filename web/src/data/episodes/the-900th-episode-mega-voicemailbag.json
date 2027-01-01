@@ -409,7 +409,8 @@
         "Erin Brockovich",
         "Out of Sight",
         "Schizopolis",
-        "Ocean's Eleven"
+        "Ocean's Eleven",
+        "The Mandalorian and Grogu"
       ]
     }
   ],
@@ -1287,6 +1288,12 @@
       "poster": "/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg",
       "title": "Ocean's Eleven",
       "year": 2001
+    },
+    "The Mandalorian and Grogu": {
+      "id": 1228710,
+      "poster": "/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg",
+      "title": "The Mandalorian and Grogu",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "7rXiKjo2c2RWsehYXd9VuD",
@@ -1295,6 +1302,7 @@
     "You, Me, and Tuscany": 1455079,
     "Chronicle of a Summer": 84972,
     "Alien 3": 8077,
-    "Frozen 2": 330457
+    "Frozen 2": 330457,
+    "The Mandalorian and Grogu": 1228710
   }
 }

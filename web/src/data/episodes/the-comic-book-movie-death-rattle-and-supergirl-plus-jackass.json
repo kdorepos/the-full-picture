@@ -143,6 +143,13 @@
         "Ocean's Eleven",
         "Mission: Impossible - Ghost Protocol"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Obsession",
+        "Once Upon a Time in... Hollywood"
+      ]
     }
   ],
   "excluded": {
@@ -522,7 +529,23 @@
       "poster": "/eRZTGx7GsiKqPch96k27LK005ZL.jpg",
       "title": "Mission: Impossible - Ghost Protocol",
       "year": 2011
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
+    },
+    "Once Upon a Time in... Hollywood": {
+      "id": 466272,
+      "poster": "/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
+      "title": "Once Upon a Time in... Hollywood",
+      "year": 2019
     }
   },
-  "spotifyEpisodeId": "6iOODHapiKkBcB0boPNbNK"
+  "spotifyEpisodeId": "6iOODHapiKkBcB0boPNbNK",
+  "tmdbOverrides": {
+    "Obsession": 1339713,
+    "Once Upon a Time in... Hollywood": 466272
+  }
 }

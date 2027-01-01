@@ -134,7 +134,8 @@
     {
       "group": "In passing",
       "films": [
-        "Sinners"
+        "Sinners",
+        "La Bola Negra"
       ]
     }
   ],
@@ -144,7 +145,8 @@
     "The Jungle Book": 9325,
     "Robin Hood": 11886,
     "Whalefall": 1255833,
-    "Sinners": 1233413
+    "Sinners": 1233413,
+    "La Bola Negra": 1422041
   },
   "excluded": {
     "TV": [
@@ -555,6 +557,12 @@
       "poster": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
       "title": "Sinners",
       "year": 2025
+    },
+    "La Bola Negra": {
+      "id": 1422041,
+      "poster": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "title": "LA BOLA NEGRA",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "4osdGbaJ61Y7DEKLvpnNHa"

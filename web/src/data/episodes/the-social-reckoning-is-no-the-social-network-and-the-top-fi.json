@@ -363,7 +363,8 @@
     {
       "group": "In passing",
       "films": [
-        "Barbie"
+        "Barbie",
+        "Disclosure Day"
       ]
     }
   ],
@@ -393,7 +394,8 @@
     "The Terminator": 218,
     "Deliver Me from Nowhere": 1230368,
     "Borat": 496,
-    "Barbie": 346698
+    "Barbie": 346698,
+    "Disclosure Day": 1275779
   },
   "tmdb": {
     "Transformers": {
@@ -1020,6 +1022,12 @@
       "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
       "title": "Barbie",
       "year": 2023
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "45KYc97S3DIzhBr5woa1wh"

@@ -29,7 +29,7 @@
         },
         {
           "title": "Woman Unknown",
-          "year": 2025,
+          "year": 2026,
           "note": "Venice Golden Lion winner. Set in post-war 1945 Denmark and told from the women's side. Competent but forgettable, and it lifts a beat or two from ‘Game of Thrones.’ The premiere ran with botched subtitles."
         },
         {
@@ -240,7 +240,7 @@
         "The Cat in the Hat",
         "Verity",
         "Resident Evil",
-        "Dune",
+        "Dune: Part Three",
         "Digger",
         "Primetime",
         "X-Men"
@@ -267,6 +267,12 @@
         "Something's Gotta Give",
         "Oppenheimer",
         "Trap"
+      ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Fjord"
       ]
     }
   ],
@@ -305,7 +311,9 @@
     "Oasis: Supersonic": 412924,
     "The Sisterhood of the Traveling Pants": 9779,
     "Digger": 1248832,
-    "Primetime": 1375441
+    "Primetime": 1375441,
+    "Dune: Part Three": 1170608,
+    "Fjord": 1401459
   },
   "tmdb": {
     "I Play Rocky": {
@@ -651,11 +659,11 @@
       "title": "Resident Evil",
       "year": 2026
     },
-    "Dune": {
-      "id": 438631,
-      "poster": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "title": "Dune",
-      "year": 2021
+    "Dune: Part Three": {
+      "id": 1170608,
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026
     },
     "Digger": {
       "id": 1248832,
@@ -782,6 +790,12 @@
       "poster": "/jwoaKYVqPgYemFpaANL941EF94R.jpg",
       "title": "Trap",
       "year": 2024
+    },
+    "Fjord": {
+      "id": 1401459,
+      "poster": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+      "title": "Fjord",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "3lKORVH6RjigRGycbMb3Km"

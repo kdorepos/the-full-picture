@@ -197,11 +197,18 @@
         "Wuthering Heights",
         "The Hunger Games: Sunrise on the Reaping"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Disclosure Day"
+      ]
     }
   ],
   "tmdbOverrides": {
     "Papillon": 1233361,
-    "The Day the Earth Stood Still": 828
+    "The Day the Earth Stood Still": 828,
+    "Disclosure Day": 1275779
   },
   "excluded": {
     "TV": [
@@ -564,6 +571,12 @@
       "id": 1300968,
       "poster": "/ffJaYMtB6v1TrvkyhCOqwqCKm0o.jpg",
       "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
       "year": 2026
     }
   },

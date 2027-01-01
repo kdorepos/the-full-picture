@@ -117,7 +117,8 @@
     {
       "group": "In passing",
       "films": [
-        "The Land Before Time"
+        "The Land Before Time",
+        "Disclosure Day"
       ]
     },
     {
@@ -391,11 +392,18 @@
       "poster": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
       "title": "Godzilla Minus Zero",
       "year": 2026
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "0vI056DtWPbss9EU9XBEWc",
   "tmdbOverrides": {
     "The Further Mis-Adventures of Cliff Booth": 1457866,
-    "The Only Living Pickpocket": 1458099
+    "The Only Living Pickpocket": 1458099,
+    "Disclosure Day": 1275779
   }
 }

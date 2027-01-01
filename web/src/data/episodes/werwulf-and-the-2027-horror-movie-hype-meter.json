@@ -81,7 +81,7 @@
           "title": "Mad Monster Party?",
           "year": 1967,
           "by": "Sean Fennessey",
-          "note": "Sean took Alice to see this one and thought the stop-motion werewolf was hilarious."
+          "note": "Sean took Alice to see this one and thought the stop-motion werewolf was hilarious. The werewolf in the Abbott and Costello movies gets a laugh, too."
         }
       ]
     },
@@ -115,7 +115,7 @@
           "note": "Sean heard that Eggers agreed to adapt Dickens for Focus on the condition that he could make Werwulf first. Neither host knows whether the deal is still on."
         },
         {
-          "title": "Romeo and Juliet",
+          "title": "The Tragedy of Romeo and Juliet",
           "note": "Eggers may turn to Shakespeare next. As he’s joked, his idea of taking a break from horror still involves two deaths."
         }
       ]
@@ -146,7 +146,7 @@
           "note": "Originally called October. From the trailer, Jeremy Saulnier appears to have made a particularly violent take on Hitchcock’s wrong-man thriller. They’re seeing it that evening."
         },
         {
-          "title": "In a Violent Nature 2",
+          "title": "In a Violent Nature: Part 2",
           "year": 2027,
           "note": "They’re eager for a sequel to Chris Nash’s handmade original, one of their favorite recent slashers."
         },
@@ -171,7 +171,7 @@
           "note": "Alexandre Aja is taking the action to New York. They’re still working out whether he’s bringing a crocodile or an alligator."
         },
         {
-          "title": "Blair Witch",
+          "title": "Blair Witch Project",
           "year": 2027,
           "note": "News of Dylan Clark’s reboot sends them back through the franchise to count how many Blair Witch movies there actually are."
         },
@@ -216,7 +216,7 @@
           "note": "Sean has heard good things about Drew Hancock’s follow-up to Companion."
         },
         {
-          "title": "Mole People",
+          "title": "Molepeople",
           "year": 2027,
           "note": "Rob Savage was originally going to direct this one for Paramount. They hear someone else is taking over."
         },
@@ -335,7 +335,6 @@
         "The Descent (2005)",
         "The Mist (2007)",
         "Jaws (1975)",
-        "Abbott and Costello Meet Frankenstein (1948)",
         "Teen Wolf (1985)"
       ]
     },
@@ -343,7 +342,7 @@
       "group": "Aaron Taylor-Johnson and what Eggers might make next",
       "films": [
         "Tenet (2020)",
-        "Ebenezer: A Christmas Carol (2026)",
+        "Ebenezer (2026)",
         "Cop Land (1997)"
       ]
     },
@@ -375,12 +374,12 @@
       ]
     },
     {
-      "group": "More titles on the 2027 calendar",
+      "group": "Other horror sequels on the show’s radar",
       "films": [
-        "Goliath 2 (2027)",
+        "The Revenge of La Llorona (2027)",
         "Evil Dead Wrath (2027)",
-        "The Conjuring 5 (2027)",
-        "Orphans (2027)",
+        "The Conjuring: First Communion (2027)",
+        "Orphans",
         "Gremlins 3 (2027)",
         "A Quiet Place Part III (2027)"
       ]
@@ -443,7 +442,12 @@
       "title": "An American Werewolf in London",
       "year": 1981
     },
-    "Blackout": null,
+    "Blackout": {
+      "id": 1042623,
+      "poster": "/reCV2Z3sf1FyD6szmmVKZGbycdw.jpg",
+      "title": "Blackout",
+      "year": 2023
+    },
     "The Cycle": {
       "id": 1290418,
       "poster": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
@@ -462,7 +466,12 @@
       "title": "The Howling",
       "year": 1981
     },
-    "Howling II: Stirba - Werewolf Bitch": null,
+    "Howling II: Stirba - Werewolf Bitch": {
+      "id": 29794,
+      "poster": "/zeVbDQ4FuyiKRZWOLubRuFiGkqV.jpg",
+      "title": "Howling II: Stirba - Werewolf Bitch",
+      "year": 1985
+    },
     "Silver Bullet": {
       "id": 17898,
       "poster": "/52CvWYuJyWcMTPvsfcmsxaVHi7f.jpg",
@@ -500,7 +509,12 @@
       "year": 2024
     },
     "A Christmas Carol": null,
-    "Romeo and Juliet": null,
+    "The Tragedy of Romeo and Juliet": {
+      "id": 1776733,
+      "poster": "/2HSfo5le9zcnCgB7QcnOL3vLTFm.jpg",
+      "title": "The Tragedy of Romeo and Juliet",
+      "year": null
+    },
     "The Land of Nod": {
       "id": 1378736,
       "poster": "/9GZaJYEnlWYlHnIJkxKTETypYGG.jpg",
@@ -525,14 +539,24 @@
       "title": "Slayer",
       "year": null
     },
-    "In a Violent Nature 2": null,
+    "In a Violent Nature: Part 2": {
+      "id": 1321883,
+      "poster": "/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
+      "title": "In a Violent Nature: Part 2",
+      "year": 2027
+    },
     "Anything but Ghosts": {
       "id": 1540936,
       "poster": "/ill90rr3SaA27xZBwHvFLeLMzSa.jpg",
       "title": "Anything but Ghosts",
       "year": 2027
     },
-    "Paranormal Activity 8": null,
+    "Paranormal Activity 8": {
+      "id": 1592452,
+      "poster": "/5qwFilGZbYaXHLG4I1Kp82bwbGL.jpg",
+      "title": "Paranormal Activity",
+      "year": 2027
+    },
     "Final Destination 7": {
       "id": 1505252,
       "poster": null,
@@ -545,7 +569,12 @@
       "title": "Crawl 2",
       "year": 2027
     },
-    "Blair Witch": null,
+    "Blair Witch Project": {
+      "id": 1122220,
+      "poster": "/1mi6QRfUaSoe9pTvSY4L9AHdazh.jpg",
+      "title": "Blair Witch Project",
+      "year": 2027
+    },
     "The Blair Witch Project": {
       "id": 2667,
       "poster": "/9050VGrYjYrEjpOvDZVAngLbg1f.jpg",
@@ -594,7 +623,12 @@
       "title": "Seasons",
       "year": 2027
     },
-    "Mole People": null,
+    "Molepeople": {
+      "id": 1380718,
+      "poster": "/8ttdAKCtQl3eyABda89NQH7Iebm.jpg",
+      "title": "Molepeople",
+      "year": 2027
+    },
     "Possession": {
       "id": 1303855,
       "poster": "/4Le0CZgOhEDCG4aTzEOB3sNVHAD.jpg",
@@ -751,7 +785,6 @@
       "title": "Jaws",
       "year": 1975
     },
-    "Abbott and Costello Meet Frankenstein (1948)": null,
     "Teen Wolf (1985)": {
       "id": 11824,
       "poster": "/bv9rY9eoue2Hat6tcvrKVQ0ow8v.jpg",
@@ -764,7 +797,12 @@
       "title": "Tenet",
       "year": 2020
     },
-    "Ebenezer: A Christmas Carol (2026)": null,
+    "Ebenezer (2026)": {
+      "id": 1567605,
+      "poster": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "title": "Ebenezer",
+      "year": 2026
+    },
     "Cop Land (1997)": {
       "id": 2142,
       "poster": "/qzR7m6kUhsbdid3xRK2jTXjyNmG.jpg",
@@ -903,15 +941,30 @@
       "title": "Jurassic World Rebirth",
       "year": 2025
     },
-    "Goliath 2 (2027)": null,
+    "The Revenge of La Llorona (2027)": {
+      "id": 1533611,
+      "poster": "/tkfqRt8bmBbZl2LSzJRxB0LK0QT.jpg",
+      "title": "The Revenge of La Llorona",
+      "year": 2027
+    },
     "Evil Dead Wrath (2027)": {
       "id": 1280608,
       "poster": "/r10fSbmxDipJG6VOyt9nkX3zEbx.jpg",
       "title": "Evil Dead Wrath",
       "year": 2028
     },
-    "The Conjuring 5 (2027)": null,
-    "Orphans (2027)": null,
+    "The Conjuring: First Communion (2027)": {
+      "id": 1544162,
+      "poster": "/dgyJySF7AETucMIxl8dyEsE9oWy.jpg",
+      "title": "The Conjuring: First Communion",
+      "year": 2027
+    },
+    "Orphans": {
+      "id": 1218005,
+      "poster": "/aUQYvCfd0MGkbXH8KoQfAOCgacQ.jpg",
+      "title": "Orphans",
+      "year": null
+    },
     "Gremlins 3 (2027)": {
       "id": 1423577,
       "poster": "/hbPQPpTD5Dlf91eYh5Y7S9j4GKW.jpg",
@@ -1004,10 +1057,10 @@
     }
   },
   "tmdbOverrides": {
-    "Blackout": null,
-    "Howling II: Stirba - Werewolf Bitch": null,
+    "Blackout": 1042623,
+    "Howling II: Stirba - Werewolf Bitch": 29794,
     "A Christmas Carol": null,
-    "Romeo and Juliet": null,
+    "The Tragedy of Romeo and Juliet": 1776733,
     "The Uprising (2026)": 977942,
     "Dracula (1931)": 138,
     "Frankenstein (1931)": 3035,
@@ -1028,7 +1081,7 @@
     "A Nightmare on Elm Street (2010)": 23437,
     "Terrifier (2016)": 420634,
     "A Nightmare on Elm Street (1984)": 377,
-    "Orphans (2027)": null,
+    "Orphans": 1218005,
     "Companion (2025)": 1084199,
     "Possession": 1303855,
     "Possession (1981)": 21484,
@@ -1036,7 +1089,14 @@
     "Insidious (2010)": 49018,
     "Weapons (2025)": 1078605,
     "Hard to Be a God (2013)": 110402,
-    "The Magnificent Ambersons (1942)": 965
+    "The Magnificent Ambersons (1942)": 965,
+    "In a Violent Nature: Part 2": 1321883,
+    "Paranormal Activity 8": 1592452,
+    "Blair Witch Project": 1122220,
+    "Molepeople": 1380718,
+    "Ebenezer (2026)": 1567605,
+    "The Revenge of La Llorona (2027)": 1533611,
+    "The Conjuring: First Communion (2027)": 1544162
   },
   "spotifyEpisodeId": "7FksjaTF7DAo6QKFyo1Axm"
 }

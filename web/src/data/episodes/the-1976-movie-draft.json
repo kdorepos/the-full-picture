@@ -234,7 +234,8 @@
     {
       "group": "In passing",
       "films": [
-        "Project Hail Mary"
+        "Project Hail Mary",
+        "Avengers: Doomsday"
       ]
     }
   ],
@@ -584,6 +585,12 @@
       "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
       "title": "Project Hail Mary",
       "year": 2026
+    },
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "title": "Avengers: Doomsday",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "6CrUFsBll143Vk0ONS2tn6",
@@ -596,6 +603,7 @@
     "Grey Gardens": 17346,
     "The Passenger": 9652,
     "Daguerréotypes": 49650,
-    "Project Hail Mary": 687163
+    "Project Hail Mary": 687163,
+    "Avengers: Doomsday": 1003596
   }
 }

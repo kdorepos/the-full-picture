@@ -302,7 +302,7 @@
           "note": "His dirtbag era; a Texas Chainsaw-inspired attempt to make money on horror."
         },
         {
-          "title": "Nine Lives of a Wet Pussycat",
+          "title": "9 Lives of a Wet Pussy",
           "year": 1976,
           "note": "His first feature, a porno."
         },
@@ -449,6 +449,12 @@
         "Collateral",
         "Inland Empire",
         "Whalefall"
+      ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Digger"
       ]
     }
   ],
@@ -785,7 +791,12 @@
       "title": "The Driller Killer",
       "year": 1979
     },
-    "Nine Lives of a Wet Pussycat": null,
+    "9 Lives of a Wet Pussy": {
+      "id": 275256,
+      "poster": "/7MqKbO9Hjvr8kqyTVj4Inx5Sg3J.jpg",
+      "title": "9 Lives of a Wet Pussy",
+      "year": 1976
+    },
     "Cat Chaser": {
       "id": 35888,
       "poster": "/zFsJnqGlehiiCgelYWpqGKrylAM.jpg",
@@ -1386,6 +1397,12 @@
       "poster": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
       "title": "Whalefall",
       "year": 2026
+    },
+    "Digger": {
+      "id": 1248832,
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "title": "Digger",
+      "year": 2026
     }
   },
   "tmdbOverrides": {
@@ -1396,7 +1413,9 @@
     "Hadestown: The Musical": 1439808,
     "The Cat in the Hat": 1117898,
     "Daddy Longlegs": 58251,
-    "Whalefall": 1255833
+    "Whalefall": 1255833,
+    "9 Lives of a Wet Pussy": 275256,
+    "Digger": 1248832
   },
   "spotifyEpisodeId": "4RFKWCUC3IzNJROFCJx2Dg"
 }

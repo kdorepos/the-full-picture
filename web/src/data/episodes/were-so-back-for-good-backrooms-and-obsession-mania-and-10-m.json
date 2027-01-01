@@ -210,6 +210,13 @@
         "Mary Queen of Scots",
         "Downton Abbey"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Disclosure Day",
+        "Top Gun: Maverick"
+      ]
     }
   ],
   "excluded": {
@@ -250,7 +257,9 @@
     ]
   },
   "tmdbOverrides": {
-    "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)": 1515899
+    "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)": 1515899,
+    "Disclosure Day": 1275779,
+    "Top Gun: Maverick": 361743
   },
   "tmdb": {
     "Backrooms": {
@@ -720,6 +729,18 @@
       "poster": "/pWt1iRuhNpeVDNP2QiUT2C5OiBt.jpg",
       "title": "Downton Abbey",
       "year": 2019
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
+    },
+    "Top Gun: Maverick": {
+      "id": 361743,
+      "poster": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+      "title": "Top Gun: Maverick",
+      "year": 2022
     }
   },
   "spotifyEpisodeId": "523cQlUZcyN72kw3OLGKlH"

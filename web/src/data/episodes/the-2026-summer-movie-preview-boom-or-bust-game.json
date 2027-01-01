@@ -359,7 +359,9 @@
         "Avatar",
         "Sinners",
         "Eddington",
-        "A Minecraft Movie"
+        "A Minecraft Movie",
+        "Weapons",
+        "Longlegs"
       ]
     },
     {
@@ -420,7 +422,9 @@
     "Solo Mio": 1291335,
     "Faces of Death": 855435,
     "Manhunter": 11454,
-    "Jack Ryan: Ghost War": 1380291
+    "Jack Ryan: Ghost War": 1380291,
+    "Weapons": 1078605,
+    "Longlegs": 1226578
   },
   "tmdb": {
     "Project Hail Mary": {
@@ -1106,6 +1110,18 @@
       "poster": "/sIwakdbMGS1krtgendTWpxTY9Hw.jpg",
       "title": "Iron Lung",
       "year": 2026
+    },
+    "Weapons": {
+      "id": 1078605,
+      "poster": "/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
+      "title": "Weapons",
+      "year": 2025
+    },
+    "Longlegs": {
+      "id": 1226578,
+      "poster": "/1EwNyiiNFd863H4e8nWEzutnZD7.jpg",
+      "title": "Longlegs",
+      "year": 2024
     }
   }
 }

@@ -259,16 +259,14 @@
           "note": "In conversation with the Fessenden film."
         },
         {
-          "title": "Lovell and Ira",
+          "title": "La Bola Negra",
           "year": 2026,
-          "by": "Sean Fennessey",
+          "by": "Amanda Dobbins",
           "note": "Hits every time."
         },
         {
           "title": "Possible Love",
-          "year": 2026,
-          "by": "Sean Fennessey",
-          "note": "Documentary; disclosure, Sean rides for it."
+          "year": 2026
         },
         {
           "title": "The Invite",
@@ -289,8 +287,8 @@
         {
           "title": "Disclosure Day",
           "year": 2026,
-          "by": "Sean Fennessey",
-          "note": "Opens inside a pro-wrestling match; spectacle Sean loved."
+          "by": "Amanda Dobbins",
+          "note": "Amanda makes the case for seeing it on a big screen."
         }
       ]
     }
@@ -603,7 +601,12 @@
       "title": "Teenage Sex and Death at Camp Miasma",
       "year": 2026
     },
-    "Lovell and Ira": null,
+    "La Bola Negra": {
+      "id": 1422041,
+      "poster": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "title": "LA BOLA NEGRA",
+      "year": 2026
+    },
     "Possible Love": {
       "id": 1483525,
       "poster": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
@@ -882,7 +885,12 @@
       "title": "Rap World",
       "year": 2024
     },
-    "Shang-Chi 2": null,
+    "Shang-Chi 2": {
+      "id": 1737233,
+      "poster": "/eg37SyXwgF7xlo89C97SWJ3ue9f.jpg",
+      "title": "Untitled Shang-Chi and the Legend of the Ten Rings Sequel",
+      "year": null
+    },
     "Days of Thunder 2": {
       "id": 1736095,
       "poster": "/xVT7gq3tIhZXu4hAmTXLVRU4B01.jpg",
@@ -908,7 +916,9 @@
     "Evil Dead 2": 765,
     "The Super Mario Bros. Galaxy": 1226863,
     "Other Mommy": 1400837,
-    "One Battle After Another": 1054867
+    "One Battle After Another": 1054867,
+    "Shang-Chi 2": 1737233,
+    "La Bola Negra": 1422041
   },
   "spotifyEpisodeId": "0YJnSpbdDqrq7lAYoG5aRC"
 }

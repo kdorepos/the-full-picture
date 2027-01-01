@@ -358,6 +358,12 @@
         "Tony",
         "Joker: Folie à Deux"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "La Bola Negra"
+      ]
     }
   ],
   "excluded": {
@@ -958,6 +964,12 @@
       "poster": "/if8QiqCI7WAGImKcJCfzp6VTyKA.jpg",
       "title": "Joker: Folie à Deux",
       "year": 2024
+    },
+    "La Bola Negra": {
+      "id": 1422041,
+      "poster": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "title": "LA BOLA NEGRA",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "3RdCLDEmdOhe6BAMwdo0Mf",
@@ -966,6 +978,7 @@
     "Focker In-Law": 1400336,
     "Hearts of Darkness": 4539,
     "The Chronicles of Narnia: The Magician's Nephew": 1147572,
-    "Mortal Kombat 2": 931285
+    "Mortal Kombat 2": 931285,
+    "La Bola Negra": 1422041
   }
 }

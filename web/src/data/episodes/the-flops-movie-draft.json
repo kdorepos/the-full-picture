@@ -448,7 +448,9 @@
         "Apollo 13",
         "The Empire Strikes Back",
         "Leprechaun 2",
-        "Leprechaun"
+        "Leprechaun",
+        "Obsession",
+        "The Social Reckoning"
       ]
     }
   ],
@@ -477,7 +479,9 @@
     "The Bonfire of the Vanities": 5788,
     "Gone in Sixty Seconds": 9679,
     "Dice Rules": 37891,
-    "Blood In, Blood Out": 9702
+    "Blood In, Blood Out": 9702,
+    "Obsession": 1339713,
+    "The Social Reckoning": 1281331
   },
   "tmdb": {
     "Freddy Got Fingered": {
@@ -1554,6 +1558,18 @@
       "poster": "/9i6HjU4CZJytN37LKQUDrNguQg7.jpg",
       "title": "Leprechaun",
       "year": 1993
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
+    },
+    "The Social Reckoning": {
+      "id": 1281331,
+      "poster": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+      "title": "The Social Reckoning",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "04esyX7TXZLi83U4ZhOuKd"

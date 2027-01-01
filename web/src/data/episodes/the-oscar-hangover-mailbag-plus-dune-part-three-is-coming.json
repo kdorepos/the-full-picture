@@ -736,7 +736,13 @@
         "Moana",
         "Encanto",
         "Zootopia 2",
-        "The Naked Gun"
+        "The Naked Gun",
+        "Barbie",
+        "Disclosure Day",
+        "Backrooms",
+        "Obsession",
+        "Top Gun: Maverick",
+        "Sentimental Value"
       ]
     }
   ],
@@ -1865,6 +1871,42 @@
       "poster": "/rwla9vqzrKVVKVKiOuROTIXGsxj.jpg",
       "title": "The Naked Gun",
       "year": 2025
+    },
+    "Barbie": {
+      "id": 346698,
+      "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "title": "Barbie",
+      "year": 2023
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
+    },
+    "Top Gun: Maverick": {
+      "id": 361743,
+      "poster": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+      "title": "Top Gun: Maverick",
+      "year": 2022
+    },
+    "Sentimental Value": {
+      "id": 1124566,
+      "poster": "/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg",
+      "title": "Sentimental Value",
+      "year": 2025
     }
   },
   "spotifyEpisodeId": "64GZ0fl6w7puhl7Zi5BUd5",
@@ -1876,6 +1918,12 @@
     "The Chronicles of Narnia: The Magician's Nephew": 1147572,
     "The Fantastic Four: First Steps": 617126,
     "Frozen 3": 1024604,
-    "Beyond the Spider-Verse": 911916
+    "Beyond the Spider-Verse": 911916,
+    "Barbie": 346698,
+    "Disclosure Day": 1275779,
+    "Backrooms": 1083381,
+    "Obsession": 1339713,
+    "Top Gun: Maverick": 361743,
+    "Sentimental Value": 1124566
   }
 }

@@ -109,7 +109,7 @@
       "films": [
         {
           "title": "Nirvanna the Band the Show the Movie",
-          "year": 2024,
+          "year": 2025,
           "note": "His prior film; screenings played like rock concerts to a fanbase he says is now out of his control."
         },
         {
@@ -193,6 +193,13 @@
         "The Bikeriders",
         "Magic: The Gathering"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Backrooms",
+        "Obsession"
+      ]
     }
   ],
   "excluded": {
@@ -219,7 +226,9 @@
     "Manhunter": 11454,
     "Nirvanna the Band the Show the Movie": 1154538,
     "Juror No. 2": 1106739,
-    "The Bikeriders": 1008409
+    "The Bikeriders": 1008409,
+    "Backrooms": 1083381,
+    "Obsession": 1339713
   },
   "tmdb": {
     "Tony": {
@@ -557,6 +566,18 @@
       "poster": "/q2u1TPJDuqutmFeukuAvDIx5fEu.jpg",
       "title": "Magic: The Gathering",
       "year": null
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "5SI3ecNN3Xz03ikmU1f7ui"

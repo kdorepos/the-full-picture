@@ -229,7 +229,10 @@
       "films": [
         "One Battle After Another",
         "Oppenheimer",
-        "Sinners"
+        "Sinners",
+        "Marty Supreme",
+        "Disclosure Day",
+        "Top Gun: Maverick"
       ]
     }
   ],
@@ -585,11 +588,32 @@
       "poster": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
       "title": "Sinners",
       "year": 2025
+    },
+    "Marty Supreme": {
+      "id": 1317288,
+      "poster": "/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
+      "title": "Marty Supreme",
+      "year": 2025
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
+    },
+    "Top Gun: Maverick": {
+      "id": 361743,
+      "poster": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+      "title": "Top Gun: Maverick",
+      "year": 2022
     }
   },
   "tmdbOverrides": {
     "One Battle After Another": 1054867,
     "Oppenheimer": 872585,
-    "Sinners": 1233413
+    "Sinners": 1233413,
+    "Marty Supreme": 1317288,
+    "Disclosure Day": 1275779,
+    "Top Gun: Maverick": 361743
   }
 }

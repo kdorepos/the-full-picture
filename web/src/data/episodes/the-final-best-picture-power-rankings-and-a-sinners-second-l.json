@@ -326,15 +326,20 @@
         "The Irishman",
         "Project Hail Mary",
         "Wuthering Heights",
-        "The Thomas Crown Affair",
+        "The Thomas Crown Affair (1999)",
         "Crime 101",
-        "Nirvanna the Band the Show the Movie"
+        "Nirvanna the Band the Show the Movie",
+        "The Thomas Crown Affair (2027)",
+        "Digger"
       ]
     }
   ],
   "tmdbOverrides": {
     "The Accountant": 302946,
-    "Great Expectations": 14320
+    "Great Expectations": 14320,
+    "The Thomas Crown Affair (1999)": 913,
+    "The Thomas Crown Affair (2027)": 615121,
+    "Digger": 1248832
   },
   "excluded": {
     "TV": [
@@ -817,7 +822,7 @@
       "title": "\"Wuthering Heights\"",
       "year": 2026
     },
-    "The Thomas Crown Affair": {
+    "The Thomas Crown Affair (1999)": {
       "id": 913,
       "poster": "/5yqs1MVlqdIg1DY5adC5jFx3d7j.jpg",
       "title": "The Thomas Crown Affair",
@@ -833,6 +838,18 @@
       "id": 1154538,
       "poster": "/sm5TGX8WbnCd9Uo26cLyTxVwA1n.jpg",
       "title": "Nirvanna the Band the Show the Movie",
+      "year": 2026
+    },
+    "The Thomas Crown Affair (2027)": {
+      "id": 615121,
+      "poster": "/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
+      "title": "The Thomas Crown Affair",
+      "year": 2027
+    },
+    "Digger": {
+      "id": 1248832,
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "title": "Digger",
       "year": 2026
     }
   },

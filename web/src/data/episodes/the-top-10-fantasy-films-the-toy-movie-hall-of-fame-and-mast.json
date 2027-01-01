@@ -300,6 +300,13 @@
         "Solo: A Star Wars Story",
         "The Mandalorian and Grogu"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Toy Story 5",
+        "The Devil Wears Prada 2"
+      ]
     }
   ],
   "excluded": {
@@ -326,7 +333,9 @@
   "tmdbOverrides": {
     "Deathstalker": 15895,
     "The Last House on the Left": 15516,
-    "Doctor Dolittle": 16081
+    "Doctor Dolittle": 16081,
+    "Toy Story 5": 1084244,
+    "The Devil Wears Prada 2": 1314481
   },
   "tmdb": {
     "Obsession": {
@@ -885,6 +894,18 @@
       "id": 1228710,
       "poster": "/5Vi8dSauVwH1HOsiZceDMbRr1Ca.jpg",
       "title": "The Mandalorian and Grogu",
+      "year": 2026
+    },
+    "Toy Story 5": {
+      "id": 1084244,
+      "poster": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "title": "Toy Story 5",
+      "year": 2026
+    },
+    "The Devil Wears Prada 2": {
+      "id": 1314481,
+      "poster": "/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg",
+      "title": "The Devil Wears Prada 2",
       "year": 2026
     }
   },

@@ -11,7 +11,9 @@
   "published": "2026-03-03",
   "runtimeMin": 181,
   "tmdbOverrides": {
-    "Friendship": 1239655
+    "Friendship": 1239655,
+    "Resident Evil": 1423191,
+    "Supergirl": 1081003
   },
   "format": "Wesley Morris flies in for the sixth Big Picks, the crew's alternative Oscars for everything the Academy left out, after working through the Paramount-Warner Bros. merger and a SAG Awards that scrambled the race.",
   "segments": [
@@ -723,7 +725,9 @@
         "The Handmaiden",
         "No Hard Feelings",
         "Hitman",
-        "28 Years Later: The Bone Temple"
+        "28 Years Later: The Bone Temple",
+        "Resident Evil",
+        "Supergirl"
       ]
     }
   ],
@@ -1508,6 +1512,18 @@
       "id": 1272837,
       "poster": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
       "title": "28 Years Later: The Bone Temple",
+      "year": 2026
+    },
+    "Resident Evil": {
+      "id": 1423191,
+      "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "title": "Resident Evil",
+      "year": 2026
+    },
+    "Supergirl": {
+      "id": 1081003,
+      "poster": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+      "title": "Supergirl",
       "year": 2026
     }
   },

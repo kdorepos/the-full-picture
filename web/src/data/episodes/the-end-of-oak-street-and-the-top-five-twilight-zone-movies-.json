@@ -141,7 +141,7 @@
         },
         {
           "title": "It Ends",
-          "year": 2024,
+          "year": 2025,
           "note": "Alexander Ullom's never-ending road-trip time loop."
         }
       ]
@@ -331,6 +331,13 @@
         "Sicario",
         "Enemy"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Backrooms",
+        "Obsession"
+      ]
     }
   ],
   "excluded": {
@@ -342,7 +349,6 @@
       "Stranger Things",
       "Heartstopper",
       "Girls",
-      "Obsession",
       "Wonder Man",
       "Vision Quest",
       "WandaVision",
@@ -376,7 +382,9 @@
     "The Fantastic Four: First Steps": 617126,
     "A Minecraft Movie 2": 1461519,
     "Romy and Michele 2": 1425932,
-    "Ray Gunn": 940009
+    "Ray Gunn": 940009,
+    "Backrooms": 1083381,
+    "Obsession": 1339713
   },
   "tmdb": {
     "X-Men": {
@@ -1044,6 +1052,18 @@
       "poster": "/vf40tyDRKZsBmaLsYeopzfFLzLx.jpg",
       "title": "Enemy",
       "year": 2014
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "153uVVJAICOZsZlGlTY6WU"

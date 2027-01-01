@@ -527,7 +527,7 @@
           "note": "A horror movie starring Jessica Chastain, directed by Rob Savage ('Host'). Amanda was disappointed it's a horror movie and not just a movie about her life."
         },
         {
-          "title": "The Mummy",
+          "title": "Lee Cronin's The Mummy",
           "year": 2026,
           "note": "A new version of the Mummy, coming soon."
         },
@@ -828,7 +828,8 @@
         "The Amazing Spider-Man 2",
         "Moana",
         "Little Women",
-        "The Wizard of Oz"
+        "The Wizard of Oz",
+        "The Social Network"
       ]
     }
   ],
@@ -1371,7 +1372,12 @@
       "title": "Other Mommy",
       "year": 2026
     },
-    "The Mummy": null,
+    "Lee Cronin's The Mummy": {
+      "id": 1304313,
+      "poster": "/oIiP1EaBwjK2XNoSDHwpKMUe5Wm.jpg",
+      "title": "Lee Cronin's The Mummy",
+      "year": 2026
+    },
     "Undertow": {
       "id": 1107619,
       "poster": "/3KJ0jT615YMHky0uHiV3tbjkxix.jpg",
@@ -2181,6 +2187,12 @@
       "poster": "/uCC3j4pV9eOZwzDUWp2ilbcTf1f.jpg",
       "title": "The Wizard of Oz",
       "year": 1939
+    },
+    "The Social Network": {
+      "id": 37799,
+      "poster": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+      "title": "The Social Network",
+      "year": 2010
     }
   },
   "spotifyEpisodeId": "5qkqj1gPTd79doCNdvdoKL",
@@ -2201,6 +2213,7 @@
     "Close": 901563,
     "Host": 723072,
     "Predators": 1400382,
-    "The Mummy": null
+    "Lee Cronin's The Mummy": 1304313,
+    "The Social Network": 37799
   }
 }

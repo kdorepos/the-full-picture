@@ -595,6 +595,12 @@
         "The Worst Person in the World",
         "Hustle & Flow"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Resident Evil"
+      ]
     }
   ],
   "excluded": {
@@ -607,7 +613,8 @@
   },
   "tmdbOverrides": {
     "Bardo": 685691,
-    "Monster": 504
+    "Monster": 504,
+    "Resident Evil": 1423191
   },
   "tmdb": {
     "Sinners": {
@@ -975,6 +982,12 @@
       "poster": "/yO5QTMZ2Oex6mwsgJuwRuINGuOQ.jpg",
       "title": "Hustle & Flow",
       "year": 2005
+    },
+    "Resident Evil": {
+      "id": 1423191,
+      "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "title": "Resident Evil",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "6crvJZeHw4oPIDwp5IHlPt"

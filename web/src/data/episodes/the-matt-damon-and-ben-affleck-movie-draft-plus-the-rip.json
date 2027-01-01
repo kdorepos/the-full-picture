@@ -231,7 +231,8 @@
       "group": "In passing",
       "films": [
         "The Odyssey",
-        "Project Hail Mary"
+        "Project Hail Mary",
+        "Marty Supreme"
       ]
     }
   ],
@@ -253,7 +254,8 @@
     "The Uprising": 977942,
     "Super Mario Bros. Galaxy": 1226863,
     "The Odyssey": 1368337,
-    "Project Hail Mary": 687163
+    "Project Hail Mary": 687163,
+    "Marty Supreme": 1317288
   },
   "tmdb": {
     "Armageddon": {
@@ -681,6 +683,12 @@
       "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
       "title": "Project Hail Mary",
       "year": 2026
+    },
+    "Marty Supreme": {
+      "id": 1317288,
+      "poster": "/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
+      "title": "Marty Supreme",
+      "year": 2025
     }
   }
 }

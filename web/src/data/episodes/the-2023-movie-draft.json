@@ -8,7 +8,7 @@
     "Amanda Dobbins",
     "Chris Ryan",
     "Jack Sanders",
-    "Lucas Cavanaugh"
+    "Lucas Cavanagh"
   ],
   "published": "2026-12-31",
   "runtimeMin": 116,
@@ -265,7 +265,7 @@
           "note": "The third installment left the hosts a little disappointed and kept expectations low for Chapter 4."
         },
         {
-          "title": "Matchbox",
+          "title": "Matchbox the Movie",
           "year": 2026,
           "note": "After seeing what Sam Hargrave could do with the Extraction films, Sean found this one especially disappointing."
         }
@@ -501,7 +501,7 @@
       "group": "Watch-along proposals and other business",
       "films": [
         "Young Washington (2026)",
-        "The Little Drummer Boy (2026)",
+        "Drummer Boy (2026)",
         "Hershey (2026)",
         "Days of Thunder 2 (2028)",
         "Marriage Story (2019)",
@@ -532,10 +532,10 @@
     "The French Dispatch (2021)": 542178,
     "From the World of John Wick: Ballerina (2025)": 541671,
     "Miami Vice '85": 1467853,
-    "Matchbox": null,
+    "Matchbox the Movie": 1148365,
     "Deep Cuts (2027)": 1440766,
     "The Thomas Crown Affair (2027)": 615121,
-    "The Little Drummer Boy (2026)": null
+    "Drummer Boy (2026)": 1697911
   },
   "tmdb": {
     "The Lord of the Rings: The Hunt for Gollum": {
@@ -754,7 +754,12 @@
       "title": "John Wick: Chapter 3 - Parabellum",
       "year": 2019
     },
-    "Matchbox": null,
+    "Matchbox the Movie": {
+      "id": 1148365,
+      "poster": "/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+      "title": "Matchbox the Movie",
+      "year": 2026
+    },
     "BlackBerry": {
       "id": 1016084,
       "poster": "/nQSvHZDuMlrZdm7ooMo8gb4CXhW.jpg",
@@ -1283,7 +1288,12 @@
       "title": "Young Washington",
       "year": 2026
     },
-    "The Little Drummer Boy (2026)": null,
+    "Drummer Boy (2026)": {
+      "id": 1697911,
+      "poster": "/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
+      "title": "Drummer Boy",
+      "year": 2026
+    },
     "Hershey (2026)": {
       "id": 1461490,
       "poster": "/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",

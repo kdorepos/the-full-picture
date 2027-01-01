@@ -213,6 +213,13 @@
         "George Harrison: Living in the Material World",
         "No Direction Home"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "The Invite",
+        "Primetime"
+      ]
     }
   ],
   "excluded": {
@@ -484,11 +491,25 @@
       "poster": "/egsC4d82ofzRIznl6H6D9EB5u5G.jpg",
       "title": "No Direction Home",
       "year": 2012
+    },
+    "The Invite": {
+      "id": 950028,
+      "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "title": "The Invite",
+      "year": 2026
+    },
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
+      "title": "Primetime",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "0XwqS45hKQpYzHXuPCesLf",
   "tmdbOverrides": {
     "Whalefall": 1255833,
-    "The Chronicles of Narnia: The Magician's Nephew": 1147572
+    "The Chronicles of Narnia: The Magician's Nephew": 1147572,
+    "The Invite": 950028,
+    "Primetime": 1375441
   }
 }

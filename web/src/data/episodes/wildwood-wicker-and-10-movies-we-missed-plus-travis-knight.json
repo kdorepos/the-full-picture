@@ -163,7 +163,8 @@
         "The Banshees of Inisherin",
         "The Whale",
         "The Social Network",
-        "The Favourite"
+        "The Favourite",
+        "One Battle After Another"
       ]
     },
     {
@@ -214,7 +215,7 @@
         "Harry Potter",
         "Twilight",
         "The Birds",
-        "Shaun the Sheep",
+        "Shaun the Sheep: The Beast of Mossy Bottom",
         "Mansfield Park",
         "Northanger Abbey"
       ]
@@ -231,6 +232,12 @@
         "The Lion King",
         "The Right Stuff",
         "The Natural"
+      ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Digger"
       ]
     }
   ],
@@ -259,7 +266,10 @@
     "Matchbox": 1148365,
     "Klara and the Sun": 858035,
     "Sunrise on the Reaping": 1300968,
-    "Ella McCay": 1206008
+    "Ella McCay": 1206008,
+    "One Battle After Another": 1054867,
+    "Shaun the Sheep: The Beast of Mossy Bottom": 1477104,
+    "Digger": 1248832
   },
   "tmdb": {
     "Dune: Part Three": {
@@ -761,7 +771,12 @@
       "title": "The Birds",
       "year": 1963
     },
-    "Shaun the Sheep": null,
+    "Shaun the Sheep: The Beast of Mossy Bottom": {
+      "id": 1477104,
+      "poster": "/gayX49siwXf8eNs16rtk1fI91Ey.jpg",
+      "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "year": 2026
+    },
     "Mansfield Park": {
       "id": 10399,
       "poster": "/4l6KP9BSU1QgSgj9cjpeS3Bfhsr.jpg",
@@ -827,6 +842,18 @@
       "poster": "/fwn1gYeOkS1XHKVFdNorKSIpix8.jpg",
       "title": "The Natural",
       "year": 1984
+    },
+    "One Battle After Another": {
+      "id": 1054867,
+      "poster": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+      "title": "One Battle After Another",
+      "year": 2025
+    },
+    "Digger": {
+      "id": 1248832,
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "title": "Digger",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "5fVBccPJA9FEJkB0kkwgUW"

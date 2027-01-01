@@ -117,12 +117,12 @@
       "note": "spoilers throughout",
       "films": [
         {
-          "title": "Resident Evil",
+          "title": "Resident Evil (Zach Cregger)",
           "year": 2026,
           "note": "Zach Cregger's third feature, co-written by Shay Hatton; Austin Abrams as a medical courier surviving a Raccoon City outbreak. 87 minutes, gory and funny, breaks every studio rule (kills the dog, the kid, the babies). Both hosts have it in their films of the year."
         },
         {
-          "title": "Resident Evil",
+          "title": "Resident Evil (Paul W. S. Anderson)",
           "year": 2002,
           "note": "Paul W.S. Anderson/Milla Jovovich original; first of six films that grossed over $1B."
         },
@@ -307,6 +307,13 @@
         "The Batman",
         "If I Had Legs, I'd Kick You"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Digger",
+        "Backrooms"
+      ]
     }
   ],
   "excluded": {
@@ -329,7 +336,6 @@
       "Death Stranding",
       "Call of Duty",
       "Portal",
-      "Backrooms",
       "FIFA",
       "Madden",
       "Max Payne",
@@ -359,7 +365,11 @@
     "The Texas Chainsaw Massacre 2": 16337,
     "Abbott and Costello Meet Frankenstein": 3073,
     "Narnia: The Magician's Nephew": 1147572,
-    "Ray Gunn": 940009
+    "Ray Gunn": 940009,
+    "Resident Evil (Zach Cregger)": 1423191,
+    "Resident Evil (Paul W. S. Anderson)": 1576,
+    "Digger": 1248832,
+    "Backrooms": 1083381
   },
   "tmdb": {
     "Jay Kelly": {
@@ -481,12 +491,6 @@
       "poster": "/1F9AItQ6fhrfhBVQlmC8ReOQAFG.jpg",
       "title": "Long Shot",
       "year": 2019
-    },
-    "Resident Evil": {
-      "id": 1576,
-      "poster": "/1UKNef590A0ZaMnxsscIcWuK1Em.jpg",
-      "title": "Resident Evil",
-      "year": 2002
     },
     "Resident Evil: Welcome to Raccoon City": {
       "id": 460458,
@@ -842,6 +846,30 @@
       "poster": "/va0TQ9WprMXRqQAzY56vyqY0Yd5.jpg",
       "title": "If I Had Legs I'd Kick You",
       "year": 2025
+    },
+    "Resident Evil (Zach Cregger)": {
+      "id": 1423191,
+      "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "title": "Resident Evil",
+      "year": 2026
+    },
+    "Resident Evil (Paul W. S. Anderson)": {
+      "id": 1576,
+      "poster": "/lYz5UzMJX6pNtu8yAOBxQ32L9Nm.jpg",
+      "title": "Resident Evil",
+      "year": 2002
+    },
+    "Digger": {
+      "id": 1248832,
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "title": "Digger",
+      "year": 2026
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "7rAVBbqzNiizpyPg583xPJ"

@@ -361,7 +361,16 @@
         "CODA",
         "Moonlight",
         "La La Land",
-        "Parasite"
+        "Parasite",
+        "The Devil Wears Prada 2",
+        "Top Gun: Maverick"
+      ]
+    },
+    {
+      "group": "Barbenheimer comparison",
+      "films": [
+        "Barbie",
+        "Oppenheimer"
       ]
     }
   ],
@@ -390,7 +399,11 @@
     "Werwulf": 1421903,
     "F.I.S.T.": 28932,
     "Ella McCay": 1206008,
-    "Crip Camp": 653725
+    "Crip Camp": 653725,
+    "Barbie": 346698,
+    "Oppenheimer": 872585,
+    "The Devil Wears Prada 2": 1314481,
+    "Top Gun: Maverick": 361743
   },
   "tmdb": {
     "Tenet": {
@@ -952,6 +965,30 @@
       "poster": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
       "title": "Parasite",
       "year": 2019
+    },
+    "Barbie": {
+      "id": 346698,
+      "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "title": "Barbie",
+      "year": 2023
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
+    },
+    "The Devil Wears Prada 2": {
+      "id": 1314481,
+      "poster": "/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg",
+      "title": "The Devil Wears Prada 2",
+      "year": 2026
+    },
+    "Top Gun: Maverick": {
+      "id": 361743,
+      "poster": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+      "title": "Top Gun: Maverick",
+      "year": 2022
     }
   },
   "spotifyEpisodeId": "7Heftc2DOAz3MG06hazJ0R"

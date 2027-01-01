@@ -223,7 +223,7 @@
         "Oppenheimer (2023)",
         "Mr. Irrelevant (2026)",
         "Werwulf (2026)",
-        "Jumanji 4 (2026)",
+        "Jumanji: Open World (2026)",
         "Backrooms (2026)",
         "Marty Supreme (2025)"
       ]
@@ -270,7 +270,7 @@
       ]
     },
     {
-      "group": "The superhero release calendar",
+      "group": "Upcoming and proposed superhero films",
       "films": [
         "Supergirl (2026)",
         "Clayface (2026)",
@@ -278,7 +278,7 @@
         "Man of Tomorrow (2027)",
         "The Batman: Part II (2028)",
         "Ghost Rider (2028)",
-        "Nova (2028)"
+        "Nova"
       ]
     },
     {
@@ -430,7 +430,12 @@
       "title": "Black Panther",
       "year": 2018
     },
-    "X-Men": null,
+    "X-Men": {
+      "id": 1293690,
+      "poster": "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+      "title": "Untitled X-Men Film",
+      "year": 2028
+    },
     "Thunderbolts*": {
       "id": 986056,
       "poster": "/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
@@ -659,7 +664,12 @@
       "title": "Werwulf",
       "year": 2026
     },
-    "Jumanji 4 (2026)": null,
+    "Jumanji: Open World (2026)": {
+      "id": 1260649,
+      "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "title": "Jumanji: Open World",
+      "year": 2026
+    },
     "Backrooms (2026)": {
       "id": 1083381,
       "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
@@ -864,7 +874,12 @@
       "title": "Ghost Rider",
       "year": 2028
     },
-    "Nova (2028)": null,
+    "Nova": {
+      "id": 1731190,
+      "poster": null,
+      "title": "Nova",
+      "year": null
+    },
     "Billy Madison (1995)": {
       "id": 11017,
       "poster": "/1XV42Zu9taxluIKXMeV9OSpYCSq.jpg",
@@ -896,7 +911,12 @@
       "year": 2024
     },
     "Avengers: The Kang Dynasty (originally scheduled for 2025)": null,
-    "Shang-Chi 2 (undated)": null,
+    "Shang-Chi 2 (undated)": {
+      "id": 1737233,
+      "poster": "/eg37SyXwgF7xlo89C97SWJ3ue9f.jpg",
+      "title": "Untitled Shang-Chi and the Legend of the Ten Rings Sequel",
+      "year": null
+    },
     "Namor (undated)": null
   },
   "tmdbOverrides": {
@@ -908,9 +928,10 @@
     "Cinderella (1950)": 11224,
     "The Batman: Part II (2028)": 806704,
     "Ghost Rider (2028)": 1738010,
-    "Nova (2028)": null,
-    "X-Men": null,
-    "Jumanji 4 (2026)": null
+    "Nova": 1731190,
+    "X-Men": 1293690,
+    "Jumanji: Open World (2026)": 1260649,
+    "Shang-Chi 2 (undated)": 1737233
   },
   "spotifyEpisodeId": "07nAc4NWqaaaYwL9kVg6eH"
 }

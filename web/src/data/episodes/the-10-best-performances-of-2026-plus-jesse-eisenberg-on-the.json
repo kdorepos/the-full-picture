@@ -298,7 +298,7 @@
       ]
     },
     {
-      "group": "Upcoming / announced",
+      "group": "Upcoming and proposed films",
       "films": [
         "Avengers: Doomsday",
         "Avengers: Secret Wars",
@@ -386,7 +386,7 @@
     ]
   },
   "tmdbOverrides": {
-    "Nova": null,
+    "Nova": 1731190,
     "Ghost Rider": 1738010,
     "Safe": 32646,
     "Primetime": 1375441,
@@ -697,7 +697,12 @@
       "title": "Avengers: Secret Wars",
       "year": 2027
     },
-    "Nova": null,
+    "Nova": {
+      "id": 1731190,
+      "poster": null,
+      "title": "Nova",
+      "year": null
+    },
     "Ghost Rider": {
       "id": 1738010,
       "poster": "/zgC1zo3lyujoEiIMnUrHltvPmZg.jpg",

@@ -432,6 +432,16 @@
         "13 Assassins",
         "The Trip"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Disclosure Day",
+        "Artificial",
+        "The Invite",
+        "The Social Reckoning",
+        "Supergirl"
+      ]
     }
   ],
   "excluded": {
@@ -457,7 +467,12 @@
     "Robin Hood": 20662,
     "Carlos": 43434,
     "Alice in Wonderland": 12155,
-    "The Trip": 63578
+    "The Trip": 63578,
+    "Disclosure Day": 1275779,
+    "Artificial": 1492198,
+    "The Invite": 950028,
+    "The Social Reckoning": 1281331,
+    "Supergirl": 1081003
   },
   "tmdb": {
     "The Social Network": {
@@ -1119,6 +1134,36 @@
       "poster": "/tjGrjHNjsR0klih0bkGBHbukMdX.jpg",
       "title": "The Trip",
       "year": 2011
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
+    },
+    "Artificial": {
+      "id": 1492198,
+      "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "title": "Artificial",
+      "year": 2026
+    },
+    "The Invite": {
+      "id": 950028,
+      "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "title": "The Invite",
+      "year": 2026
+    },
+    "The Social Reckoning": {
+      "id": 1281331,
+      "poster": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+      "title": "The Social Reckoning",
+      "year": 2026
+    },
+    "Supergirl": {
+      "id": 1081003,
+      "poster": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+      "title": "Supergirl",
+      "year": 2026
     }
   }
 }

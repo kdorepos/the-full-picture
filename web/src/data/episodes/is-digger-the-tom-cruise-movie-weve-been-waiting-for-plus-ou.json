@@ -39,7 +39,7 @@
           "note": "Matt Damon; carried across by the film."
         },
         {
-          "title": "Nelson",
+          "title": "Elsinore",
           "year": 2026,
           "note": "Andrew Scott; great reviews for a film people don't like."
         },
@@ -219,7 +219,7 @@
     {
       "group": "In passing",
       "films": [
-        "Avengers",
+        "Avengers: Endgame Encore",
         "The Love Hypothesis",
         "Resident Evil",
         "The Thomas Crown Affair",
@@ -265,7 +265,9 @@
     "Birdman": 194662,
     "Wild Horse Nine": 891621,
     "My Left Foot": 10161,
-    "The Social Reckoning": 1281331
+    "The Social Reckoning": 1281331,
+    "Elsinore": 1599230,
+    "Avengers: Endgame Encore": 299534
   },
   "tmdb": {
     "Digger": {
@@ -286,7 +288,12 @@
       "title": "The Odyssey",
       "year": 2026
     },
-    "Nelson": null,
+    "Elsinore": {
+      "id": 1599230,
+      "poster": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+      "title": "Elsinore",
+      "year": 2026
+    },
     "The Only Living Pickpocket in New York": {
       "id": 1458099,
       "poster": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
@@ -623,7 +630,12 @@
       "title": "Top Gun: Maverick",
       "year": 2022
     },
-    "Avengers": null,
+    "Avengers: Endgame Encore": {
+      "id": 299534,
+      "poster": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "title": "Avengers: Endgame",
+      "year": 2019
+    },
     "The Love Hypothesis": {
       "id": 1032863,
       "poster": "/vfZxVHextAGC70zrNhS8lsROqP1.jpg",

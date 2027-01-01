@@ -309,6 +309,12 @@
         "Return of the Jedi",
         "Rogue One: A Star Wars Story"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Disclosure Day"
+      ]
     }
   ],
   "excluded": {
@@ -329,7 +335,8 @@
     ]
   },
   "tmdbOverrides": {
-    "The Magician's Nephew": 1147572
+    "The Magician's Nephew": 1147572,
+    "Disclosure Day": 1275779
   },
   "tmdb": {
     "Weapons": {
@@ -739,6 +746,12 @@
       "poster": "/i0yw1mFbB7sNGHCs7EXZPzFkdA1.jpg",
       "title": "Rogue One: A Star Wars Story",
       "year": 2016
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "2iWlQMJiji9gkQflMW032U"

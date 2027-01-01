@@ -221,7 +221,11 @@
     {
       "group": "In passing",
       "films": [
-        "Dune: Part Three"
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "Paper Tiger",
+        "Disclosure Day",
+        "Obsession"
       ]
     }
   ],
@@ -248,7 +252,11 @@
   "tmdbOverrides": {
     "Robin Hood (Bergin)": 30840,
     "Sing Sing": 1155828,
-    "Dune: Part Three": 1170608
+    "Dune: Part Three": 1170608,
+    "Avengers: Doomsday": 1003596,
+    "Paper Tiger": 1381273,
+    "Disclosure Day": 1275779,
+    "Obsession": 1339713
   },
   "tmdb": {
     "Artificial": {
@@ -645,6 +653,30 @@
       "id": 1170608,
       "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "title": "Dune: Part Three",
+      "year": 2026
+    },
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "title": "Avengers: Doomsday",
+      "year": 2026
+    },
+    "Paper Tiger": {
+      "id": 1381273,
+      "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "title": "Paper Tiger",
+      "year": 2026
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
       "year": 2026
     }
   },

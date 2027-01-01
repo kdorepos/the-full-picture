@@ -335,7 +335,8 @@
         "People We Meet on Vacation",
         "Train Dreams",
         "The Moment",
-        "Dune: Part Three"
+        "Dune: Part Three",
+        "Marty Supreme"
       ]
     }
   ],
@@ -344,7 +345,8 @@
     "Scoop": 512,
     "Scary Movie": 4247,
     "Klara and the Sun": 858035,
-    "Dune: Part Three": 1170608
+    "Dune: Part Three": 1170608,
+    "Marty Supreme": 1317288
   },
   "excluded": {
     "TV": [
@@ -1302,6 +1304,12 @@
       "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "title": "Dune: Part Three",
       "year": 2026
+    },
+    "Marty Supreme": {
+      "id": 1317288,
+      "poster": "/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
+      "title": "Marty Supreme",
+      "year": 2025
     }
   },
   "spotifyEpisodeId": "0NoFV8YMRZsvQ7Ib9GlDZA"

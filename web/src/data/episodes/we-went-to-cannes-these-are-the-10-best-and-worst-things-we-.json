@@ -202,6 +202,12 @@
         "Garance",
         "Coward"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "The Mandalorian and Grogu"
+      ]
     }
   ],
   "excluded": {
@@ -222,7 +228,8 @@
     "Cloud": 1244244,
     "Leviathan": 265180,
     "Cold War": 440298,
-    "The Entertainment System": 896707
+    "The Entertainment System": 896707,
+    "The Mandalorian and Grogu": 1228710
   },
   "tmdb": {
     "Club Kid": {
@@ -577,6 +584,12 @@
       "id": 1437981,
       "poster": "/dEi27lMyBkUQSUO366DMg0lN8JS.jpg",
       "title": "Coward",
+      "year": 2026
+    },
+    "The Mandalorian and Grogu": {
+      "id": 1228710,
+      "poster": "/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg",
+      "title": "The Mandalorian and Grogu",
       "year": 2026
     }
   },

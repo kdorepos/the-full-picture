@@ -193,7 +193,7 @@
         "Kiss of the Spider Woman",
         "The Official Story",
         "In the Realm of the Senses",
-        "Kill Bill",
+        "Kill Bill: Vol. 2",
         "Missing in Action",
         "Top Gun",
         "Back to the Future",
@@ -211,7 +211,8 @@
         "Gettysburg",
         "Jaws",
         "The Trip to Bountiful",
-        "Death Wish"
+        "Death Wish",
+        "Obsession"
       ]
     }
   ],
@@ -260,7 +261,9 @@
     "Kiss of the Spider Woman": 11703,
     "Gone in 60 Seconds": 9679,
     "Inherit the Wind": 103648,
-    "Pat Garrett and Billy the Kid": 11577
+    "Pat Garrett and Billy the Kid": 11577,
+    "Kill Bill: Vol. 2": 393,
+    "Obsession": 1339713
   },
   "tmdb": {
     "To Kill a Mockingbird": {
@@ -882,7 +885,12 @@
       "title": "In the Realm of the Senses",
       "year": 1976
     },
-    "Kill Bill": null,
+    "Kill Bill: Vol. 2": {
+      "id": 393,
+      "poster": "/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg",
+      "title": "Kill Bill: Vol. 2",
+      "year": 2004
+    },
     "Missing in Action": {
       "id": 15379,
       "poster": "/nBrDcnNQca88ed1gRwZ1Q5cjNxE.jpg",
@@ -990,6 +998,12 @@
       "poster": "/rNksI6UiuTgLtBy69WvKT1PrG0R.jpg",
       "title": "Death Wish",
       "year": 1974
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "7smJoGqwMa2JPxydjlv28e"

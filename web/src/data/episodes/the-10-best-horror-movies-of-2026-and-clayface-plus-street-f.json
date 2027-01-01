@@ -470,6 +470,14 @@
         "El Mariachi",
         "Sin City"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Avengers: Doomsday",
+        "Digger",
+        "Fjord"
+      ]
     }
   ],
   "excluded": {
@@ -524,7 +532,10 @@
     "The Exorcist III": 11587,
     "The Exorcist: Martyrs": 1297467,
     "Werwulf": 1421903,
-    "Police Story 4: First Strike": 9404
+    "Police Story 4: First Strike": 9404,
+    "Avengers: Doomsday": 1003596,
+    "Digger": 1248832,
+    "Fjord": 1401459
   },
   "tmdb": {
     "You Can See Everything": {
@@ -1307,6 +1318,24 @@
       "poster": "/i66G50wATMmPrvpP95f0XP6ZdVS.jpg",
       "title": "Sin City",
       "year": 2005
+    },
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "title": "Avengers: Doomsday",
+      "year": 2026
+    },
+    "Digger": {
+      "id": 1248832,
+      "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "title": "Digger",
+      "year": 2026
+    },
+    "Fjord": {
+      "id": 1401459,
+      "poster": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+      "title": "Fjord",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "6kVRnYggP7bR15pij3AaqA"

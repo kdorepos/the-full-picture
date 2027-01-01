@@ -18,17 +18,17 @@
       "note": "The Thomas Crown Affair trailer + a Man of Tomorrow tangent",
       "films": [
         {
-          "title": "The Thomas Crown Affair",
-          "year": 2026,
+          "title": "The Thomas Crown Affair (Michael B. Jordan)",
+          "year": 2027,
           "note": "Michael B. Jordan directs and stars in the new remake opposite Adria Arjona; Sean frames it as his 'drop your nuts' movie-star swing, closest he'll get to Bond."
         },
         {
-          "title": "The Thomas Crown Affair",
+          "title": "The Thomas Crown Affair (John McTiernan)",
           "year": 1999,
           "note": "Amanda's foundational text: McTiernan, Brosnan, Rene Russo. 'A remake, a little cheesy in just the right way.'"
         },
         {
-          "title": "The Thomas Crown Affair",
+          "title": "The Thomas Crown Affair (Norman Jewison)",
           "year": 1968,
           "note": "The original; this makes the new one a reimagining 'twice before.'"
         },
@@ -217,6 +217,14 @@
         "Avengers: Secret Wars",
         "One Night Only"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Disclosure Day",
+        "Backrooms",
+        "Obsession"
+      ]
     }
   ],
   "excluded": {
@@ -244,15 +252,15 @@
     "Frankenstein": 3035,
     "Dracula": 138,
     "Dr. Strangelove": 935,
-    "The Fantastic Four: First Steps": 617126
+    "The Fantastic Four: First Steps": 617126,
+    "The Thomas Crown Affair (Michael B. Jordan)": 615121,
+    "The Thomas Crown Affair (John McTiernan)": 913,
+    "The Thomas Crown Affair (Norman Jewison)": 912,
+    "Disclosure Day": 1275779,
+    "Backrooms": 1083381,
+    "Obsession": 1339713
   },
   "tmdb": {
-    "The Thomas Crown Affair": {
-      "id": 912,
-      "poster": "/oODAwa2AK3fXvK93GCbq7dFLZPi.jpg",
-      "title": "The Thomas Crown Affair",
-      "year": 1968
-    },
     "Man of Tomorrow": {
       "id": 1523140,
       "poster": "/tYLgfKk3cEk7LskgxWyW37Nty01.jpg",
@@ -749,6 +757,42 @@
       "id": 1433367,
       "poster": "/9LGEqZvzI7Tsosf8srwEY48rZsD.jpg",
       "title": "One Night Only",
+      "year": 2026
+    },
+    "The Thomas Crown Affair (Michael B. Jordan)": {
+      "id": 615121,
+      "poster": "/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
+      "title": "The Thomas Crown Affair",
+      "year": 2027
+    },
+    "The Thomas Crown Affair (John McTiernan)": {
+      "id": 913,
+      "poster": "/5yqs1MVlqdIg1DY5adC5jFx3d7j.jpg",
+      "title": "The Thomas Crown Affair",
+      "year": 1999
+    },
+    "The Thomas Crown Affair (Norman Jewison)": {
+      "id": 912,
+      "poster": "/oODAwa2AK3fXvK93GCbq7dFLZPi.jpg",
+      "title": "The Thomas Crown Affair",
+      "year": 1968
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
       "year": 2026
     }
   },

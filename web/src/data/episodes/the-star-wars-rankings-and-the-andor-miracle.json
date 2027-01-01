@@ -221,7 +221,8 @@
         "Flight of the Navigator",
         "Papillon",
         "Super 8",
-        "The Way of the Gun"
+        "The Way of the Gun",
+        "Supergirl"
       ]
     }
   ],
@@ -254,7 +255,8 @@
     ]
   },
   "tmdbOverrides": {
-    "Papillon": 5924
+    "Papillon": 5924,
+    "Supergirl": 1081003
   },
   "tmdb": {
     "Michael Clayton": {
@@ -508,6 +510,12 @@
       "poster": "/wrjMMdgn1a4ChlaBmlzKnb78nr6.jpg",
       "title": "The Way of the Gun",
       "year": 2000
+    },
+    "Supergirl": {
+      "id": 1081003,
+      "poster": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+      "title": "Supergirl",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "1ia9ZdnKWJ7dE6TtEl3r1b"

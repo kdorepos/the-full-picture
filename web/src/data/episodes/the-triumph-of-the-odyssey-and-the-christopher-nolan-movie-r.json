@@ -253,7 +253,11 @@
         "Boogie Nights",
         "Magnolia",
         "Dune: Part Three",
-        "The Passenger"
+        "The Passenger",
+        "Elsinore",
+        "Backrooms",
+        "Spider-Man: Brand New Day",
+        "Toy Story 5"
       ]
     }
   ],
@@ -283,7 +287,11 @@
     "A Talent for Murder": 1084409,
     "Animals": 1236045,
     "Sing Sing": 1155828,
-    "The Passenger": 9652
+    "The Passenger": 9652,
+    "Elsinore": 1599230,
+    "Backrooms": 1083381,
+    "Spider-Man: Brand New Day": 969681,
+    "Toy Story 5": 1084244
   },
   "tmdb": {
     "Avengers: Doomsday": {
@@ -639,6 +647,30 @@
       "poster": "/A8jYH43plz70dNmHy82zAHGTqxN.jpg",
       "title": "The Passenger",
       "year": 1975
+    },
+    "Elsinore": {
+      "id": 1599230,
+      "poster": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+      "title": "Elsinore",
+      "year": 2026
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
+    "Spider-Man: Brand New Day": {
+      "id": 969681,
+      "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026
+    },
+    "Toy Story 5": {
+      "id": 1084244,
+      "poster": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "title": "Toy Story 5",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "7kV01rtm0uP58L4qbCOely"

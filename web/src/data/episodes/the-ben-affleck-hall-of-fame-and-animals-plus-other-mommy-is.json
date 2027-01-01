@@ -373,7 +373,7 @@
     ]
   },
   "tmdbOverrides": {
-    "The Guest": null,
+    "The Guest": 1792937,
     "Hatchet": null,
     "The Good Mother": 104301,
     "Deep Water": 619979,
@@ -442,7 +442,12 @@
       "title": "Paper Tiger",
       "year": 2026
     },
-    "The Guest": null,
+    "The Guest": {
+      "id": 1792937,
+      "poster": null,
+      "title": "The Guest",
+      "year": null
+    },
     "Hatchet": null,
     "Roofman": {
       "id": 1242419,

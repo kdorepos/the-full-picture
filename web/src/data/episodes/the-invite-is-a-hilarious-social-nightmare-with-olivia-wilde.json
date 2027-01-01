@@ -155,10 +155,23 @@
         "The Devil Wears Prada 2",
         "Teenage Mutant Ninja Turtles: Mutant Mayhem"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Fjord",
+        "Disclosure Day",
+        "Backrooms",
+        "Obsession"
+      ]
     }
   ],
   "tmdbOverrides": {
-    "Erupcja": 1337592
+    "Erupcja": 1337592,
+    "Fjord": 1401459,
+    "Disclosure Day": 1275779,
+    "Backrooms": 1083381,
+    "Obsession": 1339713
   },
   "excluded": {
     "TV": [
@@ -335,6 +348,30 @@
       "poster": "/gyh0eECE2IqrW8GWl3KoHBfc45j.jpg",
       "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
       "year": 2023
+    },
+    "Fjord": {
+      "id": 1401459,
+      "poster": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+      "title": "Fjord",
+      "year": 2026
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
     }
   }
 }

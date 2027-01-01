@@ -104,6 +104,13 @@
         "Dune: Part Three",
         "Star Wars"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Fjord",
+        "Primetime"
+      ]
     }
   ],
   "excluded": {
@@ -131,7 +138,9 @@
   },
   "tmdbOverrides": {
     "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)": 1515899,
-    "Pulse": 27324
+    "Pulse": 27324,
+    "Fjord": 1401459,
+    "Primetime": 1375441
   },
   "tmdb": {
     "Backrooms": {
@@ -361,6 +370,18 @@
       "poster": "/6FfCtAuVAW8XJjZ7eWeLibRLWTw.jpg",
       "title": "Star Wars",
       "year": 1977
+    },
+    "Fjord": {
+      "id": 1401459,
+      "poster": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+      "title": "Fjord",
+      "year": 2026
+    },
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
+      "title": "Primetime",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "4nEwZ6AToPSngXrhgoxbSJ"

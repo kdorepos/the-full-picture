@@ -261,6 +261,13 @@
         "Whalefall",
         "Everything"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Disclosure Day",
+        "Resident Evil"
+      ]
     }
   ],
   "excluded": {
@@ -293,7 +300,9 @@
     "Focker In-Law": 1400336,
     "Angry Birds Movie 3": 1300926,
     "Gladys": 1529266,
-    "The Housemaid 2": 1611116
+    "The Housemaid 2": 1611116,
+    "Disclosure Day": 1275779,
+    "Resident Evil": 1423191
   },
   "tmdb": {
     "Digger": {
@@ -824,6 +833,18 @@
       "poster": "/bciVISJs8HteeekySGRYaWCRBaL.jpg",
       "title": "Everything",
       "year": 2004
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
+    },
+    "Resident Evil": {
+      "id": 1423191,
+      "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "title": "Resident Evil",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "6kXKgCjSc0A3EugbZ8LKne"

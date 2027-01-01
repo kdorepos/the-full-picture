@@ -258,7 +258,8 @@
         "The Odyssey",
         "Project Hail Mary",
         "One Battle After Another",
-        "Sinners"
+        "Sinners",
+        "Hamnet"
       ]
     }
   ],
@@ -277,7 +278,8 @@
     "The Odyssey": 1368337,
     "Project Hail Mary": 687163,
     "One Battle After Another": 1054867,
-    "Sinners": 1233413
+    "Sinners": 1233413,
+    "Hamnet": 858024
   },
   "tmdb": {
     "The Last Temptation of Christ": {
@@ -620,6 +622,12 @@
       "id": 1233413,
       "poster": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
       "title": "Sinners",
+      "year": 2025
+    },
+    "Hamnet": {
+      "id": 858024,
+      "poster": "/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+      "title": "Hamnet",
       "year": 2025
     }
   }

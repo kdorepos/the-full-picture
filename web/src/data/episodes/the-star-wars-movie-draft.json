@@ -267,7 +267,10 @@
       "group": "In passing",
       "films": [
         "Project Hail Mary",
-        "Oppenheimer"
+        "Oppenheimer",
+        "The Odyssey",
+        "The Devil Wears Prada 2",
+        "Top Gun: Maverick"
       ]
     }
   ],
@@ -417,10 +420,31 @@
       "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
       "title": "Oppenheimer",
       "year": 2023
+    },
+    "The Odyssey": {
+      "id": 1368337,
+      "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "title": "The Odyssey",
+      "year": 2026
+    },
+    "The Devil Wears Prada 2": {
+      "id": 1314481,
+      "poster": "/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg",
+      "title": "The Devil Wears Prada 2",
+      "year": 2026
+    },
+    "Top Gun: Maverick": {
+      "id": 361743,
+      "poster": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+      "title": "Top Gun: Maverick",
+      "year": 2022
     }
   },
   "tmdbOverrides": {
     "Project Hail Mary": 687163,
-    "Oppenheimer": 872585
+    "Oppenheimer": 872585,
+    "The Odyssey": 1368337,
+    "The Devil Wears Prada 2": 1314481,
+    "Top Gun: Maverick": 361743
   }
 }

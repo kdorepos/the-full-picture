@@ -773,7 +773,16 @@
       ]
     }
   ],
-  "referenced": [],
+  "referenced": [
+    {
+      "group": "In passing",
+      "films": [
+        "Disclosure Day",
+        "Obsession",
+        "Toy Story 5"
+      ]
+    }
+  ],
   "excluded": {
     "TV": [
       "Survivor 50",
@@ -792,7 +801,10 @@
     "Che": 8881,
     "The Fantastic Four: First Steps": 617126,
     "Jack of Spades": 1486200,
-    "Fatherland": 1437696
+    "Fatherland": 1437696,
+    "Disclosure Day": 1275779,
+    "Obsession": 1339713,
+    "Toy Story 5": 1084244
   },
   "tmdb": {
     "F1": {
@@ -1832,6 +1844,24 @@
       "poster": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
       "title": "Spider-Man: Into the Spider-Verse",
       "year": 2018
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
+    },
+    "Toy Story 5": {
+      "id": 1084244,
+      "poster": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "title": "Toy Story 5",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "0ExMPIr70vhn11mKCJOBWP"

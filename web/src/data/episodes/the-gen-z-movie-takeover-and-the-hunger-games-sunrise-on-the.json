@@ -321,7 +321,10 @@
         "Sinners",
         "Paint Your Wagon",
         "Around the World in 80 Days",
-        "Dune: Part Three"
+        "Dune: Part Three",
+        "Backrooms",
+        "Obsession",
+        "Artificial"
       ]
     }
   ],
@@ -752,11 +755,32 @@
       "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "title": "Dune: Part Three",
       "year": 2026
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
+    },
+    "Artificial": {
+      "id": 1492198,
+      "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "title": "Artificial",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "3DIQ8IsI9mKh3g82xz6Qnw",
   "tmdbOverrides": {
     "The Further Mis-Adventures of Cliff Booth": 1457866,
-    "Dune: Part Three": 1170608
+    "Dune: Part Three": 1170608,
+    "Backrooms": 1083381,
+    "Obsession": 1339713,
+    "Artificial": 1492198
   }
 }

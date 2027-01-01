@@ -373,7 +373,9 @@
         "Harry Potter",
         "The Lord of the Rings",
         "Ares",
-        "Howards End"
+        "Howards End",
+        "Backrooms",
+        "Obsession"
       ]
     },
     {
@@ -406,9 +408,7 @@
       "Liquid Television"
     ],
     "Web": [
-      "Amazing Digital Circus",
-      "The Backrooms",
-      "Obsession"
+      "Amazing Digital Circus"
     ],
     "Games": [
       "Call of Duty",
@@ -437,7 +437,9 @@
     "Alien": 348,
     "Alien 3": 8077,
     "Howards End": 8293,
-    "The Devil's Mouth": 1481343
+    "The Devil's Mouth": 1481343,
+    "Backrooms": 1083381,
+    "Obsession": 1339713
   },
   "tmdb": {
     "Mutiny": {
@@ -970,6 +972,18 @@
       "poster": "/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
       "title": "The Thomas Crown Affair",
       "year": 2027
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "2BxPTEyvjIl1MFbJeopskR"

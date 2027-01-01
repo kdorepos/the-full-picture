@@ -253,6 +253,12 @@
         "I Play Rocky",
         "Ebenezer"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "La Bola Negra"
+      ]
     }
   ],
   "excluded": {
@@ -282,7 +288,8 @@
   },
   "tmdbOverrides": {
     "King Kong": 244,
-    "Ramayana: Rise of a Legend": 656908
+    "Ramayana: Rise of a Legend": 656908,
+    "La Bola Negra": 1422041
   },
   "tmdb": {
     "Supergirl": {
@@ -661,6 +668,12 @@
       "id": 1567605,
       "poster": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
       "title": "Ebenezer",
+      "year": 2026
+    },
+    "La Bola Negra": {
+      "id": 1422041,
+      "poster": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "title": "LA BOLA NEGRA",
       "year": 2026
     }
   },

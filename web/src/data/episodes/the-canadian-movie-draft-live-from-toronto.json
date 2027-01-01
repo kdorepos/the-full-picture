@@ -492,7 +492,8 @@
         "Exotica",
         "Mallrats",
         "Dune: Part Three",
-        "Neighboring Sounds"
+        "Neighboring Sounds",
+        "Disclosure Day"
       ]
     }
   ],
@@ -1208,6 +1209,12 @@
       "poster": "/gX5bvUtJZaBjWwq8lSwGOIJN5jM.jpg",
       "title": "Neighboring Sounds",
       "year": 2012
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
     }
   },
   "tmdbOverrides": {
@@ -1216,7 +1223,8 @@
     "The Thomas Crown Affair": 912,
     "Ghostbusters": 620,
     "Goin' Down the Road": 44606,
-    "Ghosts of Mississippi": 31908
+    "Ghosts of Mississippi": 31908,
+    "Disclosure Day": 1275779
   },
   "spotifyEpisodeId": "7fiMWO08buw6irOe8N2Dxc"
 }

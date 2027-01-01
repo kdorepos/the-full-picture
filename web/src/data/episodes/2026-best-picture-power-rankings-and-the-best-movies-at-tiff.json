@@ -315,7 +315,9 @@
         "They Live",
         "The Exorcist",
         "Exorcist II: The Heretic",
-        "Boorman and the Devil"
+        "Boorman and the Devil",
+        "Avengers: Doomsday",
+        "Sentimental Value"
       ]
     }
   ],
@@ -346,7 +348,9 @@
     "The Chronicles of Narnia: The Magician's Nephew": 1147572,
     "Los Bastardos": 8931,
     "Werwulf": 1421903,
-    "Evil Dead 2": 765
+    "Evil Dead 2": 765,
+    "Avengers: Doomsday": 1003596,
+    "Sentimental Value": 1124566
   },
   "tmdb": {
     "The Further Misadventures of Cliff Booth": {
@@ -810,6 +814,18 @@
       "poster": "/gAjei5EpYkyRVB0DP9vKaQGtJSA.jpg",
       "title": "Boorman and the Devil",
       "year": 2026
+    },
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "title": "Avengers: Doomsday",
+      "year": 2026
+    },
+    "Sentimental Value": {
+      "id": 1124566,
+      "poster": "/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg",
+      "title": "Sentimental Value",
+      "year": 2025
     }
   },
   "spotifyEpisodeId": "4R0VxMEBrfoHXns8XjnqWX"

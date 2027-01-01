@@ -490,7 +490,8 @@
         "August: Osage County",
         "The Professionals",
         "In Cold Blood",
-        "Let's Get Harry"
+        "Let's Get Harry",
+        "The Social Reckoning"
       ]
     }
   ],
@@ -1380,11 +1381,18 @@
       "poster": "/qyKxAZbcnzmn24oATeUX7DqQ7aB.jpg",
       "title": "Let's Get Harry",
       "year": 1986
+    },
+    "The Social Reckoning": {
+      "id": 1281331,
+      "poster": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+      "title": "The Social Reckoning",
+      "year": 2026
     }
   },
   "tmdbOverrides": {
     "Bye Bye Birdie": 25167,
-    "French Connection II": 10711
+    "French Connection II": 10711,
+    "The Social Reckoning": 1281331
   },
   "spotifyEpisodeId": "19uepCTLwjwhOIORfpFsRk"
 }

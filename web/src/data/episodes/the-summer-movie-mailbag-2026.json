@@ -89,7 +89,7 @@
     {
       "kind": "discussion",
       "heading": "The mailbag",
-      "note": "600 questions, sifted by Jack Sanders and Lucas Cavanaugh",
+      "note": "600 questions, sifted by Jack Sanders and Lucas Cavanagh",
       "films": [
         {
           "title": "The Odyssey",
@@ -344,7 +344,11 @@
         "A Bigger Splash",
         "Michael Clayton",
         "The Holdovers",
-        "Digger"
+        "Digger",
+        "Weapons",
+        "Fjord",
+        "Artificial",
+        "The Mandalorian and Grogu"
       ]
     }
   ],
@@ -908,6 +912,30 @@
       "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "title": "Digger",
       "year": 2026
+    },
+    "Weapons": {
+      "id": 1078605,
+      "poster": "/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
+      "title": "Weapons",
+      "year": 2025
+    },
+    "Fjord": {
+      "id": 1401459,
+      "poster": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+      "title": "Fjord",
+      "year": 2026
+    },
+    "Artificial": {
+      "id": 1492198,
+      "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "title": "Artificial",
+      "year": 2026
+    },
+    "The Mandalorian and Grogu": {
+      "id": 1228710,
+      "poster": "/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg",
+      "title": "The Mandalorian and Grogu",
+      "year": 2026
     }
   },
   "tmdbOverrides": {
@@ -916,7 +944,11 @@
     "Mr. Irrelevant": 1372443,
     "Primetime": 1375441,
     "Oasis: Don't Look Back in Anger": 1447853,
-    "The Pride of the Yankees": 19140
+    "The Pride of the Yankees": 19140,
+    "Weapons": 1078605,
+    "Fjord": 1401459,
+    "Artificial": 1492198,
+    "The Mandalorian and Grogu": 1228710
   },
   "spotifyEpisodeId": "1usw2AERwpyryKRciaDfb8"
 }

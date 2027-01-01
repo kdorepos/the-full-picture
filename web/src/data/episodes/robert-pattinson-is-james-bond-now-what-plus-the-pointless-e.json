@@ -94,32 +94,32 @@
           "note": "No. 1, and Amanda's lock. Michael Caine, surprisingly faithful."
         },
         {
-          "title": "Scrooge",
+          "title": "Scrooge (Alastair Sim)",
           "year": 1951,
           "note": "Alastair Sim; legitimately good and the version that set the template."
         },
         {
-          "title": "A Christmas Carol",
+          "title": "A Christmas Carol (Reginald Owen)",
           "year": 1938,
           "note": "Solid, modest MGM talkie; 'it's fine.'"
         },
         {
-          "title": "A Christmas Carol",
+          "title": "A Christmas Carol (Patrick Stewart)",
           "year": 1999,
           "note": "Patrick Stewart; worth checking out despite a janky TV-movie production."
         },
         {
-          "title": "Scrooge",
+          "title": "Scrooge (Seymour Hicks)",
           "year": 1935,
           "note": "Faithful but modest early talkie."
         },
         {
-          "title": "Scrooge",
+          "title": "Scrooge (Albert Finney)",
           "year": 1970,
           "note": "Albert Finney musical; strange, songs aren't great, Scrooge too young."
         },
         {
-          "title": "A Christmas Carol",
+          "title": "A Christmas Carol (George C. Scott)",
           "year": 1984,
           "note": "George C. Scott, surrounded by a janky TV production."
         },
@@ -134,7 +134,7 @@
           "note": "Bill Murray; Sean finds it mean and unsuccessful."
         },
         {
-          "title": "A Christmas Carol",
+          "title": "A Christmas Carol (Jim Carrey)",
           "year": 2009,
           "note": "Last. Zemeckis motion-capture with Jim Carrey; nearly made Amanda quit the podcast."
         }
@@ -322,7 +322,8 @@
         "Sense and Sensibility",
         "A Christmas Story",
         "National Lampoon's Christmas Vacation",
-        "The Polar Express"
+        "The Polar Express",
+        "Primetime"
       ]
     },
     {
@@ -385,7 +386,15 @@
     "The Masque of the Red Death": 1421337,
     "The French Dispatch": 542178,
     "Sister": 102000,
-    "Notre Salut": 1318864
+    "Notre Salut": 1318864,
+    "Scrooge (Seymour Hicks)": 41118,
+    "Scrooge (Alastair Sim)": 13188,
+    "Scrooge (Albert Finney)": 13765,
+    "A Christmas Carol (Reginald Owen)": 25842,
+    "A Christmas Carol (George C. Scott)": 13189,
+    "A Christmas Carol (Patrick Stewart)": 16716,
+    "A Christmas Carol (Jim Carrey)": 17979,
+    "Primetime": 1375441
   },
   "tmdb": {
     "Casino Royale": {
@@ -459,18 +468,6 @@
       "poster": "/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
       "title": "The Muppet Christmas Carol",
       "year": 1992
-    },
-    "Scrooge": {
-      "id": 13765,
-      "poster": "/eadjJGFdbZdhXSjtokmay7NjVHi.jpg",
-      "title": "Scrooge",
-      "year": 1970
-    },
-    "A Christmas Carol": {
-      "id": 17979,
-      "poster": "/xNwlAIdx1Ln28GRiQttUP9Gojy2.jpg",
-      "title": "A Christmas Carol",
-      "year": 2009
     },
     "Spirited": {
       "id": 632856,
@@ -897,6 +894,54 @@
       "id": 1248832,
       "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "title": "Digger",
+      "year": 2026
+    },
+    "Scrooge (Seymour Hicks)": {
+      "id": 41118,
+      "poster": "/vqRuJyux0KEr4vojK9ytXIrEU46.jpg",
+      "title": "Scrooge",
+      "year": 1935
+    },
+    "Scrooge (Alastair Sim)": {
+      "id": 13188,
+      "poster": "/sxLRt2u5xgUgkrIAPyE0KiiSVnX.jpg",
+      "title": "Scrooge",
+      "year": 1951
+    },
+    "Scrooge (Albert Finney)": {
+      "id": 13765,
+      "poster": "/eadjJGFdbZdhXSjtokmay7NjVHi.jpg",
+      "title": "Scrooge",
+      "year": 1970
+    },
+    "A Christmas Carol (Reginald Owen)": {
+      "id": 25842,
+      "poster": "/cvr7x3CjBMsHv2GptR0tcFddMSa.jpg",
+      "title": "A Christmas Carol",
+      "year": 1938
+    },
+    "A Christmas Carol (George C. Scott)": {
+      "id": 13189,
+      "poster": "/m3T3iLdE6J5PrqvvP0XNHBvM2bm.jpg",
+      "title": "A Christmas Carol",
+      "year": 1984
+    },
+    "A Christmas Carol (Patrick Stewart)": {
+      "id": 16716,
+      "poster": "/oi1NcVDXlFEsdpLp37BJmFbVlg9.jpg",
+      "title": "A Christmas Carol",
+      "year": 1999
+    },
+    "A Christmas Carol (Jim Carrey)": {
+      "id": 17979,
+      "poster": "/xNwlAIdx1Ln28GRiQttUP9Gojy2.jpg",
+      "title": "A Christmas Carol",
+      "year": 2009
+    },
+    "Primetime": {
+      "id": 1375441,
+      "poster": "/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
+      "title": "Primetime",
       "year": 2026
     }
   },

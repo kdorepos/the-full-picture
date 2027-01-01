@@ -140,6 +140,12 @@
         "Book Club: The Next Chapter",
         "Summer Camp"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "The Invite"
+      ]
     }
   ],
   "excluded": {
@@ -462,11 +468,18 @@
       "poster": "/9RrcqS0kT5weSqS853WGWFDEATZ.jpg",
       "title": "Summer Camp",
       "year": 2024
+    },
+    "The Invite": {
+      "id": 950028,
+      "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "title": "The Invite",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "1808yAa5grepeReKPIlq9U",
   "tmdbOverrides": {
     "Sleeper": 11561,
-    "The Good Mother": 104301
+    "The Good Mother": 104301,
+    "The Invite": 950028
   }
 }

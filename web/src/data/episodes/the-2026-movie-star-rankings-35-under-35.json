@@ -250,7 +250,7 @@
         },
         {
           "title": "The Thomas Crown Affair",
-          "year": 2026,
+          "year": 2027,
           "note": "Adria Arjona and Michael B. Jordan."
         },
         {
@@ -1040,7 +1040,8 @@
         "Barbie",
         "A Big Bold Beautiful Journey",
         "The Hours",
-        "Frankenstein"
+        "Frankenstein",
+        "The Devil Wears Prada 2"
       ]
     }
   ],
@@ -2241,13 +2242,20 @@
       "poster": "/4myDtowDJQPQnkEDB1IWGtJR1Fo.jpg",
       "title": "The Hours",
       "year": 2002
+    },
+    "The Devil Wears Prada 2": {
+      "id": 1314481,
+      "poster": "/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg",
+      "title": "The Devil Wears Prada 2",
+      "year": 2026
     }
   },
   "tmdbOverrides": {
     "The Fantastic Four: First Steps": 617126,
     "Ella McCay": 1206008,
     "The Julia Set": 1376284,
-    "Porto Rico": 1408761
+    "Porto Rico": 1408761,
+    "The Devil Wears Prada 2": 1314481
   },
   "spotifyEpisodeId": "0L1O1wTlwsi3lnp87asKWD"
 }

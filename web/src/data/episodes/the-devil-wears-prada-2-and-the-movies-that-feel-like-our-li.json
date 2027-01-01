@@ -91,11 +91,27 @@
         "Hubie Halloween",
         "Backrooms"
       ]
+    },
+    {
+      "group": "Barbenheimer comparison",
+      "films": [
+        "Oppenheimer"
+      ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Paper Tiger",
+        "The Social Reckoning"
+      ]
     }
   ],
   "tmdbOverrides": {
     "Naked": 21450,
-    "Backrooms": 1083381
+    "Backrooms": 1083381,
+    "Oppenheimer": 872585,
+    "Paper Tiger": 1381273,
+    "The Social Reckoning": 1281331
   },
   "excluded": {
     "TV": [
@@ -344,6 +360,24 @@
       "id": 1083381,
       "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
       "title": "Backrooms",
+      "year": 2026
+    },
+    "Oppenheimer": {
+      "id": 872585,
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "title": "Oppenheimer",
+      "year": 2023
+    },
+    "Paper Tiger": {
+      "id": 1381273,
+      "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "title": "Paper Tiger",
+      "year": 2026
+    },
+    "The Social Reckoning": {
+      "id": 1281331,
+      "poster": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+      "title": "The Social Reckoning",
       "year": 2026
     }
   },

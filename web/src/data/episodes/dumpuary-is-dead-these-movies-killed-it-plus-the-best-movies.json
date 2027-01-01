@@ -385,7 +385,8 @@
     {
       "group": "In passing",
       "films": [
-        "One Battle After Another"
+        "One Battle After Another",
+        "Backrooms"
       ]
     }
   ],
@@ -422,7 +423,8 @@
     "The Trip": 63578,
     "Precious": 25793,
     "The Birth of a Nation": 339408,
-    "One Battle After Another": 1054867
+    "One Battle After Another": 1054867,
+    "Backrooms": 1083381
   },
   "tmdb": {
     "Iron Lung": {
@@ -1024,6 +1026,12 @@
       "poster": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
       "title": "One Battle After Another",
       "year": 2025
+    },
+    "Backrooms": {
+      "id": 1083381,
+      "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "title": "Backrooms",
+      "year": 2026
     }
   },
   "spotifyEpisodeId": "1VNorsxcBtD5uDoTV56zA6"

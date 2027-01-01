@@ -270,7 +270,7 @@
         "Wish",
         "Hexed",
         "Ebenezer",
-        "A Christmas Carol"
+        "A Christmas Carol (multiple adaptations)"
       ]
     },
     {
@@ -365,6 +365,12 @@
         "The Further Mis-Adventures of Cliff Booth",
         "A Few Good Men"
       ]
+    },
+    {
+      "group": "Barbenheimer comparison",
+      "films": [
+        "Barbie"
+      ]
     }
   ],
   "excluded": {
@@ -405,7 +411,9 @@
     "Gondhal": 1576389,
     "Sons of the Neon Night": 478798,
     "Roqia": 1516534,
-    "The Further Mis-Adventures of Cliff Booth": 1457866
+    "The Further Mis-Adventures of Cliff Booth": 1457866,
+    "Barbie": 346698,
+    "A Christmas Carol (multiple adaptations)": null
   },
   "tmdb": {
     "You Can See Everything": {
@@ -683,12 +691,6 @@
       "poster": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
       "title": "Ebenezer",
       "year": 2026
-    },
-    "A Christmas Carol": {
-      "id": 17979,
-      "poster": "/xNwlAIdx1Ln28GRiQttUP9Gojy2.jpg",
-      "title": "A Christmas Carol",
-      "year": 2009
     },
     "Casino Royale": {
       "id": 36557,
@@ -1067,7 +1069,14 @@
       "poster": "/rLOk4z9zL1tTukIYV56P94aZXKk.jpg",
       "title": "A Few Good Men",
       "year": 1992
-    }
+    },
+    "Barbie": {
+      "id": 346698,
+      "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "title": "Barbie",
+      "year": 2023
+    },
+    "A Christmas Carol (multiple adaptations)": null
   },
   "spotifyEpisodeId": "1Df5CIF1omJGuUxoKk9ldy"
 }

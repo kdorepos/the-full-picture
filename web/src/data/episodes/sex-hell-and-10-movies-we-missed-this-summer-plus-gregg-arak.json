@@ -270,6 +270,14 @@
         "Insidious",
         "Spa Weekend"
       ]
+    },
+    {
+      "group": "In passing",
+      "films": [
+        "Avengers: Doomsday",
+        "The Invite",
+        "Spider-Man: Brand New Day"
+      ]
     }
   ],
   "excluded": {
@@ -308,7 +316,10 @@
     "Minions & Monsters": 1315772,
     "Voicemails for Isabelle": 614945,
     "Avatar Aang: The Last Airbender": 980431,
-    "The Rivals of Amziah King": 1124142
+    "The Rivals of Amziah King": 1124142,
+    "Avengers: Doomsday": 1003596,
+    "The Invite": 950028,
+    "Spider-Man: Brand New Day": 969681
   },
   "tmdb": {
     "The Odyssey": {
@@ -891,6 +902,24 @@
       "id": 1341138,
       "poster": "/d2Ga7lZI4c19YGcIH09vj9mDZKU.jpg",
       "title": "Spa Weekend",
+      "year": 2026
+    },
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "title": "Avengers: Doomsday",
+      "year": 2026
+    },
+    "The Invite": {
+      "id": 950028,
+      "poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "title": "The Invite",
+      "year": 2026
+    },
+    "Spider-Man: Brand New Day": {
+      "id": 969681,
+      "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "title": "Spider-Man: Brand New Day",
       "year": 2026
     }
   },

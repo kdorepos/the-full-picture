@@ -331,7 +331,8 @@
     {
       "group": "In passing",
       "films": [
-        "Oppenheimer"
+        "Oppenheimer",
+        "Artificial"
       ]
     }
   ],
@@ -366,7 +367,8 @@
     "Mortal Kombat 2": 931285,
     "Minions 3": 1315772,
     "Ready or Not 2": 1266127,
-    "Oppenheimer": 872585
+    "Oppenheimer": 872585,
+    "Artificial": 1492198
   },
   "tmdb": {
     "Dune: Part Three": {
@@ -932,6 +934,12 @@
       "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
       "title": "Oppenheimer",
       "year": 2023
+    },
+    "Artificial": {
+      "id": 1492198,
+      "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "title": "Artificial",
+      "year": 2026
     }
   }
 }

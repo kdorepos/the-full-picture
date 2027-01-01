@@ -646,7 +646,9 @@
         "Boogie Nights",
         "Sometimes a Great Notion",
         "The Magnificent Seven",
-        "The Devil Wears Prada 2"
+        "The Devil Wears Prada 2",
+        "Avengers: Doomsday",
+        "Disclosure Day"
       ]
     }
   ],
@@ -669,7 +671,9 @@
     "Sirat": 1151272,
     "I'm Still Here": 1000837,
     "The Magnificent Seven": 333484,
-    "Point Blank": 26039
+    "Point Blank": 26039,
+    "Avengers: Doomsday": 1003596,
+    "Disclosure Day": 1275779
   },
   "tmdb": {
     "One Battle After Another": {
@@ -1138,6 +1142,18 @@
       "id": 1314481,
       "poster": "/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg",
       "title": "The Devil Wears Prada 2",
+      "year": 2026
+    },
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "title": "Avengers: Doomsday",
+      "year": 2026
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
       "year": 2026
     }
   },

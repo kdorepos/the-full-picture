@@ -302,7 +302,9 @@
         "Christmas Evil",
         "The Irishman",
         "Field of Dreams",
-        "Weapons"
+        "Weapons",
+        "Fjord",
+        "Disclosure Day"
       ]
     }
   ],
@@ -899,13 +901,27 @@
       "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "title": "Digger",
       "year": 2026
+    },
+    "Fjord": {
+      "id": 1401459,
+      "poster": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+      "title": "Fjord",
+      "year": 2026
+    },
+    "Disclosure Day": {
+      "id": 1275779,
+      "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "title": "Disclosure Day",
+      "year": 2026
     }
   },
   "tmdbOverrides": {
     "Halloween (2018)": 424139,
     "Rob Zombie's Halloween": 2082,
     "Rob Zombie's Halloween II": 24150,
-    "Digger": 1248832
+    "Digger": 1248832,
+    "Fjord": 1401459,
+    "Disclosure Day": 1275779
   },
   "spotifyEpisodeId": "3IkzmzeqTcRyQLjH6e70tj"
 }

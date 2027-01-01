@@ -350,7 +350,9 @@
         "Minions",
         "Moneyball",
         "Chariots of Fire",
-        "The Odyssey"
+        "The Odyssey",
+        "Avengers: Doomsday",
+        "Obsession"
       ]
     }
   ],
@@ -371,7 +373,9 @@
     "Barabbas": 24248,
     "Prince of the City": 32047,
     "Birdman": 194662,
-    "The Odyssey": 1368337
+    "The Odyssey": 1368337,
+    "Avengers: Doomsday": 1003596,
+    "Obsession": 1339713
   },
   "tmdb": {
     "Tenet": {
@@ -1278,6 +1282,18 @@
       "id": 1368337,
       "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "title": "The Odyssey",
+      "year": 2026
+    },
+    "Avengers: Doomsday": {
+      "id": 1003596,
+      "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "title": "Avengers: Doomsday",
+      "year": 2026
+    },
+    "Obsession": {
+      "id": 1339713,
+      "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "title": "Obsession",
       "year": 2026
     }
   },

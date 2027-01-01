@@ -296,7 +296,8 @@
     "Knuckleball": 111174,
     "War of the Worlds": 74,
     "Sugar": 17003,
-    "National Lampoon's Barely Legal": 15276
+    "National Lampoon's Barely Legal": 15276,
+    "Avengers: Endgame Encore": 299534
   },
   "tmdb": {
     "Bull Durham": {
@@ -678,7 +679,12 @@
       "title": "The Naked Gun",
       "year": 2025
     },
-    "Avengers: Endgame Encore": null,
+    "Avengers: Endgame Encore": {
+      "id": 299534,
+      "poster": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "title": "Avengers: Endgame",
+      "year": 2019
+    },
     "Captain Marvel": {
       "id": 299537,
       "poster": "/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",

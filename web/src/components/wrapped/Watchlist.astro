@@ -1,0 +1,68 @@
+---
+import { panel, watchlist } from '../../lib/wrapped2026';
+const lists = [
+  { name:'All 18 films', picks:watchlist, key:'all' },
+  ...panel.map(p => ({...p,key:p.first.toLowerCase()})),
+];
+const csv = (picks:typeof watchlist) => {
+  const rows = picks.map(p => `"${p.title.replaceAll('"','""')}",${p.year},${p.id}`);
+  return 'data:text/csv;charset=utf-8,' + encodeURIComponent(['Title,Year,tmdbID',...rows].join('\r\n')+'\r\n');
+};
+---
+<div id="watchlist" class="encore">
+  <h3>Take the Top Fives home.</h3>
+  <p>Four lists, 20 picks, <b>{watchlist.length} different films</b>. Save the whole set or one panelist’s picks in rank order.</p>
+  <div class="tools">
+    <select aria-label="Watchlist" hidden>
+      {lists.map(list => <option>{list.name}</option>)}
+    </select>
+    {lists.map(list => (
+      <a class="cta" href={csv(list.picks)} download={`the-full-picture-2026-${list.key}.csv`}>
+        <span class="file-label">{list.name} · </span>Download CSV ↓
+      </a>
+    ))}
+  </div>
+  <details>
+    <summary>See the films</summary>
+    {lists.map(({picks,key},i) => (
+      <ol hidden={i!==0} class:list={[{ ranked:key!=='all' }]}>
+        {picks.map((film,j) => (
+          <li>
+            <a href={'/movie/'+film.id}>
+              <img width="48" height="72" src={'https://image.tmdb.org/t/p/w185'+film.poster} alt="" loading="lazy"/>
+              <span>{key!=='all' && <small>#{j+1}</small>}{film.title}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    ))}
+  </details>
+</div>
+<style>
+  .tools { margin-top:1.3rem; }
+  select { min-height:48px; padding:.65rem 2rem .65rem .75rem; border:var(--rule); background:var(--curtain); color:var(--ivory); font:400 1rem var(--sans); }
+  .file-label { margin-right:.4rem; }
+  details { margin-top:.55rem; }
+  ol { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 1.1rem; list-style:none; margin:0; padding:0; }
+  li a { display:flex; gap:.8rem; align-items:center; min-height:100%; padding:.7rem 0; border-top:1px solid var(--line); }
+  li a:hover { color:var(--gold); }
+  img { flex:none; object-fit:cover; }
+  small { display:block; font:400 .8rem var(--mono); color:var(--brass); }
+  @media(max-width:740px){ ol { grid-template-columns:1fr 1fr; } }
+  @media(max-width:500px){ ol { grid-template-columns:1fr; } select,.tools a { width:100%; } }
+</style>
+<script>
+  const shelf = document.querySelector('#watchlist')!;
+  const select = shelf.querySelector('select')!;
+  const files = shelf.querySelectorAll<HTMLAnchorElement>('a[download]');
+  const lists = shelf.querySelectorAll('ol');
+  function choose() {
+    files.forEach((file,i) => {
+      file.hidden = lists[i].hidden = select.selectedIndex!==i;
+      file.querySelector<HTMLElement>('.file-label')!.hidden = true;
+    });
+  }
+  select.hidden = false;
+  select.addEventListener('change',choose);
+  choose();
+</script>

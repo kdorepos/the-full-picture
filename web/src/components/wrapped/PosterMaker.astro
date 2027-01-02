@@ -1,0 +1,192 @@
+---
+import { watchlist } from '../../lib/wrapped2026';
+---
+<div class="encore" id="your-five" hidden>
+  <details class="expander">
+    <summary>Make your own Top Five poster</summary>
+    <div class="studio" data-starters={JSON.stringify(watchlist.map(({id,title,year})=>({id,title,year})))}>
+      <div>
+        <p class="fine">Choose five movies mentioned on the show in 2026. Older releases count, too. Your picks stay in this browser.</p>
+        <div class="finder">
+          <label for="film-query" class="eyebrow">Find a film</label>
+          <input id="film-query" type="search" autocomplete="off" placeholder="Search by title or year" />
+          <p class="fine" role="status" id="film-count"></p>
+          <div class="matches"></div>
+        </div>
+        <div class="order">
+          <div class="eyebrow" role="status" id="pick-count"></div>
+          <ol aria-label="Your ranked films"></ol>
+        </div>
+      </div>
+      <div class="proof">
+        <canvas width="1080" height="1350" role="img" aria-label="The Full Picture poster preview of your ranked films"></canvas>
+        <div class="tools" hidden>
+          <a download="my-top-five-2026.png" class="cta primary">Save poster ↓</a>
+          <button type="button" class="cta" hidden>Share poster</button>
+        </div>
+        <p class="fine" role="status" id="poster-status">Add five films to save a PNG.</p>
+      </div>
+    </div>
+  </details>
+</div>
+<style>
+  #your-five { margin-top:.25rem; }
+  .studio { display:grid; grid-template-columns:1.12fr 1fr; gap:clamp(1.5rem,5vw,4rem); padding:.75rem 0 2rem; }
+  .proof { max-width:26rem; width:100%; justify-self:center; }
+  canvas { display:block; width:100%; height:auto; box-shadow:0 12px 24px var(--ink); }
+  .tools { margin:1.4rem 0 0; justify-content:center; }
+  #poster-status { text-align:center; margin-top:1rem; }
+  .finder,.order { margin-top:1.3rem; }
+  #film-query { width:100%; background:var(--ink); color:var(--ivory); border:var(--rule); font:400 1rem var(--sans); padding:.9rem; margin:.45rem 0; }
+  .matches { margin-top:.5rem; max-height:15rem; overflow:auto; }
+  .order ol { list-style:none; padding:0; margin:.45rem 0; }
+  .studio :global(.matches button),.studio :global(.order li) { width:100%; display:flex; align-items:center; gap:.5rem; min-height:48px; text-align:left; font:400 .98rem/1.3 var(--sans); color:var(--ivory); border-bottom:1px solid var(--line); padding:.25rem; }
+  .studio :global(.matches button:hover),.studio :global(.order button:hover:enabled) { background:var(--velvet); }
+  .studio :global(.matches button::after) { content:'+'; margin-left:auto; color:var(--gold); font:400 1.1rem var(--mono); }
+  .studio :global(.matches button:focus-visible) { outline-offset:-2px; }
+  .studio :global(.order span) { margin-right:auto; }
+  .studio :global(.order li) { gap:.15rem; }
+  .studio :global(.order button) { border:0; background:transparent; color:var(--gold); min-width:44px; min-height:44px; font-size:1.2rem; cursor:pointer; }
+  .studio :global(.order button:disabled) { color:var(--faint); cursor:default; }
+  .studio :global(.order small) { font:400 .84rem var(--mono); color:var(--brass); margin-right:.5rem; }
+  @media (max-width:430px) {
+    .studio :global(.order li) { flex-wrap:wrap; }
+    .studio :global(.order span) { width:calc(100% - 2.25rem); overflow-wrap:anywhere; }
+    .studio :global(.order button:first-of-type) { margin-left:auto; }
+  }
+  @media (max-width:760px){ .studio { grid-template-columns:minmax(0,1fr); } }
+</style>
+<script>
+  import { drawPoster, type PickFilm } from '../../lib/wrappedPoster';
+
+  const maker = document.querySelector<HTMLElement>('#your-five')!;
+  const studio = maker.querySelector<HTMLElement>('.studio')!;
+  const canvas = studio.querySelector('canvas')!;
+  const search = studio.querySelector('input')!;
+  const results = studio.querySelector<HTMLElement>('.matches')!;
+  const choices = studio.querySelector('ol')!;
+  const count = studio.querySelector('#film-count')!;
+  const actions = studio.querySelector<HTMLElement>('.tools')!;
+  const download = actions.querySelector('a')!;
+  const share = actions.querySelector('button')!;
+  const status = studio.querySelector('#poster-status')!;
+  const picks: PickFilm[] = [];
+  const starters: PickFilm[] = JSON.parse(studio.dataset.starters!);
+  let library = starters;
+  let ready = false;
+  let loading = false;
+  let png: File | undefined;
+  let revision = 0;
+
+  const normalize = (s:string) => s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+  function button(text:string, action:()=>void) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = text;
+    b.addEventListener('click',action);
+    return b;
+  }
+
+  function find() {
+    results.replaceChildren();
+    const q = normalize(search.value);
+    const movies = (q ? library : starters).filter(f => !picks.some(p=>p.id===f.id) &&
+      normalize(f.title+' '+(f.year??'')).includes(q));
+    if (q) {
+      const score = (f:PickFilm) => normalize(f.title)===q ? 0 : normalize(f.title).startsWith(q) ? 1 : 2;
+      movies.sort((a,b) => score(a)-score(b));
+    }
+    const shown = movies.slice(0,40);
+    count.textContent = loading ? 'Loading the film archive…' : !ready ? 'Showing year-end picks only. Reopen to retry the archive.' :
+      !q ? 'From the panel’s Top Fives' : movies.length>40 ? 'Showing 40 of '+movies.length+' matches. Keep typing to narrow the list.' :
+      movies.length ? movies.length+' available' : 'No available matches. Try another title.';
+    for (const movie of shown) {
+      const label = movie.title + (movie.year?' ('+movie.year+')':'');
+      const b = button(label, () => {
+        picks.push(movie);
+        search.value='';
+        update();
+        if (picks.length<5) search.focus();
+        else choices.querySelector<HTMLButtonElement>('li:last-child button')?.focus();
+      });
+      b.setAttribute('aria-label','Add '+label);
+      results.append(b);
+    }
+    results.scrollTop=0;
+  }
+
+  function paint() {
+    const current = ++revision;
+    drawPoster(canvas,picks);
+    actions.hidden=true;
+    if (png) URL.revokeObjectURL(download.href);
+    png=undefined;
+    status.textContent='Add five films to save a PNG.';
+    if (picks.length!==5) return;
+    status.textContent='Preparing your poster…';
+    canvas.toBlob(blob => {
+      if (current!==revision) return;
+      if (!blob) { status.textContent='Couldn’t save the poster. Try changing a pick.'; return; }
+      png = new File([blob],download.download,{type:'image/png'});
+      download.href=URL.createObjectURL(png);
+      share.hidden=!navigator.canShare?.({files:[png]});
+      actions.hidden=false;
+      status.textContent='PNG · 1080 × 1350';
+    },'image/png');
+  }
+
+  function update() {
+    studio.querySelector<HTMLElement>('.finder')!.hidden=picks.length===5;
+    studio.querySelector('#pick-count')!.textContent='Your list · '+picks.length+' of 5';
+    choices.replaceChildren();
+    picks.forEach((pick,i) => {
+      const li=document.createElement('li');
+      const rank=document.createElement('small');
+      const name=document.createElement('span');
+      rank.textContent=String(i+1);
+      name.textContent=pick.title;
+      li.append(rank,name);
+      for (const step of [-1,1,0]) {
+        const next = i+step;
+        const b=button(step===-1?'↑':step===1?'↓':'×',() => {
+          if (step===0) picks.splice(i,1);
+          else [picks[i],picks[next]]=[picks[next],picks[i]];
+          update();
+          if (!step) search.focus();
+          else choices.children[next].querySelector<HTMLButtonElement>('button:enabled')?.focus();
+        });
+        b.setAttribute('aria-label',(step===0?'Remove ':'Move ')+pick.title+(step===0?'':step<0?' up':' down'));
+        b.disabled=next<0 || next>=picks.length;
+        li.append(b);
+      }
+      choices.append(li);
+    });
+    if (picks.length<5) find();
+    paint();
+  }
+
+  share.addEventListener('click',async () => {
+    if (!png) return;
+    try { await navigator.share({files:[png],title:'My Top Five · The Full Picture'}); }
+    catch (err) {
+      if (!(err instanceof DOMException && err.name==='AbortError')) status.textContent='Use Save poster to share the PNG.';
+    }
+  });
+  search.addEventListener('input', find);
+  const editor = maker.querySelector('details')!;
+  async function openEditor() {
+    if (!editor.open || loading || ready) return;
+    loading=true;
+    update();
+    document.fonts.ready.then(paint);
+    try {
+      const res = await fetch('/wrapped/2026-films.json');
+      if (res.ok) { library=await res.json(); ready=true; }
+    } catch { /* Keep the panel picks available offline. */ }
+    loading=false;
+    find();
+  }
+  editor.addEventListener('toggle',openEditor);
+  maker.hidden=false;
+  openEditor();
+</script>

@@ -1,0 +1,114 @@
+---
+import { returningGuests, singleGuests } from '../../data/wrapped-2026.json';
+const cast = [...singleGuests, ...returningGuests.map(g => g.name)].sort((a,b) => a.localeCompare(b,'en'));
+const supporting = cast.filter(n => n!=='Chris Ryan');
+---
+<div id="end-credits" class="encore">
+  <div class="eyebrow">The Full Picture · 2026</div>
+  <div class="screen">
+    <div class="cast">
+      <div class="billing">
+        <p>Hosted by</p>
+        <strong>Sean Fennessey</strong>
+        <strong>Amanda Dobbins</strong>
+        <p>And</p>
+        <strong>Chris Ryan</strong>
+        <em>as The Third Chair</em>
+      </div>
+      <p>Featuring</p>
+      <ul>
+        {supporting.map(name => <li>{name}</li>)}
+      </ul>
+      <div class="dedication">
+        <span aria-hidden="true">✦</span>
+        <strong>For everyone who asked<br/>“Wait, what movie was that?”</strong>
+        <p>Thank you for reading.</p>
+      </div>
+    </div>
+  </div>
+  <div class="tools" hidden>
+    <button type="button" class="cta primary" data-roll>Roll the credits</button>
+    <button type="button" class="cta" data-skip>Skip to the end</button>
+  </div>
+  <details>
+    <summary>All {cast.length} guests</summary>
+    <ul>{cast.map(name => <li>{name}</li>)}</ul>
+  </details>
+  <div class="screening" role="status"></div>
+</div>
+
+<style>
+  #end-credits { margin:4rem auto 0; text-align:center; border-top:var(--rule); padding:2.5rem 0 0; }
+  .screen { height:22rem; overflow:hidden; mask-image:linear-gradient(transparent,var(--ink) 8%,var(--ink) 92%,transparent); }
+  .billing,.dedication { height:22rem; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  .cast strong { font:530 clamp(1.6rem,4vw,2.7rem)/1.21 var(--display); }
+  .cast p { font:400 .78rem/1.5 var(--mono); text-transform:uppercase; letter-spacing:.15em; margin-bottom:.5rem; }
+  .billing strong+p { margin-top:1.75rem; }
+  .cast em { font:italic 400 1.3rem/1.6 var(--display); color:var(--gold); }
+  .dedication p { margin-top:1rem; }
+  .dedication span { font-size:2rem; color:var(--gold); margin-bottom:1.5rem; }
+  #end-credits ul { display:grid; grid-template-columns:1fr 1fr; padding:0; margin:1rem auto; gap:.55rem .85rem; list-style:none; max-width:46rem; }
+  .cast li { font:500 clamp(1rem,2.8vw,1.6rem)/1.4 var(--display); align-self:center; }
+  .tools { justify-content:center; }
+  #end-credits details { max-width:42rem; margin:1rem auto 0; color:var(--muted); font-size:.96rem; }
+  #end-credits summary { justify-content:center; gap:.6rem; }
+  .screening:not(:empty) { margin:2rem auto 0; padding:1.6rem 1.2rem; border-block:var(--rule); background:var(--curtain); }
+  .screening :global(a) { display:block; margin:.55rem auto 0; color:var(--gold); font:500 1.65rem/1.3 var(--display); }
+</style>
+
+<script>
+  const roll = document.querySelector<HTMLElement>('#end-credits')!;
+  const start = roll.querySelector<HTMLButtonElement>('[data-roll]')!;
+  const skip = roll.querySelector<HTMLButtonElement>('[data-skip]')!;
+  const cast = roll.querySelector<HTMLElement>('.cast')!;
+  const shot = roll.querySelector<HTMLElement>('.screening')!;
+  const guests = roll.querySelector('details')!;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const end = 'translateY(calc(22rem - 100%))';
+  let motion: Animation | undefined;
+  let timer:number;
+
+  function finish() {
+    motion?.cancel();
+    motion=undefined;
+    cast.style.transform=end;
+    start.textContent='Replay credits';
+    if (document.activeElement===skip) start.focus({preventScroll:true});
+    skip.hidden=true;
+    clearTimeout(timer);
+    timer=window.setTimeout(() => {
+      const reels = document.querySelectorAll<HTMLAnchorElement>('.bonus a');
+      const episode = reels[Math.floor(Math.random()*reels.length)];
+      const link = document.createElement('a');
+      link.href = episode.href;
+      link.textContent = episode.lastChild!.textContent!.trim()+' ↗';
+      shot.replaceChildren('A private screening for you · One of six episodes with no pageviews in 2026', link);
+    },reduced.matches ? 0 : 1100);
+  }
+
+  start.addEventListener('click',() => {
+    if (motion) {
+      if (motion.playState==='paused') motion.play();
+      else motion.pause();
+    } else {
+      clearTimeout(timer);
+      shot.replaceChildren();
+      skip.hidden=false;
+      if (reduced.matches || !cast.animate) {
+        finish();
+        guests.open=true;
+        start.textContent='Another screening';
+        return;
+      }
+      motion=cast.animate([{transform:'translateY(0)'},{transform:end}],{
+        duration:Math.max(18000,(cast.offsetHeight-roll.querySelector<HTMLElement>('.screen')!.offsetHeight)*22),
+        easing:'linear', fill:'both'
+      });
+      motion.onfinish=finish;
+    }
+    start.textContent=motion.playState==='paused'?'Resume credits':'Pause credits';
+  });
+  skip.addEventListener('click',finish);
+  reduced.addEventListener('change',() => { if (motion && reduced.matches) finish(); });
+  roll.querySelector<HTMLElement>('.tools')!.hidden=false;
+</script>

@@ -1,0 +1,106 @@
+---
+import { spring, panel } from '../../lib/wrapped2026';
+
+const rounds = [
+  { date:'March', slug:'the-best-movies-of-the-year-so-far-plus-15-we-missed', lists:spring },
+  { date:'December', slug:'the-top-five-movies-of-2026', lists:[panel[0].picks,panel[1].picks] },
+].map(({ date, slug, lists }) => {
+  const matches = lists[0].filter(a => lists[1].some(b => b.id === a.id));
+  // Put each common film in Sean’s column. Preserve rank order for the other films.
+  const free = lists[0].flatMap((f,i) => matches.includes(f) ? [] : [i]);
+  const columns = lists[1].map(f => {
+    const i = lists[0].findIndex(a => a.id === f.id);
+    return i < 0 ? free.shift()! : i;
+  });
+  return { date, slug, lists, matches, columns };
+});
+---
+<div class="encore" id="agreement">
+  <h3>Where Sean and Amanda agreed</h3>
+  <p>They shared three picks in March. By December they agreed on just one movie, and they both put it first.</p>
+  <div class="switches" role="group" aria-label="Compare Top Fives" hidden>
+    {rounds.map(({date},i) => <button type="button" aria-pressed={i===0?'true':'false'}>{date}</button>)}
+    <button type="button" class="align" aria-pressed="false">Align matches</button>
+  </div>
+  {rounds.map(({date,slug,lists,matches,columns}) => (
+    <div class="round">
+      {lists.map((films, row) => (
+        <div class="strip">
+          <div class="eyebrow">{panel[row].first}</div>
+          <div class="frames">
+            {films.map((film,i) => (
+              <a href={'/movie/'+film.id} class:list={[{match:matches.some(m => m.id===film.id)}]}
+                style={`--move:${row===0 ? 0 : columns[i]-i}`} title={film.title}
+                aria-label={`${panel[row].first}, number ${i+1}, ${film.title}`}>
+                <img src={'https://image.tmdb.org/t/p/w185'+film.poster} loading="lazy" width="185" height="278" alt={film.title}/>
+                <span>{i+1}</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
+      <p class="fine"><a href={'/ep/'+slug}>{date} Top Fives</a> · <b>{matches.length} of 5 in common</b><br/>
+        {matches.map(f => f.title).join(' · ')}</p>
+    </div>
+  ))}
+</div>
+
+<style>
+  #agreement { border-top:var(--rule); padding-top:2.35rem; }
+  #agreement .align { margin-left:auto; color:var(--gold); }
+  .strip { display:grid; grid-template-columns:5rem 1fr; gap:1rem; align-items:center; margin:1.4rem auto; max-width:48rem; }
+  .frames { --gap:clamp(.28rem,1vw,.82rem); display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:var(--gap); }
+  .frames a { display:block; position:relative; opacity:.58; }
+  .frames a:is(:hover,:focus-visible,.match) { opacity:1; z-index:1; }
+  .frames .match img { outline:2px solid var(--gold); }
+  .frames img { display:block; width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; }
+  .frames span { position:absolute; left:0; top:0; background:var(--ink); color:var(--ivory); padding:.18em .5em; font:600 clamp(.75rem,1.2vw,.95rem) var(--mono); }
+  .match span { color:var(--ink); background:var(--gold); }
+  .aligned .frames a { transform:translateX(calc((100% + var(--gap)) * var(--move))); }
+  #agreement .fine { text-align:center; }
+  @media (prefers-reduced-motion:no-preference) {
+    .frames a { transition:transform .75s cubic-bezier(.2,.65,.2,1),opacity .4s; }
+  }
+  @media (max-width:600px) {
+    .strip { display:block; margin:1.2rem auto; }
+    .strip .eyebrow { margin-bottom:.65rem; }
+    #agreement .switches { gap:.7rem; }
+  }
+</style>
+
+<script>
+  const figure = document.querySelector<HTMLElement>('#agreement')!;
+  const rounds = figure.querySelectorAll<HTMLElement>('.round');
+  const tabs = figure.querySelectorAll<HTMLButtonElement>('.switches button:not(.align)');
+  const align = figure.querySelector<HTMLButtonElement>('.align')!;
+  let timer:number;
+  function position(paired:boolean) {
+    window.clearTimeout(timer);
+    figure.classList.toggle('aligned',paired);
+    align.setAttribute('aria-pressed', String(paired));
+    align.textContent = paired ? 'Show ranks' : 'Align matches';
+  }
+  function select(i:number) {
+    position(false);
+    align.hidden = i===1; // The only match in December is already first on both lists.
+    rounds.forEach((el,j) => { el.hidden = i !== j; });
+    tabs.forEach((el,j) => el.setAttribute('aria-pressed',String(i===j)));
+  }
+  figure.querySelector<HTMLElement>('.switches')!.hidden = false;
+  select(0);
+  tabs.forEach((button,i) => button.addEventListener('click',() => {
+    select(i);
+    if (!align.hidden) requestAnimationFrame(() => requestAnimationFrame(() => position(true)));
+  }));
+  align.addEventListener('click',() => position(!figure.classList.contains('aligned')));
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const view = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting)) {
+        view.disconnect();
+        timer = window.setTimeout(() => position(true), 850);
+      }
+    },{threshold:.45});
+    view.observe(figure);
+    figure.addEventListener('click', () => view.disconnect(),{once:true});
+  }
+</script>

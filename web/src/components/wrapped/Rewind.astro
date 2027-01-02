@@ -1,0 +1,54 @@
+---
+import { pageviews } from '../../data/wrapped-2026.json';
+import { mentionIndex } from '../../lib/mentionIndex.js';
+const archive = mentionIndex().episodes;
+const episode = (date:string) => archive.find(ep => ep.date===date);
+const editions = Object.entries(pageviews.december10);
+const total = editions.reduce((sum,[,views]) => sum+views,0);
+---
+<div id="rewind" class="encore">
+  <h3>One day, eight Top Fives.</h3>
+  <p>On December 10, a day after the 2026 Top Five dropped, the eight editions going back to 2019 got <b>{total} pageviews</b> between them. Every year got a look.</p>
+  <ol aria-label="December 10 pageviews by Top Five edition">
+    {editions.map(([date,views],i) => (
+      <li style={`--i:${i}`}>
+        <a href={'/ep/'+episode(date).slug} aria-label={`${date.slice(0,4)} Top Five, ${views} views`}>
+          <span>{date.slice(0,4)}</span>
+          <strong>{views}</strong>
+          <small>views</small>
+        </a>
+      </li>
+    ))}
+  </ol>
+  <p>From July through December, episodes released before 2026 drew <b>{pageviews.pre2026.toLocaleString('en-US')} pageviews</b>.</p>
+  <details>
+    <summary>Chris Ryan had a credit on {pageviews.leaders.filter(l => l.chris).length} of the 5 most viewed episodes.</summary>
+    {pageviews.leaders.map(({date,views,chris}) => (
+      <a class="leader" href={'/ep/'+episode(date).slug}>
+        <span>{episode(date).title}<small>{chris?'With Chris Ryan':'No Chris Ryan credit'}</small></span>
+        <span>{views.toLocaleString('en-US')} views</span>
+      </a>
+    ))}
+  </details>
+</div>
+
+<style>
+  #rewind { border-top:var(--rule); padding-top:2.25rem; }
+  #rewind p { max-width:68ch; }
+  ol { margin:1.55rem 0; padding:0; display:grid; grid-template-columns:repeat(8,1fr); list-style:none; background:var(--curtain); }
+  li { display:grid; text-align:center; font:400 1rem var(--mono); }
+  li::before,li::after { content:""; height:8px; background:repeating-linear-gradient(90deg,var(--line-lit) 0 9px,transparent 9px 16px); }
+  li a { display:grid; padding:1.1rem .2rem; margin:.75rem .18rem; background:var(--velvet); }
+  li strong { font:400 clamp(1.55rem,3.2vw,2.1rem) var(--mono); color:var(--gold); margin-top:.4rem; }
+  li small { font-size:.73rem; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); }
+  li a:hover { outline:1px solid var(--brass); }
+  details { padding:.35rem 0; }
+  .leader { display:flex; align-items:center; gap:1.1rem; justify-content:space-between; padding:.75rem 0; border-bottom:var(--rule); }
+  .leader span:last-child { flex:none; color:var(--gold); font:400 .92rem var(--mono); }
+  .leader small { display:block; color:var(--muted); }
+  @media (max-width:680px) { ol { grid-template-columns:repeat(4,1fr); row-gap:.6rem; } li a { padding:.5rem .1rem; } .leader span:last-child { font-size:.81rem; } }
+  @media (prefers-reduced-motion:no-preference) {
+    .play li a { animation:rewind .48s calc(var(--i)*92ms) backwards; }
+    @keyframes rewind { from { transform:translateX(40%) scale(.94); opacity:0; } }
+  }
+</style>

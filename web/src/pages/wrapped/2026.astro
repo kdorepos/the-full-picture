@@ -1,6 +1,14 @@
 ---
 import DirectorsChair from '../../components/DirectorsChair.astro';
 import { hostSlug } from '../../lib/hostIndex.js';
+import Agreement from '../../components/wrapped/Agreement.astro';
+import Auction from '../../components/wrapped/Auction.astro';
+import Rewind from '../../components/wrapped/Rewind.astro';
+import Watchlist from '../../components/wrapped/Watchlist.astro';
+import PosterMaker from '../../components/wrapped/PosterMaker.astro';
+import Credits from '../../components/wrapped/Credits.astro';
+import '../../styles/wrapped-extras.css';
+import { crPicks } from '../../lib/wrapped2026';
 import Base from '../../layouts/Base.astro';
 import Projector from '../../components/Projector.astro';
 import { mentionIndex } from '../../lib/mentionIndex.js';
@@ -54,7 +62,7 @@ const overlooked = [
   ['2023', 'The Oscar Hangover Mailbag', 'the-oscar-hangover-mailbag-an-unrealistic-2024-preview-and-h'],
 ];
 const title = '2026 Wrapped · The Full Picture';
-const description = 'A year of The Big Picture in 112 episodes. Explore the movies, the third chair, the auction bids and the surprise finish on The Full Picture.';
+const description = 'A year of The Big Picture in 112 episodes. Meet the third chair, play the $1,000 movie auction and make your own Top Five poster.';
 const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
 ---
 <Base title={title} description={description}>
@@ -74,7 +82,7 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
         <div class="billing">
           <p class="kicker">The Big Picture <span aria-hidden="true">✦</span> Year in review</p>
           <h1><span>2026</span> Wrapped</h1>
-          <p class="intro">A year of movie talk, from the first auction bid to the last draft pick.</p>
+          <p class="intro">Revisit 112 episodes, <a href="#challenge">play the $1,000 auction</a> and <a href="#your-five">make your Top Five poster</a>.</p>
           <a class="start" href="#show"><svg width="13" height="15" viewBox="0 0 13 15" aria-hidden="true"><path fill="currentColor" d="M0 0 13 7.5 0 15Z"/></svg>Start the show</a>
         </div>
         <div class="booth"><Projector /></div>
@@ -147,17 +155,32 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
             </li>
           ))}
         </ul>
+        <Agreement />
       </section>
 
       <section id="guests" aria-labelledby="guests-title">
         <p class="rubric">03 <span>Guest appearances</span></p>
         <div class="chair-billing">
           <h2 id="guests-title">The third <em>chair.</em></h2>
-          <DirectorsChair />
+          <button type="button" class="chair-button" aria-expanded="false" aria-controls="double-bill">
+            <DirectorsChair /><span>CR’s double bill</span>
+          </button>
           <div>
             <p class="copy"><strong>{winner.name}</strong> joined the show for <strong>{winner.count} episodes.</strong> The next six guests combined for {nextSix}.</p>
             <p>On the <a href="/ep/the-1976-movie-draft">1976 draft</a>, Tracy Letts declared “the fix is in.” By <a href="/ep/the-top-five-football-movies-and-madden-with-mina-kimes-plus">November</a>, he’d dubbed himself “the old chair.” On <a href="/ep/the-2023-movie-draft">New Year’s Eve</a>, Chris called the job “largely ceremonial.”</p>
           </div>
+        </div>
+        <div id="double-bill" hidden>
+          <div>
+            <h3>28 Years Later… one year later.</h3>
+            <p>Chris put <em>28 Years Later</em> first in 2025. A year later, he picked its sequel, <em>The Bone Temple</em>, as his No. 1.</p>
+          </div>
+          {crPicks.map((film,i) => (
+            <a href={'/ep/the-top-five-movies-of-'+(2025+i)}>
+              <img src={'https://image.tmdb.org/t/p/w185'+film.poster} alt={film.title} loading="lazy" width="112" height="168" />
+              {2025+i} · #1
+            </a>
+          ))}
         </div>
         <h3>Top 10 guests by episode count</h3>
         <div class="filters" role="group" aria-label="Guest rankings" hidden>
@@ -192,20 +215,9 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
 
       <section id="auction" aria-labelledby="auction-title">
         <p class="rubric">04 <span>The movie auction</span></p>
-        <div class="bid">
-          <div>
-            <h2 id="auction-title">Going once.<br />Going <em>twice.</em></h2>
-            <p class="copy">At the <a href="/ep/the-2026-movie-auction">January auction</a>, Sean Fennessey put <strong>$926</strong> of his $1,000 budget on <em>The Odyssey</em>.</p>
-            <p>Chris Ryan spent $321 in January and $626 when the <a href="/ep/the-2026-movie-auction-returns">auction returned in July</a>. He got ten movies for just <strong>$21 more</strong> than Sean paid for one.</p>
-          </div>
-          <div class="ticket">
-            <div class="ticket-head small">The Full Picture <span>✦</span> 2026</div>
-            <p class="lot-name">The Odyssey</p>
-            <p class="bidder">Winning bidder · Sean Fennessey</p>
-            <div class="price">$926 <span class="stamp">Sold</span></div>
-            <div class="stub small"><span>Movie auction</span><span>Game dollars</span></div>
-          </div>
-        </div>
+        <h2 id="auction-title">Going once. <em>Going fourth.</em></h2>
+        <p class="copy">At the <a href="/ep/the-2026-movie-auction">January auction</a>, Sean Fennessey put <strong>$926</strong> of his $1,000 on <em>The Odyssey</em>. Chris Ryan spent $321 in January and $626 in <a href="/ep/the-2026-movie-auction-returns">July</a>. He got ten movies for just <strong>$21 more</strong> than Sean paid for one.</p>
+        <Auction />
       </section>
 
       <section id="site" aria-labelledby="site-title">
@@ -227,6 +239,7 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
             <p>On December 29, the <a href="/ep/the-top-10-underseen-and-underrated-movies-of-2026-plus-brad">Underseen and Underrated</a> episode became the 1,000th entry to get a view. It picked up 776 in three days.</p>
           </div>
         </div>
+        <Rewind />
       </section>
 
       <section id="finale" aria-labelledby="finale-title">
@@ -251,6 +264,9 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
           </details>
           <p class="caption">The Top Five got 2,129 of its views in its first three days. Totals cover July through December, so each episode had a different amount of time on the site.</p>
         </div>
+        <Watchlist />
+        <PosterMaker />
+        <Credits />
       </section>
       <div class="credits">
         <div class="end-mark" aria-hidden="true">✦</div>
@@ -274,6 +290,7 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
         <p><b>The show.</b> Dates and runtimes come from <a href="https://feeds.megaphone.fm/the-big-picture">The Big Picture’s publisher feed</a> for January through December 2026. Playback length can vary with ads. Drafts include November’s <a href="/ep/the-future-of-hollywood-movie-draft">studio draft</a>.</p>
         <p><b>Films.</b> The <a href="https://github.com/kdorepos/the-full-picture/tree/01d20d848ee054f1d25157f314c77a48afa89348/web/src/data/episodes">January 1, 2027 archive snapshot</a> has 10,050 episode–film pairs. Each TMDb movie ID counts once per episode, including passing references and announced projects. “Barbenheimer” counts for both films. We excluded 38 entries without confirmed IDs. The live catalog may change as we make corrections.</p>
         <p><b>Guests.</b> We counted each name in the publisher’s host and guest credits once per episode, excluding Sean Fennessey and Amanda Dobbins. Interviews count. Producer-only credits don’t. “With both hosts” requires credits for both Sean and Amanda. Tied guests share a rank and appear alphabetically.</p>
+        <p><b>Lists and auctions.</b> We matched films by TMDb ID across the March and December rankings and both auctions. The agreement count includes shared picks at any rank. The receipt adds winning prices at each rank. Our five-film challenge uses one $1,000 budget across both auctions, with one point per film on any December Top Five.</p>
         <p><b>The site.</b> Vercel Web Analytics recorded production pageviews from July 1 through December 31, 2026, UTC. The first views were on July 8. We combined known episode URL aliases and retained traffic spikes. Pageviews measure page loads. They can’t tell us how many people listened.</p>
       </details>
     </div>
@@ -330,7 +347,7 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
   .wrapped h2 { font:550 clamp(2.6rem,5.4vw,4.6rem)/1.05 var(--display); letter-spacing:-.04em; text-wrap:balance; margin:0 0 1.35rem; }
   .wrapped h2 em { color:var(--gold); font-weight:430; }
   .wrapped h3 { font:530 clamp(1.5rem,2.5vw,2.05rem)/1.18 var(--display); margin:0 0 1rem; letter-spacing:-.015em; }
-  .wrapped section p:not(.rubric,.small,.lot-name,.bidder) { color:var(--muted); text-wrap:pretty; line-height:1.6; }
+  .wrapped section p:not(.rubric,.small) { color:var(--muted); text-wrap:pretty; line-height:1.6; }
   .wrapped section .copy { max-width:65ch; font-size:clamp(1.08rem,1.85vw,1.27rem); }
   .runtime { display:grid; grid-template-columns:1.3fr 1fr; align-items:center; gap:2rem; margin:2.5rem 0; }
   .counter { display:grid; justify-items:start; }
@@ -368,9 +385,16 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
   .year-round .rank { display:none; }
   .posters strong { display:block; margin:.95rem 0 .3rem; font:530 1.16rem/1.23 var(--display); color:var(--ivory); }
   .tally { font-size:.7rem; letter-spacing:.08em; }
-  .bid,.site-grid { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:clamp(2.5rem,6vw,5rem); }
+  .site-grid { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:clamp(2.5rem,6vw,5rem); }
   .chair-billing { display:grid; grid-template-columns:1fr 31%; column-gap:2rem; align-items:center; margin-bottom:2.4rem; }
-  .chair-billing :global(.chair) { grid-column:2; grid-row:1/3; }
+  .chair-billing .chair-button { grid-column:2; grid-row:1/3; }
+  .chair-button { background:none; border:0; color:var(--gold); display:grid; justify-items:center; padding:0; }
+  .chair-button span { font:400 clamp(.63rem,1.5vw,.8rem) var(--mono); }
+  .chair-button span::after { content:" +"; }
+  .chair-button[aria-expanded=true] span::after { content:" −"; }
+  #double-bill:not([hidden]) { display:grid; grid-template-columns:1fr auto auto; align-items:center; padding:1.75rem 0; gap:1.25rem; margin-bottom:2rem; border-block:var(--rule); }
+  #double-bill a { text-align:center; color:var(--gold); font:.85rem var(--mono); }
+  #double-bill img { display:block; margin:0 auto .6rem; height:auto; max-width:100%; }
   .chair-billing .copy { margin-bottom:1rem; }
   #guests .filters { margin-top:0; }
   .guest-list ol { display:grid; grid-template-rows:repeat(var(--rows),auto); grid-auto-flow:column; grid-auto-columns:1fr; column-gap:clamp(2rem,6vw,5rem); }
@@ -380,21 +404,6 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
   .guest-list li:first-child a,.guest-list a:hover,.guest-list a:focus-visible { color:var(--gold); }
   .guest-list li:first-child a { font-weight:600; }
   .guest-list a:hover,.guest-list a:focus-visible { border-color:var(--brass); }
-  .bid .copy { margin-bottom:1.25rem; }
-  .ticket {
-    background:var(--gold); color:var(--ink); transform:rotate(-4deg); position:relative; margin:.45rem .9rem;
-    padding:1.9rem 1.9rem 0; box-shadow:0 12px 26px color-mix(in srgb,var(--ink) 72%,transparent);
-    outline:1px solid var(--ink); outline-offset:-9px;
-  }
-  .ticket { mask:radial-gradient(circle at 0 calc(100% - 4.1rem),transparent .82rem,var(--ink) .85rem) left/51% 100% no-repeat,
-                  radial-gradient(circle at 100% calc(100% - 4.1rem),transparent .82rem,var(--ink) .85rem) right/51% 100% no-repeat; }
-  .ticket .small { display:flex; justify-content:space-between; color:var(--ink); font-weight:600; letter-spacing:.105em; }
-  .ticket-head { padding-bottom:.8rem; border-bottom:3px double; }
-  .lot-name { padding:1.35rem 0 .45rem; font:600 clamp(1.7rem,3.25vw,2.6rem)/1.03 var(--display); letter-spacing:-.04em; }
-  .bidder { font-size:.92rem; }
-  .price { display:flex; align-items:center; justify-content:space-between; margin:.45rem 0 1.5rem; font:600 clamp(3.5rem,7vw,5.4rem)/1.2 var(--mono); letter-spacing:-.07em; }
-  .stamp { border:.15em double; padding:.2em .35em; font:700 clamp(1.22rem,2.2vw,1.8rem)/1 var(--sans); letter-spacing:.05em; text-transform:uppercase; color:var(--oxblood); transform:rotate(-11deg); }
-  .stub { border-top:2px dashed; height:4.1rem; align-items:center; }
   .site-grid { margin:2.6rem 0; }
   .bars li { display:grid; align-items:center; grid-template-columns:3em 1fr 4.3em; font:400 .95rem var(--mono); margin-top:1.1rem; color:var(--muted); }
   .bars b { font-weight:400; text-align:right; color:var(--ivory); }
@@ -446,8 +455,6 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
     .posters { column-gap:.7rem; }
     .posters strong { font-size:1rem; }
     .runtime { grid-template-columns:1fr 1fr; gap:1.25rem; }
-    .bid { gap:1.6rem; }
-    .ticket { margin-inline:.4rem; padding-inline:1.35rem; }
   }
   @media (max-width:680px) {
     .billing { padding:2rem 0 2.75rem; }
@@ -463,7 +470,7 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
     .rubric span { padding-left:.6rem; }
     .wrapped h2 { font-size:clamp(2.4rem,9.5vw,3.4rem); }
     .wrapped .small { font-size:.65rem; letter-spacing:.09em; }
-    .runtime,.bid,.site-grid,.choices { grid-template-columns:1fr; }
+    .runtime,.site-grid,.choices { grid-template-columns:1fr; }
     .runtime { margin:1.8rem 0; }
     .counter strong { font-size:min(16.8vw,5.6rem); }
     .chart-label { gap:.5rem; }
@@ -481,12 +488,12 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
     .posters:not(.year-round) li:first-child a { display:grid; grid-template-columns:1fr 1fr; gap:.5rem 1rem; }
     .posters:not(.year-round) li:first-child .cover-art { grid-row:1/3; }
     .posters:not(.year-round) li:first-child strong { align-self:end; font-size:1.8rem; }
-    .ticket { width:92%; max-width:24rem; justify-self:center; margin:1rem 0; }
-    .price { font-size:clamp(2.6rem,13vw,4rem); }
     .site-grid { gap:2rem; margin:2.2rem 0 1.7rem; }
     .milestone { border:0; padding:0; }
     .chair-billing { grid-template-columns:1fr 31%; column-gap:.5rem; row-gap:1rem; }
-    .chair-billing :global(.chair) { grid-row:1; }
+    .chair-billing .chair-button { grid-row:1; }
+    #double-bill { grid-template-columns:1fr 1fr; }
+    #double-bill>div { grid-column:1/-1; }
     .chair-billing>div { grid-column:1/-1; }
     .chair-billing h2 { margin:0; }
     #guests .filters { justify-content:space-between; gap:.3rem; }
@@ -502,17 +509,30 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
     :global(html:has(.wrapped)) { scroll-behavior:smooth; }
     .wave.play i { animation:level .62s calc(var(--i) * 5ms) backwards; }
     .bars.play i { animation:measure .75s calc(var(--i) * 75ms) backwards; }
-    .ticket.play .stamp { animation:stamp .58s .12s backwards; }
     .posters.play li { animation:rise .55s backwards; }
     .posters.play li:nth-child(even) { animation-delay:.09s; }
   }
   @keyframes level { from { transform:scaleY(.07); opacity:.2; } }
   @keyframes measure { from { transform:scaleX(0); } }
-  @keyframes stamp { from { opacity:0; transform:scale(1.55) rotate(3deg); } 65% { transform:scale(.94) rotate(-11deg); } }
 </style>
 
 <script>
   const root = document.querySelector('.wrapped')!;
+  // The two interactive features are collapsed until opened or linked directly.
+  function openFeature() {
+    if (location.hash !== '#challenge' && location.hash !== '#your-five') return;
+    const feature = root.querySelector<HTMLElement>(location.hash)!;
+    const panel = feature instanceof HTMLDetailsElement ? feature : feature.querySelector('details')!;
+    panel.open=true;
+    feature.scrollIntoView({block:'start',behavior:'instant'});
+  }
+  window.addEventListener('hashchange',openFeature);
+  if (document.readyState==='loading') document.addEventListener('DOMContentLoaded',openFeature,{once:true});
+  else openFeature();
+  root.querySelectorAll<HTMLAnchorElement>('.intro a').forEach(link => link.addEventListener('click',() => {
+    if (location.hash===link.hash) openFeature();
+  }));
+
   const nav = root.querySelectorAll('.contents a');
   const chapters = [...root.querySelectorAll('section')];
   let active = -1;
@@ -582,6 +602,13 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
     note.textContent = allYear ? 'Eight films came up every month. The Odyssey sat out May.' : defaultNote;
   });
 
+  const chair = root.querySelector<HTMLButtonElement>('.chair-button')!;
+  const doubleBill = root.querySelector<HTMLElement>('#double-bill')!;
+  chair.addEventListener('click',() => {
+    doubleBill.hidden = !doubleBill.hidden;
+    chair.setAttribute('aria-expanded',String(!doubleBill.hidden));
+  });
+
   const ballot = root.querySelector<HTMLElement>('.ballot')!;
   const result = root.querySelector<HTMLElement>('.result')!;
   result.hidden = true;
@@ -623,6 +650,6 @@ const chapters = ['Show', 'Films', 'Guests', 'Auction', 'Site', 'Finale'];
         reveal.unobserve(target);
       }
     });
-    root.querySelectorAll('.wave, .posters, .chair, .ticket, .bars').forEach(el => reveal.observe(el));
+    root.querySelectorAll('.wave, .posters, .chair, #rewind, .bars').forEach(el => reveal.observe(el));
   }
 </script>

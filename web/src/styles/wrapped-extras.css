@@ -1,0 +1,30 @@
+/* Shared styles for the interactive features on Wrapped. */
+.wrapped .encore { margin-top:2.75rem; scroll-margin-top:5rem; }
+.encore [hidden] { display:none !important; }
+.encore h3 { margin:0 0 .85rem; font:550 clamp(1.7rem,3.2vw,2.35rem)/1.1 var(--display); letter-spacing:-.025em; text-wrap:balance; }
+.encore p { margin:0; color:var(--muted); line-height:1.55; text-wrap:pretty; }
+.encore b { font-weight:600; color:var(--gold); }
+.encore p a, .encore .text-link { color:var(--gold); text-decoration:underline; text-decoration-color:var(--brass); text-underline-offset:4px; }
+.encore button,.encore summary { font:inherit; background:none; border:none; padding:0; color:var(--gold); cursor:pointer; }
+.encore :is(button,summary,a,input,select) { scroll-margin-top:5.5rem; }
+.encore .eyebrow { color:var(--brass); font:400 .75rem/1.4 var(--mono); letter-spacing:.13em; text-transform:uppercase; }
+.encore .switches { display:flex; gap:1.25rem; border-bottom:var(--rule); margin:1.1rem 0; }
+.encore .switches button { min-height:46px; border-bottom:2px solid transparent; color:var(--muted); text-transform:uppercase; font:400 .76rem/1.2 var(--mono); letter-spacing:.08em; }
+.encore .switches button[aria-pressed=true] { border-color:var(--brass); color:var(--gold); }
+.encore .cta { display:inline-flex; justify-content:center; align-items:center; text-align:center; gap:.55rem; min-height:46px; border:1px solid var(--brass); color:var(--gold); font:600 .98rem/1.3 var(--sans); padding:.78rem 1.1rem; }
+.encore .cta:is(:hover,:focus-visible),.encore .cta.primary { background:var(--gold); color:var(--ink); }
+.encore .cta.primary:is(:hover,:focus-visible) { background:var(--ivory); }
+.encore summary { display:flex; min-height:48px; align-items:center; justify-content:space-between; gap:1rem; list-style:none; }
+.encore summary::-webkit-details-marker { display:none; }
+.encore summary::after { content:'+'; font:400 1.35rem var(--mono); }
+.encore details[open]>summary::after { content:'−'; }
+.encore .tools { display:flex; gap:.8rem; flex-wrap:wrap; align-items:center; }
+.encore :is(button,a,summary):hover { color:var(--ivory); }
+.encore .fine { font-size:.94rem; }
+.encore .expander { border-block:var(--rule); }
+.encore .expander>summary { padding:1.1rem 0; font:500 clamp(1.32rem,2.6vw,1.7rem)/1.2 var(--display); }
+.encore .expander>summary:hover { color:var(--ivory); }
+@media (max-width:520px) {
+  .encore .switches button { font-size:.69rem; letter-spacing:.04em; }
+  .encore .tools { gap:.65rem; }
+}

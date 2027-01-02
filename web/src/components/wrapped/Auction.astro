@@ -1,0 +1,175 @@
+---
+import { lots, panel, watchlist } from '../../lib/wrapped2026';
+const receipts = Array.from({length:5}, (_, i) => {
+  const picks = panel.map(p => {
+    const film = p.picks[i];
+    return { name:p.name, film, lot:lots.find(l => l.id === film.id) };
+  });
+  const sold = picks.filter(p => p.lot);
+  return { picks, sold:sold.length, total:sold.reduce((sum,p) => sum+p.lot!.price,0) };
+});
+---
+<div class="encore auction-extra">
+  <div class="auction-story">
+    <div>
+      <p>Every movie in fourth place on the <a href="/ep/the-top-five-movies-of-2026">year-end Top Fives</a> sold at one of the auctions. No one bought a first-place pick.</p>
+      <p>Sean’s <em>Odyssey</em> made Amanda’s list and Chris’s. It missed his own. Only Chris put a film he bought on his list, <a href="/movie/1423191"><em>Resident Evil</em></a>.</p>
+      <div class="switches" hidden role="group" aria-label="Top Five rank">
+        {receipts.map((_,i) => <button type="button" aria-pressed={i===3?'true':'false'}>No. {i+1}</button>)}
+      </div>
+    </div>
+    <div class="receipts" aria-live="polite" aria-atomic="true">
+      {receipts.map(({picks,sold,total},i) => (
+        <div class="receipt" hidden={i!==3}>
+          <div class="receipt-head">No. {i+1} picks
+            <svg width="54" height="34" viewBox="0 0 63 38" fill="none" stroke="currentColor" aria-hidden="true">
+              <path d="M1 34H36L39 37H1ZM5 34V31H33V34" stroke-width="1.4"/>
+              <g transform="translate(0 1) rotate(-21 21 15)">
+                <rect x="12" y="5" width="17" height="19" rx="2" stroke-width="1.7"/>
+                <path d="M10 2H31V6H10ZM10 23H31V27H10ZM30 12L56 11Q61 15 56 18L30 17Z" fill="currentColor"/>
+              </g>
+            </svg>
+          </div>
+          <table aria-label={`Auction results for number ${i+1} picks`}>
+            <thead><tr><th>Top Five pick</th><th>Bought by</th><th>Bid</th></tr></thead>
+            <tbody>
+              {picks.toReversed().map(({name,film,lot}) => (
+                <tr>
+                  <td><a href={'/movie/'+film.id}>{film.title}</a><small>{name}</small></td>
+                  <td>{lot?.buyer ?? '—'}</td><td>{lot ? '$'+lot.price : '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <div class="receipt-foot">
+            <span class="sold-count">{sold} of 4 sold</span>
+            <div>${total.toLocaleString('en-US')}<small>Game dollars</small></div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+  <details class="expander" id="challenge" hidden>
+    <summary>Play the $1,000 movie auction</summary>
+    <p>Pick five films from both auctions at their winning prices. You have $1,000 in game money. Score one point for each film on at least one panelist’s year-end Top Five. All five qualifying movies cost $1,828 together, so four points wins.</p>
+    <div class="balance">
+      <div role="status" aria-atomic="true">
+        <div class="tally"></div>
+        <div class="points"></div>
+      </div>
+      <button type="button" class="reset">Reset</button>
+    </div>
+    <p class="recap fine" hidden></p>
+    <div class="lots" role="group" aria-label="Films at auction">
+      {lots.map(lot => (
+        <button type="button" aria-pressed="false" data-title={lot.title} data-price={lot.price} data-hit={watchlist.some(f=>f.id===lot.id)?'yes':'no'}>
+          <span class="check" aria-hidden="true">+</span>
+          <span>{lot.title}<small hidden>Top Five pick</small></span>
+          <span class="cost">${lot.price}</span>
+        </button>
+      ))}
+    </div>
+  </details>
+</div>
+
+<style>
+  .auction-story { display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.75rem,5vw,4rem); align-items:center; }
+  .auction-story p { font-size:clamp(1.08rem,1.85vw,1.25rem); }
+  .auction-story p+p { margin-top:1rem; }
+  .auction-story .switches { display:grid; grid-template-columns:repeat(5,1fr); gap:0; margin-top:1.6rem; border-top:var(--rule); }
+  .auction-story .switches button[aria-pressed=true] { background:var(--velvet); }
+  .receipt { background:var(--gold); color:var(--ink); padding:1rem clamp(1.2rem,3vw,2rem); box-shadow:0 12px 26px var(--ink);
+    mask:radial-gradient(circle at 0 calc(100% - 5.6rem),transparent .5rem,var(--ink) .55rem) left/51% 100% no-repeat,
+      radial-gradient(circle at 100% calc(100% - 5.6rem),transparent .5rem,var(--ink) .55rem) right/51% 100% no-repeat; }
+  .receipt-head,.receipt-foot,.balance { display:flex; align-items:center; justify-content:space-between; gap:.6rem; }
+  .receipt-head { border-bottom:3px double; padding-bottom:.5rem; font:600 1rem var(--mono); letter-spacing:.08em; text-transform:uppercase; }
+  .receipt table { width:100%; table-layout:fixed; border-collapse:collapse; margin-bottom:.6rem; text-align:left; }
+  .receipt tr+tr,.receipt tbody { border-top:1px solid color-mix(in srgb,var(--ink) 30%,transparent); }
+  .receipt td,.receipt th { padding:.55rem .15rem .55rem 0; font-size:.9rem; }
+  .receipt th,.receipt-foot small { font:600 .68rem var(--mono); letter-spacing:.08em; text-transform:uppercase; }
+  .receipt td:first-child { font:550 clamp(1.06rem,1.8vw,1.27rem)/1.12 var(--display); padding-right:.65rem; }
+  .receipt td a:hover { color:var(--ink); text-decoration:underline; }
+  .receipt td a:focus-visible { outline-color:var(--ink); }
+  .receipt small { display:block; margin-top:.18rem; }
+  .receipt td small { font:400 .82rem var(--sans); }
+  .receipt th:first-child { width:53%; }
+  .receipt tr>:last-child { width:18%; text-align:right; }
+  .receipt td:last-child { font:600 1rem var(--mono); }
+  .receipt-foot { text-align:right; border-top:1px dashed; height:4.6rem; padding-top:.65rem; font:600 clamp(1.8rem,4vw,2.4rem)/1 var(--mono); letter-spacing:-.06em; }
+  .sold-count { color:color-mix(in srgb,var(--oxblood) 82%,var(--ink)); border:.2rem double; padding:.4em; text-transform:uppercase; font:700 clamp(.8rem,1.6vw,1.04rem) var(--sans); letter-spacing:.04em; transform:rotate(-5deg); }
+  @media (prefers-reduced-motion:no-preference) {
+    .receipt .sold-count { animation:hammer .38s ease-out; }
+    @keyframes hammer { from { transform:rotate(6deg) scale(1.45); opacity:0; } }
+  }
+  #challenge { margin-top:2.25rem; scroll-margin-top:5rem; }
+  .balance { position:sticky; top:3.4rem; z-index:2; padding:.8rem; background:var(--curtain); border-block:var(--rule); margin-top:1.3rem; }
+  .tally { color:var(--gold); font:500 1rem var(--mono); }
+  .recap { padding-top:1rem; }
+  .points { color:var(--ivory); font-size:.96rem; }
+  .reset { min-height:44px; text-decoration:underline; text-underline-offset:4px; }
+  .lots { display:grid; grid-template-columns:repeat(3,1fr); gap:0 1.5rem; margin-bottom:1.5rem; }
+  .lots button { display:grid; grid-template-columns:1.2rem 1fr auto; align-items:center; gap:.35rem; min-height:56px; padding:.65rem .3rem; border-bottom:1px solid var(--line); text-align:left; color:var(--ivory); font-size:.98rem; line-height:1.25; scroll-margin-top:12rem; }
+  .lots .cost,.check { font:400 1rem var(--mono); color:var(--gold); }
+  .lots button[aria-pressed=true],.lots button:hover:enabled { background:var(--velvet); }
+  .lots small { display:block; color:var(--gold); }
+  .lots button:disabled { opacity:.56; cursor:default; }
+  @media (max-width:850px) {
+    .lots { grid-template-columns:repeat(2,1fr); }
+    .receipt tr>:last-child { width:20%; }
+    .receipt th:first-child { width:50%; }
+  }
+  @media (max-width:740px) {
+    .auction-story { display:block; }
+    .balance { top:3.55rem; }
+    .receipt th { font-size:.62rem; letter-spacing:.03em; }
+    .receipt td { font-size:.84rem; }
+    .receipt td:last-child { font-size:.9rem; }
+  }
+  @media (max-width:540px) { .lots { grid-template-columns:1fr; } .tally { font-size:.88rem; } }
+</style>
+
+<script>
+  const auction = document.querySelector('.auction-extra')!;
+  const tabs = auction.querySelectorAll('.switches button');
+  const tickets = auction.querySelectorAll<HTMLElement>('.receipt');
+  auction.querySelector<HTMLElement>('.switches')!.hidden = false;
+  tabs.forEach((tab,i) => tab.addEventListener('click',() => {
+    tabs.forEach(b => b.setAttribute('aria-pressed',String(b===tab)));
+    tickets.forEach((ticket,j) => { ticket.hidden = i!==j; });
+  }));
+
+  const game = auction.querySelector<HTMLDetailsElement>('#challenge')!;
+  const lots = [...game.querySelectorAll<HTMLButtonElement>('.lots button')];
+  const slate = new Set<HTMLButtonElement>();
+  function update() {
+    const remaining = 1000 - [...slate].reduce((n,b) => n+Number(b.dataset.price),0);
+    const full = slate.size===5;
+    const points = [...slate].filter(b => b.dataset.hit==='yes').length;
+    const available = lots.filter(b => !slate.has(b)).map(b => Number(b.dataset.price)).sort((a,b)=>a-b);
+    const minimum = available.slice(0,5-slate.size).reduce((a,b) => a+b,0);
+    game.querySelector('.tally')!.textContent = '$'+remaining.toLocaleString('en-US')+' left · '+slate.size+'/5 films';
+    const recap = game.querySelector<HTMLElement>('.recap')!;
+    recap.hidden = !full;
+    if (full) {
+      const films = [...slate].map(b => b.dataset.title);
+      recap.textContent = 'Your slate · ' + films.join(' · ');
+    }
+    game.querySelector('.points')!.textContent = full ? 'Score · '+points+' out of 5'+(points===4?' · Best possible!':'') :
+      remaining < minimum ? 'Remove a film to afford a full slate.' : '';
+    lots.forEach(button => {
+      const selected = slate.has(button);
+      button.disabled = !selected && (full || Number(button.dataset.price)>remaining);
+      button.setAttribute('aria-pressed',String(selected));
+      button.querySelector('.check')!.textContent = selected?'✓':'+';
+      button.querySelector('small')!.hidden = !(full && selected && button.dataset.hit==='yes');
+    });
+  }
+  lots.forEach(button => button.addEventListener('click',() => {
+    if (slate.has(button)) slate.delete(button);
+    else slate.add(button);
+    update();
+  }));
+  game.querySelector('.reset')!.addEventListener('click',() => { slate.clear(); update(); });
+  update();
+  game.hidden = false;
+</script>

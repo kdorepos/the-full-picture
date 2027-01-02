@@ -170,7 +170,45 @@
       "Dec": 9507
     },
     "topFive": 3128,
-    "drafts": 3110
+    "drafts": 3110,
+    "december10": {
+      "2026-12-09": 977,
+      "2025-12-05": 4,
+      "2024-12-06": 5,
+      "2023-12-05": 2,
+      "2022-12-06": 2,
+      "2021-12-07": 3,
+      "2020-12-08": 3,
+      "2019-12-06": 2
+    },
+    "pre2026": 5655,
+    "leaders": [
+      {
+        "date": "2026-12-09",
+        "views": 3128,
+        "chris": true
+      },
+      {
+        "date": "2026-09-23",
+        "views": 1622,
+        "chris": false
+      },
+      {
+        "date": "2026-08-21",
+        "views": 1378,
+        "chris": true
+      },
+      {
+        "date": "2026-07-14",
+        "views": 1032,
+        "chris": true
+      },
+      {
+        "date": "2026-10-23",
+        "views": 839,
+        "chris": true
+      }
+    ]
   },
   "returningGuests": [
     {
@@ -245,5 +283,72 @@
       "both": 2,
       "noDrafts": 1
     }
+  ],
+  "singleGuests": [
+    "Adam Rehmeier",
+    "Adam Wingard",
+    "Alex Ross Perry",
+    "Anne de Mare",
+    "Autumn Durald Arkapaw",
+    "Bart Layton",
+    "Beth de Araújo",
+    "Bobby Wagner",
+    "Brad Bird",
+    "Chandler Levack",
+    "Charles Holmes",
+    "Chris Appelhans",
+    "Chris Miller",
+    "Curry Barker",
+    "Daniel Goldhaber",
+    "Daniel Roher",
+    "David Fincher",
+    "David Greaves",
+    "David Lowery",
+    "David Sims",
+    "Denis Villeneuve",
+    "Gillian Anderson",
+    "Gregg Araki",
+    "Hannah Einbinder",
+    "Harry Lighton",
+    "Jack Fisk",
+    "James Gray",
+    "Jane Schoenbrun",
+    "Javier Ambrossi",
+    "Javier Calvo",
+    "Jesse Eisenberg",
+    "Jiwon Lee",
+    "John Early",
+    "John Wilson",
+    "Jordan Firstman",
+    "Judd Apatow",
+    "Juliet Litman",
+    "Kane Parsons",
+    "Katey Rich",
+    "Kyle MacLachlan",
+    "Lance Oppenheim",
+    "Léa Seydoux",
+    "Maggie Kang",
+    "Matt Belloni",
+    "Michael Biehn",
+    "Mike Leigh",
+    "Mina Kimes",
+    "Mona Fastvold",
+    "Park Chan-wook",
+    "Patrick Fischler",
+    "Phil Lord",
+    "Ron Howard",
+    "Ross McElwee",
+    "Sam Sanders",
+    "Samara Weaving",
+    "Shea Serrano",
+    "Sophy Romvari",
+    "Steven Spielberg",
+    "Tim Simons",
+    "Tony Gilroy",
+    "Travis Knight",
+    "Wesley Morris",
+    "Will Poulter",
+    "Zach Cregger",
+    "Óliver Laxe"
   ]
 }
